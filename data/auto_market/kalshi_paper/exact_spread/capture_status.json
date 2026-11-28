@@ -1,4 +1,11 @@
 {
-  "snapshot": "20261128T155809690275Z",
-  "games": {}
+  "snapshot": "20261128T190430323485Z",
+  "games": {
+    "2026_12_ATL_MIN": "RECORDED",
+    "2026_12_BAL_HOU": "RECORDED",
+    "2026_12_NO_CIN": "RECORDED",
+    "2026_12_NYG_IND": "RECORDED",
+    "2026_12_NYJ_MIA": "RECORDED",
+    "2026_12_TEN_JAX": "RECORDED"
+  }
 }
