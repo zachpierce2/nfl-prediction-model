@@ -1,0 +1,275 @@
+{
+  "game": "2026_12_SEA_SF",
+  "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA2",
+  "forecast": {
+    "game_id": "2026_12_SEA_SF",
+    "quote_id": "94532fe980542322827ce967",
+    "home_team": "SF",
+    "away_team": "SEA",
+    "sportsbook": "DraftKings",
+    "home_line": "-3.0",
+    "home_price_american": "-120",
+    "away_line": "3.0",
+    "away_price_american": "100",
+    "adjustment": "0.03733667702406031",
+    "predicted_home_margin": "3.03733667702406",
+    "home_model_spread": "-3.03733667702406",
+    "captured_at_utc": "2026-11-24T19:56:45.641178+00:00",
+    "kickoff_utc": "2026-11-29T21:25:00+00:00",
+    "forecast_created_at_utc": "2026-11-24T19:56:48.493664+00:00",
+    "history_last_scored_date": "2026-11-23",
+    "snapshot_id": "20261124T195645641178Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "45475411527",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "ace183281df2a48019d5e743e9fc74edfe11315b4d72d0d95b72ec3ddd635962",
+    "epa_inputs_sha256": "728d66749a58a29abd49fcd352b474bbe71dcafb58020632204c150b4e624d56",
+    "adj_off_epa_diff": "0.1515648601287983",
+    "adj_def_epa_diff": "-0.010856819656708115",
+    "adj_off_success_diff": "0.05920765974700807",
+    "adj_def_success_diff": "-0.028851795613235157"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-01T21:25:00Z",
+    "created_time": "2026-11-22T23:04:41.79254Z",
+    "custom_strike": {
+      "football_team": "8e52cc75-cba8-4373-9b62-b535b53b3be8"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26NOV29SEASF",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-11-30T00:25:00Z",
+    "expiration_value": "",
+    "floor_strike": 1.5,
+    "last_price_dollars": "0.4900",
+    "latest_expiration_time": "2026-12-01T21:25:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5200",
+    "no_bid_dollars": "0.5100",
+    "no_sub_title": "Seattle wins by over 1.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-11-30T00:25:00Z",
+    "open_interest_fp": "133402.58",
+    "open_time": "2026-11-22T23:05:00Z",
+    "previous_price_dollars": "0.4200",
+    "previous_yes_ask_dollars": "0.4300",
+    "previous_yes_bid_dollars": "0.4200",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Seattle wins by more than 1.5 points in the Seattle vs San Francisco Pro Football game originally scheduled for Nov 29, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA2",
+    "title": "Seattle wins by over 1.5 points?",
+    "updated_time": "2026-11-22T23:05:01.097353Z",
+    "volume_24h_fp": "141575.21",
+    "volume_fp": "142060.85",
+    "yes_ask_dollars": "0.4900",
+    "yes_ask_size_fp": "81818.92",
+    "yes_bid_dollars": "0.4800",
+    "yes_bid_size_fp": "74981.16",
+    "yes_sub_title": "Seattle wins by over 1.5 points"
+  },
+  "sign": -1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "d68dced0b26726890b9c79bd19a5ffe5",
+      "game_id": "2026_12_SEA_SF",
+      "home_team": "SF",
+      "away_team": "SEA",
+      "bookmaker_key": "draftkings",
+      "sportsbook": "DraftKings",
+      "home_line": 1.5,
+      "home_price_american": -111,
+      "away_line": -1.5,
+      "away_price_american": -108,
+      "provider_updated_at_utc": "2026-11-28T21:56:32+00:00",
+      "captured_at_utc": "2026-11-28T21:57:10.235288+00:00",
+      "kickoff_utc": "2026-11-29T21:25:00+00:00",
+      "snapshot_id": "20261128T215710235288Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "d4f3e878057e407f6159a480"
+    },
+    {
+      "provider_event_id": "d68dced0b26726890b9c79bd19a5ffe5",
+      "game_id": "2026_12_SEA_SF",
+      "home_team": "SF",
+      "away_team": "SEA",
+      "bookmaker_key": "fanduel",
+      "sportsbook": "FanDuel",
+      "home_line": 1.5,
+      "home_price_american": -115,
+      "away_line": -1.5,
+      "away_price_american": -105,
+      "provider_updated_at_utc": "2026-11-28T21:57:04+00:00",
+      "captured_at_utc": "2026-11-28T21:57:10.235288+00:00",
+      "kickoff_utc": "2026-11-29T21:25:00+00:00",
+      "snapshot_id": "20261128T215710235288Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "21a67e294d387af1ee05800b"
+    },
+    {
+      "provider_event_id": "d68dced0b26726890b9c79bd19a5ffe5",
+      "game_id": "2026_12_SEA_SF",
+      "home_team": "SF",
+      "away_team": "SEA",
+      "bookmaker_key": "bovada",
+      "sportsbook": "Bovada",
+      "home_line": 1.5,
+      "home_price_american": -112,
+      "away_line": -1.5,
+      "away_price_american": -108,
+      "provider_updated_at_utc": "2026-11-28T21:57:05+00:00",
+      "captured_at_utc": "2026-11-28T21:57:10.235288+00:00",
+      "kickoff_utc": "2026-11-29T21:25:00+00:00",
+      "snapshot_id": "20261128T215710235288Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "2ce505a4f7e4a4de4551e3ca"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.5100",
+        "81818.92"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.4800",
+        "74981.16"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-11-28T21:57:16.414691+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.3325457767277023,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.4956702459300312,
+      "offers": {
+        "yes": {
+          "ask": "0.4900",
+          "available": "81818.92",
+          "fee": "0.0175",
+          "probability": 0.4956702459300312,
+          "net_expected_dollars": -0.011829754069968779
+        },
+        "no": {
+          "ask": "0.5200",
+          "available": "74981.16",
+          "fee": "0.0175",
+          "probability": 0.5043297540699688,
+          "net_expected_dollars": -0.03317024593003115
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.41410801132886677,
+      "offers": {
+        "yes": {
+          "ask": "0.4900",
+          "available": "81818.92",
+          "fee": "0.0175",
+          "probability": 0.41410801132886677,
+          "net_expected_dollars": -0.09339198867113319
+        },
+        "no": {
+          "ask": "0.5200",
+          "available": "74981.16",
+          "fee": "0.0175",
+          "probability": 0.5858919886711332,
+          "net_expected_dollars": 0.04839198867113326
+        }
+      },
+      "decision": "no"
+    }
+  },
+  "movement_v1": {
+    "status": "comparable",
+    "direction": null,
+    "common_books": 3,
+    "up": 0,
+    "down": 1,
+    "median_change_pp": -0.10600705753311067,
+    "previous_quotes": [
+      {
+        "provider_event_id": "d68dced0b26726890b9c79bd19a5ffe5",
+        "game_id": "2026_12_SEA_SF",
+        "home_team": "SF",
+        "away_team": "SEA",
+        "bookmaker_key": "draftkings",
+        "sportsbook": "DraftKings",
+        "home_line": 1.5,
+        "home_price_american": -111,
+        "away_line": -1.5,
+        "away_price_american": -108,
+        "provider_updated_at_utc": "2026-11-28T19:04:18+00:00",
+        "captured_at_utc": "2026-11-28T19:04:30.323485+00:00",
+        "kickoff_utc": "2026-11-29T21:25:00+00:00",
+        "snapshot_id": "20261128T190430323485Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "2d470db5ad374bf64223ecac"
+      },
+      {
+        "provider_event_id": "d68dced0b26726890b9c79bd19a5ffe5",
+        "game_id": "2026_12_SEA_SF",
+        "home_team": "SF",
+        "away_team": "SEA",
+        "bookmaker_key": "fanduel",
+        "sportsbook": "FanDuel",
+        "home_line": 1.5,
+        "home_price_american": -115,
+        "away_line": -1.5,
+        "away_price_american": -105,
+        "provider_updated_at_utc": "2026-11-28T19:04:17+00:00",
+        "captured_at_utc": "2026-11-28T19:04:30.323485+00:00",
+        "kickoff_utc": "2026-11-29T21:25:00+00:00",
+        "snapshot_id": "20261128T190430323485Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "2fda8be1ba11e786bdd8ad20"
+      },
+      {
+        "provider_event_id": "d68dced0b26726890b9c79bd19a5ffe5",
+        "game_id": "2026_12_SEA_SF",
+        "home_team": "SF",
+        "away_team": "SEA",
+        "bookmaker_key": "bovada",
+        "sportsbook": "Bovada",
+        "home_line": 1.5,
+        "home_price_american": -110,
+        "away_line": -1.5,
+        "away_price_american": -110,
+        "provider_updated_at_utc": "2026-11-28T19:04:21+00:00",
+        "captured_at_utc": "2026-11-28T19:04:30.323485+00:00",
+        "kickoff_utc": "2026-11-29T21:25:00+00:00",
+        "snapshot_id": "20261128T190430323485Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "ecdbe64d99f82db70ed48f88"
+      }
+    ],
+    "current_quote_ids": [
+      "d4f3e878057e407f6159a480",
+      "21a67e294d387af1ee05800b",
+      "2ce505a4f7e4a4de4551e3ca"
+    ],
+    "previous_snapshot": "20261128T190430323485Z",
+    "current_snapshot": "20261128T215710235288Z",
+    "decision": "pass"
+  }
+}
