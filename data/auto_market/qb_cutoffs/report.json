@@ -9,15 +9,15 @@
       "correct": 24
     },
     "360": {
-      "due": 27,
-      "captured": 14,
-      "quoted": 14,
+      "due": 28,
+      "captured": 15,
+      "quoted": 15,
       "graded_teams": 10,
       "named": 10,
       "correct": 10
     },
     "90": {
-      "due": 24,
+      "due": 27,
       "captured": 7,
       "quoted": 7,
       "graded_teams": 14,
@@ -783,6 +783,46 @@
         "360": {
           "home": "00-0036972",
           "away": "00-0034869"
+        }
+      }
+    },
+    {
+      "game": "2026_12_LV_CLE",
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE6",
+      "side": "yes",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5375",
+      "later_cost": "0.5475",
+      "cost_change": "0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0033537",
+          "away": "00-0041562"
+        },
+        "360": {
+          "home": "00-0033537",
+          "away": "00-0041562"
+        }
+      }
+    },
+    {
+      "game": "2026_12_LV_CLE",
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE6",
+      "side": "no",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5075",
+      "later_cost": "0.4975",
+      "cost_change": "-0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0033537",
+          "away": "00-0041562"
+        },
+        "360": {
+          "home": "00-0033537",
+          "away": "00-0041562"
         }
       }
     }
