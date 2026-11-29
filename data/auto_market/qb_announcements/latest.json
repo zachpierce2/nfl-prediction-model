@@ -1,6 +1,6 @@
 {
   "adapter": "official_explicit_game_v2",
-  "observed_at_utc": "2026-11-29T07:26:54.960123+00:00",
+  "observed_at_utc": "2026-11-29T10:02:20.603304+00:00",
   "schedule_upcoming_games": 24,
   "player_identity_rows": 111,
   "sources_attempted": 39,
@@ -15,7 +15,7 @@
       {
         "game_id": "2026_12_ATL_MIN",
         "kickoff_utc": "2026-11-29T18:00:00+00:00",
-        "latest_quote_at_utc": "2026-11-29T04:08:49.002551+00:00",
+        "latest_quote_at_utc": "2026-11-29T07:27:09.860014+00:00",
         "both_confirmed": false,
         "home": {
           "team": "MIN",
@@ -31,7 +31,7 @@
       {
         "game_id": "2026_12_BAL_HOU",
         "kickoff_utc": "2026-11-29T18:00:00+00:00",
-        "latest_quote_at_utc": "2026-11-29T04:08:49.002551+00:00",
+        "latest_quote_at_utc": "2026-11-29T07:27:09.860014+00:00",
         "both_confirmed": false,
         "home": {
           "team": "HOU",
@@ -47,7 +47,7 @@
       {
         "game_id": "2026_12_CAR_TB",
         "kickoff_utc": "2026-12-01T01:15:00+00:00",
-        "latest_quote_at_utc": "2026-11-29T04:08:49.002551+00:00",
+        "latest_quote_at_utc": "2026-11-29T07:27:09.860014+00:00",
         "both_confirmed": false,
         "home": {
           "team": "TB",
@@ -63,7 +63,7 @@
       {
         "game_id": "2026_12_LV_CLE",
         "kickoff_utc": "2026-11-30T01:20:00+00:00",
-        "latest_quote_at_utc": "2026-11-29T04:08:49.002551+00:00",
+        "latest_quote_at_utc": "2026-11-29T07:27:09.860014+00:00",
         "both_confirmed": false,
         "home": {
           "team": "CLE",
@@ -79,7 +79,7 @@
       {
         "game_id": "2026_12_NE_LAC",
         "kickoff_utc": "2026-11-29T21:05:00+00:00",
-        "latest_quote_at_utc": "2026-11-29T04:08:49.002551+00:00",
+        "latest_quote_at_utc": "2026-11-29T07:27:09.860014+00:00",
         "both_confirmed": false,
         "home": {
           "team": "LAC",
@@ -95,7 +95,7 @@
       {
         "game_id": "2026_12_NO_CIN",
         "kickoff_utc": "2026-11-29T18:00:00+00:00",
-        "latest_quote_at_utc": "2026-11-29T04:08:49.002551+00:00",
+        "latest_quote_at_utc": "2026-11-29T07:27:09.860014+00:00",
         "both_confirmed": false,
         "home": {
           "team": "CIN",
@@ -111,7 +111,7 @@
       {
         "game_id": "2026_12_NYG_IND",
         "kickoff_utc": "2026-11-29T18:00:00+00:00",
-        "latest_quote_at_utc": "2026-11-29T04:08:49.002551+00:00",
+        "latest_quote_at_utc": "2026-11-29T07:27:09.860014+00:00",
         "both_confirmed": false,
         "home": {
           "team": "IND",
@@ -127,7 +127,7 @@
       {
         "game_id": "2026_12_NYJ_MIA",
         "kickoff_utc": "2026-11-29T18:00:00+00:00",
-        "latest_quote_at_utc": "2026-11-29T04:08:49.002551+00:00",
+        "latest_quote_at_utc": "2026-11-29T07:27:09.860014+00:00",
         "both_confirmed": false,
         "home": {
           "team": "MIA",
@@ -143,7 +143,7 @@
       {
         "game_id": "2026_12_SEA_SF",
         "kickoff_utc": "2026-11-29T21:25:00+00:00",
-        "latest_quote_at_utc": "2026-11-29T04:08:49.002551+00:00",
+        "latest_quote_at_utc": "2026-11-29T07:27:09.860014+00:00",
         "both_confirmed": false,
         "home": {
           "team": "SF",
@@ -159,7 +159,7 @@
       {
         "game_id": "2026_12_TEN_JAX",
         "kickoff_utc": "2026-11-29T18:00:00+00:00",
-        "latest_quote_at_utc": "2026-11-29T04:08:49.002551+00:00",
+        "latest_quote_at_utc": "2026-11-29T07:27:09.860014+00:00",
         "both_confirmed": false,
         "home": {
           "team": "JAX",
@@ -175,7 +175,7 @@
       {
         "game_id": "2026_12_WAS_ARI",
         "kickoff_utc": "2026-11-29T21:25:00+00:00",
-        "latest_quote_at_utc": "2026-11-29T04:08:49.002551+00:00",
+        "latest_quote_at_utc": "2026-11-29T07:27:09.860014+00:00",
         "both_confirmed": false,
         "home": {
           "team": "ARI",
@@ -191,7 +191,7 @@
       {
         "game_id": "2026_13_KC_LA",
         "kickoff_utc": "2026-12-04T01:15:00+00:00",
-        "latest_quote_at_utc": "2026-11-29T04:08:49.002551+00:00",
+        "latest_quote_at_utc": "2026-11-29T07:27:09.860014+00:00",
         "both_confirmed": false,
         "home": {
           "team": "LAR",
@@ -224,7 +224,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_12_BAL_HOU",
@@ -240,7 +240,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_12_CAR_TB",
@@ -256,7 +256,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_12_LV_CLE",
@@ -272,7 +272,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_12_NE_LAC",
@@ -288,7 +288,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_12_NO_CIN",
@@ -304,7 +304,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_12_NYG_IND",
@@ -320,7 +320,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_12_NYJ_MIA",
@@ -336,7 +336,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_12_SEA_SF",
@@ -352,7 +352,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_12_TEN_JAX",
@@ -368,7 +368,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_12_WAS_ARI",
@@ -384,7 +384,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_13_BUF_NE",
@@ -400,7 +400,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_13_CAR_MIN",
@@ -416,7 +416,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_13_CIN_CLE",
@@ -432,7 +432,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_13_DET_ATL",
@@ -448,7 +448,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_13_GB_NO",
@@ -464,7 +464,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_13_HOU_PIT",
@@ -480,7 +480,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_13_JAX_CHI",
@@ -496,7 +496,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_13_KC_LA",
@@ -512,7 +512,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_13_LAC_TB",
@@ -528,7 +528,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_13_MIA_DEN",
@@ -544,7 +544,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_13_PHI_ARI",
@@ -560,7 +560,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_13_SF_NYG",
@@ -576,7 +576,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       },
       {
         "game_id": "2026_13_WAS_TEN",
@@ -592,7 +592,7 @@
           "qb_id": null,
           "status": "MISSING"
         },
-        "schedule_captured_at_utc": "2026-11-29T07:26:52.046541+00:00"
+        "schedule_captured_at_utc": "2026-11-29T10:02:18.447839+00:00"
       }
     ],
     "scope": "Every upcoming regular-season game in the current schedule over eight days",
