@@ -9,9 +9,9 @@
       "correct": 24
     },
     "360": {
-      "due": 24,
-      "captured": 11,
-      "quoted": 11,
+      "due": 27,
+      "captured": 14,
+      "quoted": 14,
       "graded_teams": 10,
       "named": 10,
       "correct": 10
@@ -663,6 +663,126 @@
         "360": {
           "home": "00-0029604",
           "away": "00-0039917"
+        }
+      }
+    },
+    {
+      "game": "2026_12_NE_LAC",
+      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE3",
+      "side": "yes",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5574",
+      "later_cost": "0.5773",
+      "cost_change": "0.0199",
+      "starters": {
+        "1440": {
+          "home": "00-0040464",
+          "away": "00-0038476"
+        },
+        "360": {
+          "home": "00-0040464",
+          "away": "00-0038476"
+        }
+      }
+    },
+    {
+      "game": "2026_12_NE_LAC",
+      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE3",
+      "side": "no",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.4875",
+      "later_cost": "0.4674",
+      "cost_change": "-0.0201",
+      "starters": {
+        "1440": {
+          "home": "00-0040464",
+          "away": "00-0038476"
+        },
+        "360": {
+          "home": "00-0040464",
+          "away": "00-0038476"
+        }
+      }
+    },
+    {
+      "game": "2026_12_WAS_ARI",
+      "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS7",
+      "side": "yes",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5275",
+      "later_cost": "0.5175",
+      "cost_change": "-0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0026300",
+          "away": "00-0039910"
+        },
+        "360": {
+          "home": "00-0026300",
+          "away": "00-0039910"
+        }
+      }
+    },
+    {
+      "game": "2026_12_WAS_ARI",
+      "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS7",
+      "side": "no",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5175",
+      "later_cost": "0.5275",
+      "cost_change": "0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0026300",
+          "away": "00-0039910"
+        },
+        "360": {
+          "home": "00-0026300",
+          "away": "00-0039910"
+        }
+      }
+    },
+    {
+      "game": "2026_12_SEA_SF",
+      "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA2",
+      "side": "yes",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5175",
+      "later_cost": "0.5075",
+      "cost_change": "-0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0036972",
+          "away": "00-0034869"
+        },
+        "360": {
+          "home": "00-0036972",
+          "away": "00-0034869"
+        }
+      }
+    },
+    {
+      "game": "2026_12_SEA_SF",
+      "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA2",
+      "side": "no",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5275",
+      "later_cost": "0.5375",
+      "cost_change": "0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0036972",
+          "away": "00-0034869"
+        },
+        "360": {
+          "home": "00-0036972",
+          "away": "00-0034869"
         }
       }
     }
