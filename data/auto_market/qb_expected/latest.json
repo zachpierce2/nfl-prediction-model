@@ -1,8 +1,8 @@
 {
   "version": "expected_qb_v1",
   "code_sha256": "2dcd4d383ea9a368b9684b333489b4a416b3765b5f60d3f8b2333dc067d3ffb0",
-  "snapshot_sha256": "7382e6755f786f41d390e0a2a4b993a1f4dc39e82fd8cbc50c7929848c6782f8",
-  "observed_at_utc": "2026-11-29T13:14:00.694156+00:00",
+  "snapshot_sha256": "f06001e9dfd9f160d57e8bb56b00360ffbf14d3ebf593552a66cc0d375c09c5c",
+  "observed_at_utc": "2026-11-29T15:57:07.867997+00:00",
   "upcoming_games": 24,
   "team_rows": 48,
   "status_counts": {
@@ -15,25 +15,25 @@
   "sources": {
     "schedule": {
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-      "observed_at_utc": "2026-11-29T13:13:55.060341+00:00",
-      "sha256": "03eb68b0eeb4303a55e68130e6d457fb619c4ea74234b87e2817eda7f558b513",
+      "observed_at_utc": "2026-11-29T15:57:02.546765+00:00",
+      "sha256": "b683d0f0971e1879cea5de65867e2dd9de08db5df117d5cc5217eabe56083275",
       "last_modified_utc": null
     },
     "depth": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
-      "observed_at_utc": "2026-11-29T13:13:55.905710+00:00",
+      "observed_at_utc": "2026-11-29T15:57:03.541417+00:00",
       "sha256": "519a7e4b073cca058d3724a78890d2d873a9745ae486a7384733a4a443a48099",
       "last_modified_utc": "2026-11-29T07:01:27+00:00"
     },
     "injuries": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-      "observed_at_utc": "2026-11-29T13:13:59.981687+00:00",
+      "observed_at_utc": "2026-11-29T15:57:07.265847+00:00",
       "sha256": "dc6dd6588189d0945d1916876b20985e56759e955ab6603fde31837eb1a2826e",
       "last_modified_utc": "2026-11-29T07:01:04+00:00"
     },
     "players": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "observed_at_utc": "2026-11-29T13:14:00.184998+00:00",
+      "observed_at_utc": "2026-11-29T15:57:07.417378+00:00",
       "sha256": "b10b0b7059736bf8a05ee32430ec108a12c454b9f828a0b8c7024a4f17694934",
       "last_modified_utc": "2026-11-28T16:50:59+00:00"
     }
