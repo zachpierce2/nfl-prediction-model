@@ -9,9 +9,9 @@
       "correct": 24
     },
     "360": {
-      "due": 18,
-      "captured": 5,
-      "quoted": 5,
+      "due": 24,
+      "captured": 11,
+      "quoted": 11,
       "graded_teams": 10,
       "named": 10,
       "correct": 10
@@ -423,6 +423,246 @@
         "90": {
           "home": "00-0034771",
           "away": "00-0039732"
+        }
+      }
+    },
+    {
+      "game": "2026_12_NO_CIN",
+      "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN10",
+      "side": "yes",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5275",
+      "later_cost": "0.5175",
+      "cost_change": "-0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0036442",
+          "away": "00-0040743"
+        },
+        "360": {
+          "home": "00-0036442",
+          "away": "00-0040743"
+        }
+      }
+    },
+    {
+      "game": "2026_12_NO_CIN",
+      "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN10",
+      "side": "no",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5175",
+      "later_cost": "0.5275",
+      "cost_change": "0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0036442",
+          "away": "00-0040743"
+        },
+        "360": {
+          "home": "00-0036442",
+          "away": "00-0040743"
+        }
+      }
+    },
+    {
+      "game": "2026_12_BAL_HOU",
+      "ticker": "KXNFLSPREAD-26NOV29BALHOU-HOU7",
+      "side": "yes",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5275",
+      "later_cost": "0.5275",
+      "cost_change": "0.0000",
+      "starters": {
+        "1440": {
+          "home": "00-0039163",
+          "away": "00-0033119"
+        },
+        "360": {
+          "home": "00-0039163",
+          "away": "00-0033119"
+        }
+      }
+    },
+    {
+      "game": "2026_12_BAL_HOU",
+      "ticker": "KXNFLSPREAD-26NOV29BALHOU-HOU7",
+      "side": "no",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5175",
+      "later_cost": "0.5175",
+      "cost_change": "0.0000",
+      "starters": {
+        "1440": {
+          "home": "00-0039163",
+          "away": "00-0033119"
+        },
+        "360": {
+          "home": "00-0039163",
+          "away": "00-0033119"
+        }
+      }
+    },
+    {
+      "game": "2026_12_NYG_IND",
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG6",
+      "side": "yes",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5175",
+      "later_cost": "0.4975",
+      "cost_change": "-0.0200",
+      "starters": {
+        "1440": {
+          "home": "00-0039164",
+          "away": "00-0039923"
+        },
+        "360": {
+          "home": "00-0039164",
+          "away": "00-0039923"
+        }
+      }
+    },
+    {
+      "game": "2026_12_NYG_IND",
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG6",
+      "side": "no",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5275",
+      "later_cost": "0.5475",
+      "cost_change": "0.0200",
+      "starters": {
+        "1440": {
+          "home": "00-0039164",
+          "away": "00-0039923"
+        },
+        "360": {
+          "home": "00-0039164",
+          "away": "00-0039923"
+        }
+      }
+    },
+    {
+      "game": "2026_12_TEN_JAX",
+      "ticker": "KXNFLSPREAD-26NOV29TENJAC-JAC14",
+      "side": "yes",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5475",
+      "later_cost": "0.5375",
+      "cost_change": "-0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0036971",
+          "away": "00-0040676"
+        },
+        "360": {
+          "home": "00-0036971",
+          "away": "00-0040676"
+        }
+      }
+    },
+    {
+      "game": "2026_12_TEN_JAX",
+      "ticker": "KXNFLSPREAD-26NOV29TENJAC-JAC14",
+      "side": "no",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.4975",
+      "later_cost": "0.5075",
+      "cost_change": "0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0036971",
+          "away": "00-0040676"
+        },
+        "360": {
+          "home": "00-0036971",
+          "away": "00-0040676"
+        }
+      }
+    },
+    {
+      "game": "2026_12_NYJ_MIA",
+      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ6",
+      "side": "yes",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5275",
+      "later_cost": "0.5375",
+      "cost_change": "0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0040014",
+          "away": "00-0030565"
+        },
+        "360": {
+          "home": "00-0040014",
+          "away": "00-0030565"
+        }
+      }
+    },
+    {
+      "game": "2026_12_NYJ_MIA",
+      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ6",
+      "side": "no",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5175",
+      "later_cost": "0.5075",
+      "cost_change": "-0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0040014",
+          "away": "00-0030565"
+        },
+        "360": {
+          "home": "00-0040014",
+          "away": "00-0030565"
+        }
+      }
+    },
+    {
+      "game": "2026_12_ATL_MIN",
+      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
+      "side": "yes",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5375",
+      "later_cost": "0.5275",
+      "cost_change": "-0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0029604",
+          "away": "00-0039917"
+        },
+        "360": {
+          "home": "00-0029604",
+          "away": "00-0039917"
+        }
+      }
+    },
+    {
+      "game": "2026_12_ATL_MIN",
+      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
+      "side": "no",
+      "earlier": 1440,
+      "later": 360,
+      "earlier_cost": "0.5075",
+      "later_cost": "0.5175",
+      "cost_change": "0.0100",
+      "starters": {
+        "1440": {
+          "home": "00-0029604",
+          "away": "00-0039917"
+        },
+        "360": {
+          "home": "00-0029604",
+          "away": "00-0039917"
         }
       }
     }
