@@ -1,7 +1,7 @@
 {
-  "matched_games": 17,
+  "matched_games": 27,
   "games_with_positive_sportsbook_edge": 1,
-  "awaiting_settlement": 0,
+  "awaiting_settlement": 10,
   "paired": {
     "comparable": 17,
     "excluded_settlements": 0,

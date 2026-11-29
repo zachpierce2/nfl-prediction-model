@@ -1,9 +1,10 @@
 {
   "groups": {
     "EPA adds": {
-      "games": 2,
+      "games": 7,
       "closing_coverage": {
-        "usable": 2
+        "usable": 2,
+        "pending": 5
       },
       "sportsbooks": {
         "trades": 0,
@@ -14,7 +15,7 @@
         "net_paper_dollars": 0.0
       },
       "sportsbooks_epa_blend": {
-        "trades": 2,
+        "trades": 7,
         "usable_closes": 2,
         "beat_close": 0,
         "mean_advantage_cents": -2.75,
@@ -85,9 +86,10 @@
       }
     },
     "both pass": {
-      "games": 14,
+      "games": 19,
       "closing_coverage": {
-        "usable": 14
+        "usable": 14,
+        "pending": 5
       },
       "sportsbooks": {
         "trades": 0,
@@ -429,6 +431,44 @@
       }
     },
     {
+      "game": "2026_12_ATL_MIN",
+      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
+      "entry_time": "2026-11-28T19:04:35.759241+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": null
+        }
+      }
+    },
+    {
+      "game": "2026_12_BAL_HOU",
+      "ticker": "KXNFLSPREAD-26NOV29BALHOU-HOU7",
+      "entry_time": "2026-11-28T19:04:36.237720+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": null
+        }
+      }
+    },
+    {
       "game": "2026_12_CHI_DET",
       "ticker": "KXNFLSPREAD-26NOV26CHIDET-CHI2",
       "entry_time": "2026-11-25T19:06:06.674823+00:00",
@@ -541,6 +581,110 @@
       }
     },
     {
+      "game": "2026_12_LV_CLE",
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE6",
+      "entry_time": "2026-11-29T01:25:57.666816+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "no",
+          "net_paper_dollars": null,
+          "entry_cost": 0.5075,
+          "available": "29733.30",
+          "p_yes": 0.4796046884300353
+        }
+      }
+    },
+    {
+      "game": "2026_12_NE_LAC",
+      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE4",
+      "entry_time": "2026-11-29T01:25:58.026748+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "no",
+          "net_paper_dollars": null,
+          "entry_cost": 0.5574,
+          "available": "380149.00",
+          "p_yes": 0.3973229211907585
+        }
+      }
+    },
+    {
+      "game": "2026_12_NO_CIN",
+      "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN10",
+      "entry_time": "2026-11-28T19:04:36.614229+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": null
+        }
+      }
+    },
+    {
+      "game": "2026_12_NYG_IND",
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG6",
+      "entry_time": "2026-11-28T19:04:37.094455+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": null
+        }
+      }
+    },
+    {
+      "game": "2026_12_NYJ_MIA",
+      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ6",
+      "entry_time": "2026-11-28T19:04:37.462512+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "no",
+          "net_paper_dollars": null,
+          "entry_cost": 0.5175,
+          "available": "646322.76",
+          "p_yes": 0.46116361488481983
+        }
+      }
+    },
+    {
       "game": "2026_12_PHI_DAL",
       "ticker": "KXNFLSPREAD-26NOV26PHIDAL-DAL9",
       "entry_time": "2026-11-25T22:07:56.416004+00:00",
@@ -563,6 +707,69 @@
         "sportsbooks_epa_blend": {
           "side": "pass",
           "net_paper_dollars": 0.0
+        }
+      }
+    },
+    {
+      "game": "2026_12_SEA_SF",
+      "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA2",
+      "entry_time": "2026-11-28T21:57:16.414691+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "no",
+          "net_paper_dollars": null,
+          "entry_cost": 0.5375,
+          "available": "74981.16",
+          "p_yes": 0.41410801132886677
+        }
+      }
+    },
+    {
+      "game": "2026_12_TEN_JAX",
+      "ticker": "KXNFLSPREAD-26NOV29TENJAC-JAC15",
+      "entry_time": "2026-11-28T19:04:37.910713+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "yes",
+          "net_paper_dollars": null,
+          "entry_cost": 0.4875,
+          "available": "260220.40",
+          "p_yes": 0.4922314389172809
+        }
+      }
+    },
+    {
+      "game": "2026_12_WAS_ARI",
+      "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS7",
+      "entry_time": "2026-11-28T21:57:16.769224+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": null
         }
       }
     }
