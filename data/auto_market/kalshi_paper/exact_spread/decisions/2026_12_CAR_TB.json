@@ -1,0 +1,216 @@
+{
+  "game": "2026_12_CAR_TB",
+  "ticker": "KXNFLSPREAD-26NOV30CARTB-TB4",
+  "forecast": {
+    "game_id": "2026_12_CAR_TB",
+    "quote_id": "7e00f0c9208b2bda854036c3",
+    "home_team": "TB",
+    "away_team": "CAR",
+    "sportsbook": "DraftKings",
+    "home_line": "-3.0",
+    "home_price_american": "-105",
+    "away_line": "3.0",
+    "away_price_american": "-115",
+    "adjustment": "0.016832660841610975",
+    "predicted_home_margin": "3.016832660841611",
+    "home_model_spread": "-3.016832660841611",
+    "captured_at_utc": "2026-11-24T19:56:45.641178+00:00",
+    "kickoff_utc": "2026-12-01T01:15:00+00:00",
+    "forecast_created_at_utc": "2026-11-24T19:56:48.493664+00:00",
+    "history_last_scored_date": "2026-11-23",
+    "snapshot_id": "20261124T195645641178Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "45475411527",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "a738e33a2c4ba6a375c84f84467eead08589bb25b559c09cf0d70b28b19c20b1",
+    "epa_inputs_sha256": "728d66749a58a29abd49fcd352b474bbe71dcafb58020632204c150b4e624d56",
+    "adj_off_epa_diff": "-0.05884098267247616",
+    "adj_def_epa_diff": "0.11736147133035164",
+    "adj_off_success_diff": "-0.0191641552776013",
+    "adj_def_success_diff": "0.026844522275124717"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-03T01:15:00Z",
+    "created_time": "2026-11-24T02:00:42.025409Z",
+    "custom_strike": {
+      "football_team": "1105fa0d-c798-4020-9e24-f377a334b3d9"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26NOV30CARTB",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-01T04:15:00Z",
+    "expiration_value": "",
+    "floor_strike": 3.5,
+    "last_price_dollars": "0.5000",
+    "latest_expiration_time": "2026-12-03T01:15:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5200",
+    "no_bid_dollars": "0.5000",
+    "no_sub_title": "Tampa Bay wins by over 3.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-01T04:15:00Z",
+    "open_interest_fp": "270623.77",
+    "open_time": "2026-11-24T02:05:00Z",
+    "previous_price_dollars": "0.4500",
+    "previous_yes_ask_dollars": "0.4600",
+    "previous_yes_bid_dollars": "0.4500",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Tampa Bay wins by more than 3.5 points in the Carolina vs Tampa Bay Pro Football game originally scheduled for Nov 30, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26NOV30CARTB-TB4",
+    "title": "Tampa Bay wins by over 3.5 points?",
+    "updated_time": "2026-11-24T02:05:01.114207Z",
+    "volume_24h_fp": "57109.18",
+    "volume_fp": "275515.86",
+    "yes_ask_dollars": "0.5000",
+    "yes_ask_size_fp": "758684.01",
+    "yes_bid_dollars": "0.4800",
+    "yes_bid_size_fp": "1371011.12",
+    "yes_sub_title": "Tampa Bay wins by over 3.5 points"
+  },
+  "sign": 1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+      "game_id": "2026_12_CAR_TB",
+      "home_team": "TB",
+      "away_team": "CAR",
+      "bookmaker_key": "draftkings",
+      "sportsbook": "DraftKings",
+      "home_line": -3.5,
+      "home_price_american": -101,
+      "away_line": 3.5,
+      "away_price_american": -118,
+      "provider_updated_at_utc": "2026-11-30T04:32:23+00:00",
+      "captured_at_utc": "2026-11-30T04:32:36.303041+00:00",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "snapshot_id": "20261130T043236303041Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "49415b2320b000b1d3a25515"
+    },
+    {
+      "provider_event_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+      "game_id": "2026_12_CAR_TB",
+      "home_team": "TB",
+      "away_team": "CAR",
+      "bookmaker_key": "betmgm",
+      "sportsbook": "BetMGM",
+      "home_line": -3.5,
+      "home_price_american": -102,
+      "away_line": 3.5,
+      "away_price_american": -118,
+      "provider_updated_at_utc": "2026-11-30T04:32:23+00:00",
+      "captured_at_utc": "2026-11-30T04:32:36.303041+00:00",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "snapshot_id": "20261130T043236303041Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "da0f50d93bf043b623207176"
+    },
+    {
+      "provider_event_id": "2cdaecba7c0bff9b58a48a82e6ee17a7",
+      "game_id": "2026_12_CAR_TB",
+      "home_team": "TB",
+      "away_team": "CAR",
+      "bookmaker_key": "bovada",
+      "sportsbook": "Bovada",
+      "home_line": -3.5,
+      "home_price_american": -108,
+      "away_line": 3.5,
+      "away_price_american": -112,
+      "provider_updated_at_utc": "2026-11-30T04:31:45+00:00",
+      "captured_at_utc": "2026-11-30T04:32:36.303041+00:00",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "snapshot_id": "20261130T043236303041Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "9921805dd4158eee2b0f8792"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.5000",
+        "758722.76"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.4800",
+        "1371011.12"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-11-30T04:32:41.606980+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.4802126402835204,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.4826358742837298,
+      "offers": {
+        "yes": {
+          "ask": "0.5000",
+          "available": "758722.76",
+          "fee": "0.0175",
+          "probability": 0.4826358742837298,
+          "net_expected_dollars": -0.03486412571627018
+        },
+        "no": {
+          "ask": "0.5200",
+          "available": "1371011.12",
+          "fee": "0.0175",
+          "probability": 0.5173641257162702,
+          "net_expected_dollars": -0.02013587428372976
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.4814242572836251,
+      "offers": {
+        "yes": {
+          "ask": "0.5000",
+          "available": "758722.76",
+          "fee": "0.0175",
+          "probability": 0.4814242572836251,
+          "net_expected_dollars": -0.03607574271637487
+        },
+        "no": {
+          "ask": "0.5200",
+          "available": "1371011.12",
+          "fee": "0.0175",
+          "probability": 0.5185757427163749,
+          "net_expected_dollars": -0.018924257283625123
+        }
+      },
+      "decision": "pass"
+    }
+  },
+  "movement_v1": {
+    "status": "insufficient_books",
+    "direction": null,
+    "common_books": 0,
+    "up": 0,
+    "down": 0,
+    "median_change_pp": null,
+    "previous_quotes": [],
+    "current_quote_ids": [],
+    "previous_snapshot": "20261130T013238493446Z",
+    "current_snapshot": "20261130T043236303041Z",
+    "decision": "pass"
+  }
+}
