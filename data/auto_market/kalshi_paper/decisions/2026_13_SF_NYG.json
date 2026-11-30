@@ -1,0 +1,205 @@
+{
+  "comparison": {
+    "model": {
+      "p_yes": 0.5363260484347312,
+      "decision": "pass",
+      "offers": {
+        "yes": {
+          "ask": "0.5400",
+          "available": "404.00",
+          "fee": "0.0174",
+          "probability": 0.5363260484347312,
+          "net_expected_dollars": -0.02107395156526881
+        },
+        "no": {
+          "ask": "0.4800",
+          "available": "10.00",
+          "fee": "0.0175",
+          "probability": 0.4636739515652688,
+          "net_expected_dollars": -0.03382604843473119
+        }
+      }
+    },
+    "market": {
+      "p_yes": 0.53,
+      "decision": "pass",
+      "offers": {
+        "yes": {
+          "ask": "0.5400",
+          "available": "404.00",
+          "fee": "0.0174",
+          "probability": 0.53,
+          "net_expected_dollars": -0.02739999999999998
+        },
+        "no": {
+          "ask": "0.4800",
+          "available": "10.00",
+          "fee": "0.0175",
+          "probability": 0.47,
+          "net_expected_dollars": -0.027500000000000024
+        }
+      }
+    },
+    "blend": {
+      "p_yes": 0.5331630242173656,
+      "decision": "pass",
+      "offers": {
+        "yes": {
+          "ask": "0.5400",
+          "available": "404.00",
+          "fee": "0.0174",
+          "probability": 0.5331630242173656,
+          "net_expected_dollars": -0.024236975782634396
+        },
+        "no": {
+          "ask": "0.4800",
+          "available": "10.00",
+          "fee": "0.0175",
+          "probability": 0.4668369757826344,
+          "net_expected_dollars": -0.03066302421736561
+        }
+      }
+    },
+    "agreement_v1": {
+      "p_yes": 0.5331630242173656,
+      "decision": "pass",
+      "offers": {
+        "yes": {
+          "ask": "0.5400",
+          "available": "404.00",
+          "fee": "0.0174",
+          "probability": 0.5331630242173656,
+          "net_expected_dollars": -0.024236975782634396
+        },
+        "no": {
+          "ask": "0.4800",
+          "available": "10.00",
+          "fee": "0.0175",
+          "probability": 0.4668369757826344,
+          "net_expected_dollars": -0.03066302421736561
+        }
+      }
+    }
+  },
+  "status": "RECORDED",
+  "captured_at": "2026-11-30T01:34:01.716168+00:00",
+  "forecast": {
+    "game_id": "2026_13_SF_NYG",
+    "quote_id": "d7d84e5115acb94595836e6f",
+    "home_team": "NYG",
+    "away_team": "SF",
+    "sportsbook": "DraftKings",
+    "home_line": "6.0",
+    "home_price_american": "-110",
+    "away_line": "-6.0",
+    "away_price_american": "-110",
+    "adjustment": "-0.4372777485055714",
+    "predicted_home_margin": "-6.437277748505571",
+    "home_model_spread": "6.437277748505571",
+    "captured_at_utc": "2026-11-30T01:32:38.493446+00:00",
+    "kickoff_utc": "2026-12-06T18:00:00+00:00",
+    "forecast_created_at_utc": "2026-11-30T01:32:41.293210+00:00",
+    "history_last_scored_date": "2026-11-27",
+    "snapshot_id": "20261130T013238493446Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "46335412854",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "6bf9851e4e7f7823306b174cacd91e3828747d19b3962ec13d40bd7651120ffa",
+    "epa_inputs_sha256": "79daca883b294de6b80faa7123f2cb880dec80942d5c124b1d471f1b4bf0d92d",
+    "adj_off_epa_diff": "-0.13745668448498485",
+    "adj_def_epa_diff": "0.003987245499171954",
+    "adj_off_success_diff": "-0.0853921873065796",
+    "adj_def_success_diff": "0.0042954832581982415"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-08T18:00:00Z",
+    "created_time": "2026-11-29T23:03:58.098198Z",
+    "custom_strike": {
+      "football_team": "bfaa7639-8bdf-47b2-8d28-98d2cdbefbcb"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC06SFNYG",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-06T21:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 5.5,
+    "last_price_dollars": "0.5400",
+    "latest_expiration_time": "2026-12-08T18:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.4800",
+    "no_bid_dollars": "0.4600",
+    "no_sub_title": "San Francisco wins by over 5.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-06T21:00:00Z",
+    "open_interest_fp": "760.55",
+    "open_time": "2026-11-29T23:06:00Z",
+    "previous_price_dollars": "0.0000",
+    "previous_yes_ask_dollars": "0.0000",
+    "previous_yes_bid_dollars": "0.0000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If San Francisco wins by more than 5.5 points in the San Francisco vs New York G Pro Football game originally scheduled for Dec 6, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC06SFNYG-SF6",
+    "title": "San Francisco wins by over 5.5 points?",
+    "updated_time": "2026-11-29T23:06:00.84902Z",
+    "volume_24h_fp": "778.95",
+    "volume_fp": "778.95",
+    "yes_ask_dollars": "0.5400",
+    "yes_ask_size_fp": "404.00",
+    "yes_bid_dollars": "0.5200",
+    "yes_bid_size_fp": "10.00",
+    "yes_sub_title": "San Francisco wins by over 5.5 points"
+  },
+  "book": {
+    "no_dollars": [
+      [
+        "0.4600",
+        "404.00"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.5200",
+        "10.00"
+      ]
+    ]
+  },
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "residual_games": 1693,
+  "source_sha256": "b6e978b5ccac305732e63d972d9b99216acbb3f7e14e597dce37627b9c853b72",
+  "p_yes": 0.5363260484347312,
+  "offers": {
+    "yes": {
+      "ask": "0.5400",
+      "available": "404.00",
+      "fee": "0.0174",
+      "probability": 0.5363260484347312,
+      "net_expected_dollars": -0.02107395156526881
+    },
+    "no": {
+      "ask": "0.4800",
+      "available": "10.00",
+      "fee": "0.0175",
+      "probability": 0.4636739515652688,
+      "net_expected_dollars": -0.03382604843473119
+    }
+  },
+  "decision": "pass",
+  "contracts": 0
+}
