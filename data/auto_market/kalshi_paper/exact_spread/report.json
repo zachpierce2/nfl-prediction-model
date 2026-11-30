@@ -1,21 +1,21 @@
 {
-  "matched_games": 27,
+  "matched_games": 28,
   "games_with_positive_sportsbook_edge": 1,
-  "awaiting_settlement": 10,
+  "awaiting_settlement": 1,
   "paired": {
-    "comparable": 17,
+    "comparable": 27,
     "excluded_settlements": 0,
     "sportsbooks": {
       "trades": 1,
-      "passes": 16,
+      "passes": 26,
       "net_paper_dollars": -0.4774,
-      "brier": 0.2543640998590678
+      "brier": 0.25372838104263545
     },
     "sportsbooks_epa_blend": {
-      "trades": 3,
-      "passes": 14,
-      "net_paper_dollars": 0.4976,
-      "brier": 0.25119050559090256
+      "trades": 8,
+      "passes": 19,
+      "net_paper_dollars": 0.8902,
+      "brier": 0.25174287242019044
     }
   },
   "games": [
@@ -236,6 +236,42 @@
       }
     },
     {
+      "game": "2026_12_ATL_MIN",
+      "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5118314862779082,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.23830849778963614
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5149234218158589,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.23529928670283512
+        }
+      }
+    },
+    {
+      "game": "2026_12_BAL_HOU",
+      "ticker": "KXNFLSPREAD-26NOV29BALHOU-HOU7",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5054504229528212,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2554801300631858
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5052355481568596,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2552629591213624
+        }
+      }
+    },
+    {
       "game": "2026_12_CHI_DET",
       "ticker": "KXNFLSPREAD-26NOV26CHIDET-CHI2",
       "comparison": {
@@ -308,6 +344,96 @@
       }
     },
     {
+      "game": "2026_12_LV_CLE",
+      "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE6",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5038047696539276,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.25381924592604704
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.4796046884300353,
+          "decision": "no",
+          "net_dollars": 0.4925,
+          "brier": 0.23002065716407122
+        }
+      }
+    },
+    {
+      "game": "2026_12_NE_LAC",
+      "ticker": "KXNFLSPREAD-26NOV29NELAC-NE4",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.4739134147382802,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2767670951923368
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.3973229211907585,
+          "decision": "no",
+          "net_dollars": -0.5574,
+          "brier": 0.36321966132204064
+        }
+      }
+    },
+    {
+      "game": "2026_12_NO_CIN",
+      "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN10",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5077399380804954,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24231996856099447
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5226236607118366,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.22788816931216765
+        }
+      }
+    },
+    {
+      "game": "2026_12_NYG_IND",
+      "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG6",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.4961773346166535,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2461919473872865
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5162516915256923,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.26651580900313854
+        }
+      }
+    },
+    {
+      "game": "2026_12_NYJ_MIA",
+      "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ6",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.25
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.46116361488481983,
+          "decision": "no",
+          "net_dollars": -0.5175,
+          "brier": 0.2903446499239948
+        }
+      }
+    },
+    {
       "game": "2026_12_PHI_DAL",
       "ticker": "KXNFLSPREAD-26NOV26PHIDAL-DAL9",
       "comparison": {
@@ -322,6 +448,60 @@
           "decision": "pass",
           "net_dollars": 0.0,
           "brier": 0.25728803132595957
+        }
+      }
+    },
+    {
+      "game": "2026_12_SEA_SF",
+      "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA2",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.4956702459300312,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2456889927003376
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.41410801132886677,
+          "decision": "no",
+          "net_dollars": 0.4625,
+          "brier": 0.17148544504674884
+        }
+      }
+    },
+    {
+      "game": "2026_12_TEN_JAX",
+      "ticker": "KXNFLSPREAD-26NOV29TENJAC-JAC15",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.4782608695652174,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2722117202268431
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.4922314389172809,
+          "decision": "yes",
+          "net_dollars": 0.5125,
+          "brier": 0.2578289116240151
+        }
+      }
+    },
+    {
+      "game": "2026_12_WAS_ARI",
+      "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS7",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5043297540699688,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2456889927003376
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5215092361607966,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.22895341107942432
         }
       }
     }

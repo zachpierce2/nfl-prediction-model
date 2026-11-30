@@ -1,0 +1,10 @@
+{
+  "status": "usable",
+  "end_period_ts": 1795975140,
+  "yes_bid": "0.4300",
+  "yes_ask": "0.4400",
+  "yes_midpoint": "0.4350",
+  "seconds_before_kickoff": 60.0,
+  "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG6",
+  "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26NOV29NYGIND-NYG6/candlesticks?start_ts=1795974900&end_ts=1795975199&period_interval=1"
+}

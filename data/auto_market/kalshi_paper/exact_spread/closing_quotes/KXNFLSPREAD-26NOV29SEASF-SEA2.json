@@ -1,0 +1,10 @@
+{
+  "status": "usable",
+  "end_period_ts": 1795987440,
+  "yes_bid": "0.4700",
+  "yes_ask": "0.4800",
+  "yes_midpoint": "0.4750",
+  "seconds_before_kickoff": 60.0,
+  "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA2",
+  "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26NOV29SEASF-SEA2/candlesticks?start_ts=1795987200&end_ts=1795987499&period_interval=1"
+}

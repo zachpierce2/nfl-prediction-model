@@ -1,16 +1,16 @@
 {
   "coverage": {
-    "insufficient_books": 12,
+    "insufficient_books": 13,
     "comparable": 15
   },
   "all_entries": {
-    "games": 27,
+    "games": 28,
     "baseline": {
       "trades": 1,
       "usable_closes": 1,
       "mean_advantage_cents": -2.24,
       "beat_close": 0,
-      "settled_games": 17,
+      "settled_games": 27,
       "net_paper_dollars": -0.4774
     },
     "filtered": {
@@ -18,7 +18,7 @@
       "usable_closes": 0,
       "mean_advantage_cents": null,
       "beat_close": 0,
-      "settled_games": 17,
+      "settled_games": 27,
       "net_paper_dollars": 0
     }
   },
@@ -29,7 +29,7 @@
       "usable_closes": 0,
       "mean_advantage_cents": null,
       "beat_close": 0,
-      "settled_games": 10,
+      "settled_games": 15,
       "net_paper_dollars": 0
     },
     "filtered": {
@@ -37,7 +37,7 @@
       "usable_closes": 0,
       "mean_advantage_cents": null,
       "beat_close": 0,
-      "settled_games": 10,
+      "settled_games": 15,
       "net_paper_dollars": 0
     }
   },
@@ -257,15 +257,15 @@
       "game": "2026_12_ATL_MIN",
       "ticker": "KXNFLSPREAD-26NOV29ATLMIN-MIN7",
       "status": "insufficient_books",
-      "close_status": "pending",
+      "close_status": "usable",
       "baseline": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       },
       "filtered": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       }
     },
@@ -273,6 +273,22 @@
       "game": "2026_12_BAL_HOU",
       "ticker": "KXNFLSPREAD-26NOV29BALHOU-HOU7",
       "status": "comparable",
+      "close_status": "usable",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_12_CAR_TB",
+      "ticker": "KXNFLSPREAD-26NOV30CARTB-TB4",
+      "status": "insufficient_books",
       "close_status": "pending",
       "baseline": {
         "side": "pass",
@@ -353,15 +369,15 @@
       "game": "2026_12_LV_CLE",
       "ticker": "KXNFLSPREAD-26NOV29LVCLE-CLE6",
       "status": "insufficient_books",
-      "close_status": "pending",
+      "close_status": "usable",
       "baseline": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       },
       "filtered": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       }
     },
@@ -369,15 +385,15 @@
       "game": "2026_12_NE_LAC",
       "ticker": "KXNFLSPREAD-26NOV29NELAC-NE4",
       "status": "insufficient_books",
-      "close_status": "pending",
+      "close_status": "usable",
       "baseline": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       },
       "filtered": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       }
     },
@@ -385,15 +401,15 @@
       "game": "2026_12_NO_CIN",
       "ticker": "KXNFLSPREAD-26NOV29NOCIN-CIN10",
       "status": "insufficient_books",
-      "close_status": "pending",
+      "close_status": "usable",
       "baseline": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       },
       "filtered": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       }
     },
@@ -401,15 +417,15 @@
       "game": "2026_12_NYG_IND",
       "ticker": "KXNFLSPREAD-26NOV29NYGIND-NYG6",
       "status": "comparable",
-      "close_status": "pending",
+      "close_status": "usable",
       "baseline": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       },
       "filtered": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       }
     },
@@ -417,15 +433,15 @@
       "game": "2026_12_NYJ_MIA",
       "ticker": "KXNFLSPREAD-26NOV29NYJMIA-NYJ6",
       "status": "comparable",
-      "close_status": "pending",
+      "close_status": "usable",
       "baseline": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       },
       "filtered": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       }
     },
@@ -449,15 +465,15 @@
       "game": "2026_12_SEA_SF",
       "ticker": "KXNFLSPREAD-26NOV29SEASF-SEA2",
       "status": "comparable",
-      "close_status": "pending",
+      "close_status": "usable",
       "baseline": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       },
       "filtered": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       }
     },
@@ -465,15 +481,15 @@
       "game": "2026_12_TEN_JAX",
       "ticker": "KXNFLSPREAD-26NOV29TENJAC-JAC15",
       "status": "insufficient_books",
-      "close_status": "pending",
+      "close_status": "usable",
       "baseline": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       },
       "filtered": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       }
     },
@@ -481,15 +497,15 @@
       "game": "2026_12_WAS_ARI",
       "ticker": "KXNFLSPREAD-26NOV29WASARI-WAS7",
       "status": "comparable",
-      "close_status": "pending",
+      "close_status": "usable",
       "baseline": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       },
       "filtered": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       }
     }
