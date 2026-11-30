@@ -1,8 +1,8 @@
 {
   "version": "expected_qb_v1",
   "code_sha256": "2dcd4d383ea9a368b9684b333489b4a416b3765b5f60d3f8b2333dc067d3ffb0",
-  "snapshot_sha256": "d50a845eacda48a715af3732aa4b7f2e175dddbd8932e64481b4f282981a6258",
-  "observed_at_utc": "2026-11-30T19:19:41.087361+00:00",
+  "snapshot_sha256": "93de7becce982d351a86324aea507dfa045a82ba4d4d02df58b3f6cf75de4ef7",
+  "observed_at_utc": "2026-11-30T22:12:41.903693+00:00",
   "upcoming_games": 15,
   "team_rows": 30,
   "status_counts": {
@@ -15,27 +15,27 @@
   "sources": {
     "schedule": {
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-      "observed_at_utc": "2026-11-30T19:19:35.538767+00:00",
-      "sha256": "e40943395c0ead41d2b7308b88185c19d3eeabdedf6fbf3d280861715b79c9ff",
+      "observed_at_utc": "2026-11-30T22:12:36.139684+00:00",
+      "sha256": "364b424960e847b5abbe385e3f18f036855f5922e974bbc044f9518da636c112",
       "last_modified_utc": null
     },
     "depth": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
-      "observed_at_utc": "2026-11-30T19:19:36.942911+00:00",
+      "observed_at_utc": "2026-11-30T22:12:37.095089+00:00",
       "sha256": "b98ef79b65b03584b432ffb558b960b7539d7f61c869967f880bed2142baca78",
       "last_modified_utc": "2026-11-30T07:01:27+00:00"
     },
     "injuries": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-      "observed_at_utc": "2026-11-30T19:19:40.435079+00:00",
+      "observed_at_utc": "2026-11-30T22:12:41.207578+00:00",
       "sha256": "dc6dd6588189d0945d1916876b20985e56759e955ab6603fde31837eb1a2826e",
       "last_modified_utc": "2026-11-30T07:01:15+00:00"
     },
     "players": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "observed_at_utc": "2026-11-30T19:19:40.632488+00:00",
-      "sha256": "e2b87458866ba8ff00cd9dc2025c0bc707a2227a5f121ed908c68c836ee61c2e",
-      "last_modified_utc": "2026-11-29T20:42:32+00:00"
+      "observed_at_utc": "2026-11-30T22:12:41.369652+00:00",
+      "sha256": "c66ed212a40ef6a61e6181b61654119289ab874e66238f2223b33dd274707cbe",
+      "last_modified_utc": "2026-11-30T21:22:39+00:00"
     }
   },
   "limitations": [
