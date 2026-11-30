@@ -1,20 +1,20 @@
 {
   "cutoffs": {
     "1440": {
-      "due": 28,
+      "due": 29,
       "captured": 23,
       "quoted": 23,
-      "graded_teams": 26,
-      "named": 24,
-      "correct": 24
+      "graded_teams": 38,
+      "named": 36,
+      "correct": 36
     },
     "360": {
       "due": 28,
       "captured": 15,
       "quoted": 15,
-      "graded_teams": 10,
-      "named": 10,
-      "correct": 10
+      "graded_teams": 22,
+      "named": 22,
+      "correct": 22
     },
     "90": {
       "due": 28,
