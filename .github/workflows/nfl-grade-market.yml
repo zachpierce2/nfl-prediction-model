@@ -50,6 +50,10 @@ jobs:
       - name: Publish primary market + EPA output
         run: python publish_primary.py grade
 
+      - name: Update frozen three-way forward comparison
+        continue-on-error: true
+        run: python forward_edge.py
+
       - name: Kalshi paper grade
         run: python kalshi_paper.py grade
 
