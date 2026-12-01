@@ -27,3 +27,4 @@ game_id,primary_side,primary_grade,primary_price,primary_units,consensus_side,co
 2026_12_WAS_ARI,away,WIN,-109.0,0.9174311926605505,away,WIN,-109.0,0.9174311926605505,False
 2026_12_SEA_SF,home,PUSH,-120.0,0.0,home,PUSH,-120.0,0.0,False
 2026_12_LV_CLE,away,WIN,-114.0,0.8771929824561403,away,WIN,-114.0,0.8771929824561403,False
+2026_12_CAR_TB,home,LOSS,-105.0,-1.0,home,LOSS,-105.0,-1.0,False

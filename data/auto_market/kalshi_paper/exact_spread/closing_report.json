@@ -87,15 +87,14 @@
     "both pass": {
       "games": 20,
       "closing_coverage": {
-        "usable": 19,
-        "pending": 1
+        "usable": 20
       },
       "sportsbooks": {
         "trades": 0,
         "usable_closes": 0,
         "beat_close": 0,
         "mean_advantage_cents": null,
-        "settled_games": 19,
+        "settled_games": 20,
         "net_paper_dollars": 0.0
       },
       "sportsbooks_epa_blend": {
@@ -103,7 +102,7 @@
         "usable_closes": 0,
         "beat_close": 0,
         "mean_advantage_cents": null,
-        "settled_games": 19,
+        "settled_games": 20,
         "net_paper_dollars": 0.0
       }
     }
@@ -487,16 +486,23 @@
       "entry_time": "2026-11-30T04:32:41.606980+00:00",
       "group": "both pass",
       "closing_quote": {
-        "status": "pending"
+        "status": "usable",
+        "end_period_ts": 1796087640,
+        "yes_bid": "0.4800",
+        "yes_ask": "0.4900",
+        "yes_midpoint": "0.4850",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26NOV30CARTB-TB4",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26NOV30CARTB-TB4/candlesticks?start_ts=1796087400&end_ts=1796087699&period_interval=1"
       },
       "arms": {
         "sportsbooks": {
           "side": "pass",
-          "net_paper_dollars": null
+          "net_paper_dollars": 0.0
         },
         "sportsbooks_epa_blend": {
           "side": "pass",
-          "net_paper_dollars": null
+          "net_paper_dollars": 0.0
         }
       }
     },

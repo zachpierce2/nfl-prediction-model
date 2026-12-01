@@ -1,0 +1,10 @@
+{
+  "status": "usable",
+  "end_period_ts": 1796087640,
+  "yes_bid": "0.4800",
+  "yes_ask": "0.4900",
+  "yes_midpoint": "0.4850",
+  "seconds_before_kickoff": 60.0,
+  "ticker": "KXNFLSPREAD-26NOV30CARTB-TB4",
+  "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26NOV30CARTB-TB4/candlesticks?start_ts=1796087400&end_ts=1796087699&period_interval=1"
+}
