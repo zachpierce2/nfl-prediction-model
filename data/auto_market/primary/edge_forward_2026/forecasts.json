@@ -306,5 +306,27 @@
     "market_home_probability": 0.49891020052310364,
     "challenger_home_probability": 0.5043839112118415,
     "reliability": 0.2191830313916171
+  },
+  {
+    "game_id": "2026_13_DAL_SEA",
+    "quote_id": "193a4a28c2d456f77ccd8112",
+    "home_team": "SEA",
+    "away_team": "DAL",
+    "sportsbook": "DraftKings",
+    "home_line": "-6.5",
+    "home_price_american": "-115",
+    "away_price_american": "-105",
+    "forecast_created_at_utc": "2026-12-01T02:01:17.478284+00:00",
+    "captured_at_utc": "2026-12-01T02:01:14.366592+00:00",
+    "kickoff_utc": "2026-12-08T01:15:00+00:00",
+    "predicted_home_margin": "6.329512544675105",
+    "locked_utc": "2026-12-01T02:02:54.084141+00:00",
+    "primary": "away",
+    "challenger": "home",
+    "price_rule": "home",
+    "raw_home_probability": 0.46656396473718276,
+    "market_home_probability": 0.5108342361863488,
+    "challenger_home_probability": 0.5011213127536014,
+    "reliability": 0.2191830313916171
   }
 ]
