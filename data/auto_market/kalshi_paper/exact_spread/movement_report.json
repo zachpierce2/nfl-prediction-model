@@ -1,10 +1,10 @@
 {
   "coverage": {
-    "insufficient_books": 13,
+    "insufficient_books": 14,
     "comparable": 15
   },
   "all_entries": {
-    "games": 28,
+    "games": 29,
     "baseline": {
       "trades": 1,
       "usable_closes": 1,
@@ -506,6 +506,22 @@
       "filtered": {
         "side": "pass",
         "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_13_KC_LA",
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
+      "status": "insufficient_books",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
         "advantage_cents": null
       }
     }

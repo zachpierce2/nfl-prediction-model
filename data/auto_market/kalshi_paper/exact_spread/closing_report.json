@@ -1,9 +1,10 @@
 {
   "groups": {
     "EPA adds": {
-      "games": 7,
+      "games": 8,
       "closing_coverage": {
-        "usable": 7
+        "usable": 7,
+        "pending": 1
       },
       "sportsbooks": {
         "trades": 0,
@@ -14,7 +15,7 @@
         "net_paper_dollars": 0.0
       },
       "sportsbooks_epa_blend": {
-        "trades": 7,
+        "trades": 8,
         "usable_closes": 7,
         "beat_close": 0,
         "mean_advantage_cents": -3.5342857142857147,
@@ -869,6 +870,28 @@
         "sportsbooks_epa_blend": {
           "side": "pass",
           "net_paper_dollars": 0.0
+        }
+      }
+    },
+    {
+      "game": "2026_13_KC_LA",
+      "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
+      "entry_time": "2026-12-03T02:36:54.108987+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "no",
+          "net_paper_dollars": null,
+          "entry_cost": 0.5175,
+          "available": "285377.46",
+          "p_yes": 0.4443715329402119
         }
       }
     }
