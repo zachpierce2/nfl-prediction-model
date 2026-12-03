@@ -1,0 +1,255 @@
+{
+  "game": "2026_13_KC_LA",
+  "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
+  "forecast": {
+    "game_id": "2026_13_KC_LA",
+    "quote_id": "f6035c7ff2bac63f6f24145c",
+    "home_team": "LAR",
+    "away_team": "KC",
+    "sportsbook": "DraftKings",
+    "home_line": "-1.5",
+    "home_price_american": "102",
+    "away_line": "1.5",
+    "away_price_american": "-122",
+    "adjustment": "-0.05386837487905008",
+    "predicted_home_margin": "1.44613162512095",
+    "home_model_spread": "-1.44613162512095",
+    "captured_at_utc": "2026-11-27T01:32:01.410361+00:00",
+    "kickoff_utc": "2026-12-04T01:15:00+00:00",
+    "forecast_created_at_utc": "2026-11-27T01:32:03.759987+00:00",
+    "history_last_scored_date": "2026-11-25",
+    "snapshot_id": "20261127T013201410361Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "45923031783",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "daa493995e737861be6c1cc4d5ec84b153f0c29446bc6e434efb1f0dbfa41383",
+    "epa_inputs_sha256": "ce48aeb102d3f3d0d853b4d14fb4294f9f7ad548c23b5274e4c408a0a18ca243",
+    "adj_off_epa_diff": "-0.021630519326114116",
+    "adj_def_epa_diff": "0.01982361853246522",
+    "adj_off_success_diff": "0.007674484041417101",
+    "adj_def_success_diff": "0.0004552628257481102"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-06T01:15:00Z",
+    "created_time": "2026-11-27T02:01:26.058257Z",
+    "custom_strike": {
+      "football_team": "64f72720-2e4a-4cc8-a39b-ca148aecb389"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC03KCLAR",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-04T04:15:00Z",
+    "expiration_value": "",
+    "floor_strike": 1.5,
+    "last_price_dollars": "0.5000",
+    "latest_expiration_time": "2026-12-06T01:15:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5000",
+    "no_bid_dollars": "0.4900",
+    "no_sub_title": "Kansas City wins by over 1.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-04T04:15:00Z",
+    "open_interest_fp": "51996.59",
+    "open_time": "2026-11-27T02:06:00Z",
+    "previous_price_dollars": "0.5300",
+    "previous_yes_ask_dollars": "0.5300",
+    "previous_yes_bid_dollars": "0.5200",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Kansas City wins by more than 1.5 points in the Kansas City vs Los Angeles R Pro Football game originally scheduled for Dec 3, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
+    "title": "Kansas City wins by over 1.5 points?",
+    "updated_time": "2026-11-30T23:36:30.09977Z",
+    "volume_24h_fp": "37905.95",
+    "volume_fp": "56669.50",
+    "yes_ask_dollars": "0.5100",
+    "yes_ask_size_fp": "624212.80",
+    "yes_bid_dollars": "0.5000",
+    "yes_bid_size_fp": "285377.46",
+    "yes_sub_title": "Kansas City wins by over 1.5 points"
+  },
+  "sign": -1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "06e52a676b516186989e3b181a37c8a7",
+      "game_id": "2026_13_KC_LA",
+      "home_team": "LAR",
+      "away_team": "KC",
+      "bookmaker_key": "draftkings",
+      "sportsbook": "DraftKings",
+      "home_line": 1.5,
+      "home_price_american": -111,
+      "away_line": -1.5,
+      "away_price_american": -108,
+      "provider_updated_at_utc": "2026-12-03T02:35:57+00:00",
+      "captured_at_utc": "2026-12-03T02:36:47.831625+00:00",
+      "kickoff_utc": "2026-12-04T01:15:00+00:00",
+      "snapshot_id": "20261203T023647831625Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "0a34252bba2dea1fd681ab6e"
+    },
+    {
+      "provider_event_id": "06e52a676b516186989e3b181a37c8a7",
+      "game_id": "2026_13_KC_LA",
+      "home_team": "LAR",
+      "away_team": "KC",
+      "bookmaker_key": "fanduel",
+      "sportsbook": "FanDuel",
+      "home_line": 1.5,
+      "home_price_american": -110,
+      "away_line": -1.5,
+      "away_price_american": -110,
+      "provider_updated_at_utc": "2026-12-03T02:36:32+00:00",
+      "captured_at_utc": "2026-12-03T02:36:47.831625+00:00",
+      "kickoff_utc": "2026-12-04T01:15:00+00:00",
+      "snapshot_id": "20261203T023647831625Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "a00a1087b06b3affbe245548"
+    },
+    {
+      "provider_event_id": "06e52a676b516186989e3b181a37c8a7",
+      "game_id": "2026_13_KC_LA",
+      "home_team": "LAR",
+      "away_team": "KC",
+      "bookmaker_key": "bovada",
+      "sportsbook": "Bovada",
+      "home_line": 1.5,
+      "home_price_american": -108,
+      "away_line": -1.5,
+      "away_price_american": -112,
+      "provider_updated_at_utc": "2026-12-03T02:35:08+00:00",
+      "captured_at_utc": "2026-12-03T02:36:47.831625+00:00",
+      "kickoff_utc": "2026-12-04T01:15:00+00:00",
+      "snapshot_id": "20261203T023647831625Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "fed87ea5f20bd81ad9a836be"
+    },
+    {
+      "provider_event_id": "06e52a676b516186989e3b181a37c8a7",
+      "game_id": "2026_13_KC_LA",
+      "home_team": "LAR",
+      "away_team": "KC",
+      "bookmaker_key": "betmgm",
+      "sportsbook": "BetMGM",
+      "home_line": 1.5,
+      "home_price_american": -110,
+      "away_line": -1.5,
+      "away_price_american": -108,
+      "provider_updated_at_utc": "2026-12-03T02:35:21+00:00",
+      "captured_at_utc": "2026-12-03T02:36:47.831625+00:00",
+      "kickoff_utc": "2026-12-04T01:15:00+00:00",
+      "snapshot_id": "20261203T023647831625Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "d109c8a677ec316e43d9bb61"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.4900",
+        "624212.80"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.5000",
+        "285377.46"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-12-03T02:36:54.108987+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.38984051978735973,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.49890254609306406,
+      "offers": {
+        "yes": {
+          "ask": "0.5100",
+          "available": "624212.80",
+          "fee": "0.0175",
+          "probability": 0.49890254609306406,
+          "net_expected_dollars": -0.02859745390693591
+        },
+        "no": {
+          "ask": "0.5000",
+          "available": "285377.46",
+          "fee": "0.0175",
+          "probability": 0.5010974539069359,
+          "net_expected_dollars": -0.01640254609306402
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.4443715329402119,
+      "offers": {
+        "yes": {
+          "ask": "0.5100",
+          "available": "624212.80",
+          "fee": "0.0175",
+          "probability": 0.4443715329402119,
+          "net_expected_dollars": -0.08312846705978805
+        },
+        "no": {
+          "ask": "0.5000",
+          "available": "285377.46",
+          "fee": "0.0175",
+          "probability": 0.5556284670597881,
+          "net_expected_dollars": 0.03812846705978812
+        }
+      },
+      "decision": "no"
+    }
+  },
+  "movement_v1": {
+    "status": "insufficient_books",
+    "direction": null,
+    "common_books": 1,
+    "up": 0,
+    "down": 0,
+    "median_change_pp": 0.0,
+    "previous_quotes": [
+      {
+        "provider_event_id": "06e52a676b516186989e3b181a37c8a7",
+        "game_id": "2026_13_KC_LA",
+        "home_team": "LAR",
+        "away_team": "KC",
+        "bookmaker_key": "draftkings",
+        "sportsbook": "DraftKings",
+        "home_line": 1.5,
+        "home_price_american": -111,
+        "away_line": -1.5,
+        "away_price_american": -108,
+        "provider_updated_at_utc": "2026-12-02T22:57:48+00:00",
+        "captured_at_utc": "2026-12-02T22:59:04.377642+00:00",
+        "kickoff_utc": "2026-12-04T01:15:00+00:00",
+        "snapshot_id": "20261202T225904377642Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "471c4ef1c8f8db533bf1b30e"
+      }
+    ],
+    "current_quote_ids": [
+      "0a34252bba2dea1fd681ab6e"
+    ],
+    "previous_snapshot": "20261202T225904377642Z",
+    "current_snapshot": "20261203T023647831625Z",
+    "decision": "pass"
+  }
+}
