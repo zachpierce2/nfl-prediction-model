@@ -1,18 +1,18 @@
 {
-  "paired": 42,
-  "graded": 28,
+  "paired": 43,
+  "graded": 29,
   "pending": 14,
-  "disagreements": 0,
+  "disagreements": 1,
   "baseline": {
-    "WIN": 13,
+    "WIN": 14,
     "LOSS": 12,
     "PUSH": 3,
     "NO_LEAN": 0,
-    "wins_on_disagreements": 0
+    "wins_on_disagreements": 1
   },
   "with_overtime": {
     "WIN": 13,
-    "LOSS": 12,
+    "LOSS": 13,
     "PUSH": 3,
     "NO_LEAN": 0,
     "wins_on_disagreements": 0

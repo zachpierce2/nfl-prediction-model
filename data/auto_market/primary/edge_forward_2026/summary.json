@@ -1,29 +1,35 @@
 {
   "locked": 16,
-  "graded": 1,
+  "graded": 2,
   "results": [
     {
       "game_id": "2026_12_CAR_TB",
       "primary": "loss",
       "challenger": "win",
       "price_rule": "win"
+    },
+    {
+      "game_id": "2026_13_KC_LA",
+      "primary": "win",
+      "challenger": "win",
+      "price_rule": "win"
     }
   ],
   "records": {
     "primary": {
-      "win": 0,
+      "win": 1,
       "loss": 1,
       "push": 0,
       "no_pick": 0
     },
     "challenger": {
-      "win": 1,
+      "win": 2,
       "loss": 0,
       "push": 0,
       "no_pick": 0
     },
     "price_rule": {
-      "win": 1,
+      "win": 2,
       "loss": 0,
       "push": 0,
       "no_pick": 0
