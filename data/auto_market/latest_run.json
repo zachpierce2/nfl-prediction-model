@@ -1,6 +1,6 @@
 {
-  "captured_at_utc": "2026-12-04T19:21:19.736283+00:00",
-  "snapshot_id": "20261204T192119736283Z",
+  "captured_at_utc": "2026-12-04T22:02:09.763930+00:00",
+  "snapshot_id": "20261204T220209763930Z",
   "provider_events": 27,
   "exact_line_shadow": {
     "eligible": 0,
@@ -43,9 +43,9 @@
     "new_qb_forecasts": 0
   },
   "skipped": [],
-  "remaining_credits": "429",
+  "remaining_credits": "427",
   "last_request_credits": "2",
-  "schedule_sha256": "3c4f20851ca513a5f9aa61778aa9fb36fa345fd53cda7674dc0f3c7ea0bef124",
-  "odds_sha256": "e3b32cfcdc7d8009fe33ec980035252453192e2bbda70f9a845ce035b0480399",
+  "schedule_sha256": "453aaf9b6a3a1e72844c7d351383958e096b8ab17f625a968195174eac513c3d",
+  "odds_sha256": "5506d6bfcf2449b2366274ed14d884e6715aa8869775a678bf32e469a56dda06",
   "policy": "First automatic quote within 7 days of kickoff; fixed bookmaker priority; same-day scores excluded"
 }
