@@ -328,5 +328,27 @@
     "market_home_probability": 0.5108342361863488,
     "challenger_home_probability": 0.5011213127536014,
     "reliability": 0.2191830313916171
+  },
+  {
+    "game_id": "2026_14_MIN_NE",
+    "quote_id": "ef281091d4990f720a47ce31",
+    "home_team": "NE",
+    "away_team": "MIN",
+    "sportsbook": "DraftKings",
+    "home_line": "6.0",
+    "home_price_american": "-110",
+    "away_price_american": "-110",
+    "forecast_created_at_utc": "2026-12-04T02:31:40.831165+00:00",
+    "captured_at_utc": "2026-12-04T02:31:37.452698+00:00",
+    "kickoff_utc": "2026-12-11T01:15:00+00:00",
+    "predicted_home_margin": "-6.049142536556156",
+    "locked_utc": "2026-12-04T02:33:23.282221+00:00",
+    "primary": "away",
+    "challenger": "home",
+    "price_rule": "away",
+    "raw_home_probability": 0.5239379597446591,
+    "market_home_probability": 0.5,
+    "challenger_home_probability": 0.5052506158184591,
+    "reliability": 0.2191830313916171
   }
 ]
