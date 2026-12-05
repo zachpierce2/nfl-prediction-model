@@ -1,0 +1,201 @@
+{
+  "game": "2026_13_LAC_TB",
+  "ticker": "KXNFLSPREAD-26DEC06LACTB-TB6",
+  "forecast": {
+    "game_id": "2026_13_LAC_TB",
+    "quote_id": "8b0309843eb001d3b1ce4e31",
+    "home_team": "TB",
+    "away_team": "LAC",
+    "sportsbook": "DraftKings",
+    "home_line": "-6.5",
+    "home_price_american": "-115",
+    "away_line": "6.5",
+    "away_price_american": "-104",
+    "adjustment": "-0.1536115617061044",
+    "predicted_home_margin": "6.3463884382938955",
+    "home_model_spread": "-6.3463884382938955",
+    "captured_at_utc": "2026-11-30T01:32:38.493446+00:00",
+    "kickoff_utc": "2026-12-06T18:00:00+00:00",
+    "forecast_created_at_utc": "2026-11-30T01:32:41.293210+00:00",
+    "history_last_scored_date": "2026-11-27",
+    "snapshot_id": "20261130T013238493446Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "46335412854",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "9118e7e7faee2aaa386adca854cc1748d338e68308ee037b0b19a5013f42eeb9",
+    "epa_inputs_sha256": "79daca883b294de6b80faa7123f2cb880dec80942d5c124b1d471f1b4bf0d92d",
+    "adj_off_epa_diff": "0.03164217185170472",
+    "adj_def_epa_diff": "0.11582715494142579",
+    "adj_off_success_diff": "0.003959877930114004",
+    "adj_def_success_diff": "0.02842775599191745"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-08T18:00:00Z",
+    "created_time": "2026-11-29T23:04:27.333968Z",
+    "custom_strike": {
+      "football_team": "1105fa0d-c798-4020-9e24-f377a334b3d9"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC06LACTB",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-06T21:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 5.5,
+    "last_price_dollars": "0.5300",
+    "latest_expiration_time": "2026-12-08T18:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.4900",
+    "no_bid_dollars": "0.4800",
+    "no_sub_title": "Tampa Bay wins by over 5.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-06T21:00:00Z",
+    "open_interest_fp": "6116.59",
+    "open_time": "2026-11-29T23:06:00Z",
+    "previous_price_dollars": "0.5300",
+    "previous_yes_ask_dollars": "0.5400",
+    "previous_yes_bid_dollars": "0.5200",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Tampa Bay wins by more than 5.5 points in the Los Angeles C vs Tampa Bay Pro Football game originally scheduled for Dec 6, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC06LACTB-TB6",
+    "title": "Tampa Bay wins by over 5.5 points?",
+    "updated_time": "2026-11-30T23:35:56.820979Z",
+    "volume_24h_fp": "4535.56",
+    "volume_fp": "6559.00",
+    "yes_ask_dollars": "0.5200",
+    "yes_ask_size_fp": "276214.00",
+    "yes_bid_dollars": "0.5100",
+    "yes_bid_size_fp": "491306.00",
+    "yes_sub_title": "Tampa Bay wins by over 5.5 points"
+  },
+  "sign": 1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "f8a92363386bd337975650879086cca6",
+      "game_id": "2026_13_LAC_TB",
+      "home_team": "TB",
+      "away_team": "LAC",
+      "bookmaker_key": "fanduel",
+      "sportsbook": "FanDuel",
+      "home_line": -5.5,
+      "home_price_american": -120,
+      "away_line": 5.5,
+      "away_price_american": 100,
+      "provider_updated_at_utc": "2026-12-05T19:05:53+00:00",
+      "captured_at_utc": "2026-12-05T19:06:35.010023+00:00",
+      "kickoff_utc": "2026-12-06T18:00:00+00:00",
+      "snapshot_id": "20261205T190635010023Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "640ff243aa95705fa62917ac"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.4800",
+        "276214.00"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.5100",
+        "491342.30"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-12-05T19:06:44.887232+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.5398700531600709,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.5217391304347826,
+      "offers": {
+        "yes": {
+          "ask": "0.5200",
+          "available": "276214.00",
+          "fee": "0.0175",
+          "probability": 0.5217391304347826,
+          "net_expected_dollars": -0.015760869565217384
+        },
+        "no": {
+          "ask": "0.4900",
+          "available": "491342.30",
+          "fee": "0.0175",
+          "probability": 0.4782608695652174,
+          "net_expected_dollars": -0.029239130434782545
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.5308045917974267,
+      "offers": {
+        "yes": {
+          "ask": "0.5200",
+          "available": "276214.00",
+          "fee": "0.0175",
+          "probability": 0.5308045917974267,
+          "net_expected_dollars": -0.006695408202573305
+        },
+        "no": {
+          "ask": "0.4900",
+          "available": "491342.30",
+          "fee": "0.0175",
+          "probability": 0.4691954082025733,
+          "net_expected_dollars": -0.038304591797426624
+        }
+      },
+      "decision": "pass"
+    }
+  },
+  "movement_v1": {
+    "status": "insufficient_books",
+    "direction": null,
+    "common_books": 1,
+    "up": 0,
+    "down": 0,
+    "median_change_pp": 0.0,
+    "previous_quotes": [
+      {
+        "provider_event_id": "f8a92363386bd337975650879086cca6",
+        "game_id": "2026_13_LAC_TB",
+        "home_team": "TB",
+        "away_team": "LAC",
+        "bookmaker_key": "fanduel",
+        "sportsbook": "FanDuel",
+        "home_line": -5.5,
+        "home_price_american": -120,
+        "away_line": 5.5,
+        "away_price_american": 100,
+        "provider_updated_at_utc": "2026-12-05T15:57:43+00:00",
+        "captured_at_utc": "2026-12-05T15:57:54.033489+00:00",
+        "kickoff_utc": "2026-12-06T18:00:00+00:00",
+        "snapshot_id": "20261205T155754033489Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "cd68789e41ec3bb8691cf51c"
+      }
+    ],
+    "current_quote_ids": [
+      "640ff243aa95705fa62917ac"
+    ],
+    "previous_snapshot": "20261205T155754033489Z",
+    "current_snapshot": "20261205T190635010023Z",
+    "decision": "pass"
+  }
+}
