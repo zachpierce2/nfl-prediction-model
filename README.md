@@ -1,6 +1,6 @@
 # Official NFL ATS record
 
-[Verified DraftKings opening-line picks and record](data/auto_market/primary/official_openers/report.md) · Primary market + EPA model, tracked prospectively.
+[Official ATS record and opening-line picks](data/auto_market/primary/official_openers/report.md) · Primary market + EPA model, tracked prospectively.
 
 # NFL spread-first baseline v1
 

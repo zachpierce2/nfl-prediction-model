@@ -102,13 +102,18 @@ def report():
             grades.append(grader.grade(row, final, now))
     ROOT.mkdir(exist_ok=True, parents=True)
     auto.archive_rows(ROOT/'grades.csv', grader.GRADE_FIELDS, grades, 'game_id')
-    counts = Counter(g['ats_result'] for g in grades)
+    carryover = grader.read_rows(ROOT/'carryover.csv')
+    ids = [g['game_id'] for g in carryover + rows]
+    if len(ids) != len(set(ids)):
+        raise ValueError('Duplicate game in official ATS record')
+    counts = Counter(g['ats_result'] for g in carryover + grades)
     wins, losses, pushes = (counts[k] for k in ('WIN', 'LOSS', 'PUSH'))
-    record = dict(wins=wins, losses=losses, pushes=pushes, pending=len(rows)-len(grades),
+    record = dict(carryover_games=len(carryover), verified_openers_graded=len(grades), wins=wins, losses=losses, pushes=pushes, pending=len(rows)-len(grades),
                   no_lean=counts['NO_LEAN'], ats_pct=round(100*wins/(wins+losses), 2) if wins+losses else None)
     (ROOT/'record.json').write_text(json.dumps(record, indent=2)+'\n')
-    return (f"# Official ATS record — verified DraftKings openers\n\n"
+    return (f"# Official ATS record — market + EPA\n\n"
             f"Market + EPA: {wins} wins, {losses} losses, {pushes} pushes. "
             f"{record['pending']} pending. {counts['NO_LEAN']} no lean.\n\n"
-            "The first observed DraftKings quote must match ESPN’s DraftKings opening and current "
+            f"Includes {len(carryover)} archived picks from 2026 Weeks 11–12 and Chiefs–Rams on December 3, graded at their original spreads. For subsequent games, "
+            "the first observed DraftKings quote must match ESPN’s DraftKings opening and current "
             "spreads on both sides. Picks are saved before kickoff.\n")
