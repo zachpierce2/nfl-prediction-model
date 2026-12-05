@@ -1,3 +1,7 @@
+# Official NFL ATS record
+
+[Verified DraftKings opening-line picks and record](data/auto_market/primary/official_openers/report.md) · Primary market + EPA model, tracked prospectively.
+
 # NFL spread-first baseline v1
 
 This is a **new explicitly defined baseline**, not a recovered trained model. It does not modify previous prediction formulas. Primary target: home margin of victory (spread). A normal residual distribution supplies provisional home-win probabilities for eventual moneyline comparison. Both market odds can be audited, but executable EV selections are deliberately disabled until verified kickoff times, as-of odds, and point-in-time data are supplied.

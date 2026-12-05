@@ -238,6 +238,8 @@ def main():
         opening_status = {'status': 'ERROR', 'error': type(exc).__name__}
         print('::warning::Opening tracker failed: ' + type(exc).__name__)
     (folder/'opening_status.json').write_text(json.dumps(opening_status, indent=2))
+    import official_openers
+    official_openers.capture(events, schedule, schedule_path, captured, folder)
     # Reuse the existing timestamped starter-confirmation file in an independent candidate.
     import qb_market
     try:

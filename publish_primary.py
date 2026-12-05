@@ -46,6 +46,9 @@ def publish(mode):
         writer = csv.DictWriter(output, fieldnames=epa_shadow.FIELDS, extrasaction='ignore')
         writer.writeheader()
         writer.writerows(row for _, row in pairs)
+    import official_openers
+    headline = official_openers.report()
+    (ROOT/'official_openers'/'report.md').write_text(headline)
     if mode == 'grade':
         summary = json.loads((epa_shadow.ROOT/'summary.json').read_text())['epa']
         comparison = json.loads(Path('data/auto_market/total_shadow/summary.json').read_text())
@@ -55,7 +58,7 @@ def publish(mode):
         timing = same_price_timing(lines)
         report = dict(same_price_timing=timing, primary_model='market_plus_epa', primary=summary, total_comparison=comparison)
         (ROOT/'summary.json').write_text(json.dumps(report,indent=2)+'\n')
-        text = (f"# Primary NFL model — market + EPA\n\n"
+        text = headline + (f"\n## Other forecast tracking — market + EPA\n\n"
                 f"Forecasts: {summary['forecasts']}. Graded: {summary['graded_games']}. "
                 f"Record: {summary['hypothetical_wins']} wins, {summary['hypothetical_losses']} losses, "
                 f"{summary['pushes']} pushes.\n\n"
