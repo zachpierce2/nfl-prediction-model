@@ -1,0 +1,238 @@
+{
+  "game": "2026_13_PHI_ARI",
+  "ticker": "KXNFLSPREAD-26DEC06PHIARI-PHI4",
+  "forecast": {
+    "game_id": "2026_13_PHI_ARI",
+    "quote_id": "e140becf17da276dd7ee9b26",
+    "home_team": "ARI",
+    "away_team": "PHI",
+    "sportsbook": "DraftKings",
+    "home_line": "3.5",
+    "home_price_american": "-104",
+    "away_line": "-3.5",
+    "away_price_american": "-115",
+    "adjustment": "-0.05274935428373485",
+    "predicted_home_margin": "-3.5527493542837347",
+    "home_model_spread": "3.5527493542837347",
+    "captured_at_utc": "2026-11-30T01:32:38.493446+00:00",
+    "kickoff_utc": "2026-12-06T21:05:00+00:00",
+    "forecast_created_at_utc": "2026-11-30T01:32:41.293210+00:00",
+    "history_last_scored_date": "2026-11-27",
+    "snapshot_id": "20261130T013238493446Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "46335412854",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "9016543da4fa276c73e6e02b1fa6056bd51abfa272c00608ca1570479f779b6f",
+    "epa_inputs_sha256": "79daca883b294de6b80faa7123f2cb880dec80942d5c124b1d471f1b4bf0d92d",
+    "adj_off_epa_diff": "0.03404191129832583",
+    "adj_def_epa_diff": "-0.049602168948187045",
+    "adj_off_success_diff": "0.051655869367750094",
+    "adj_def_success_diff": "-0.02113184013592849"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-08T21:05:00Z",
+    "created_time": "2026-11-29T23:04:56.606439Z",
+    "custom_strike": {
+      "football_team": "bc65405b-5bda-425c-b7c5-681c382e6a5a"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC06PHIARI",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-07T00:05:00Z",
+    "expiration_value": "",
+    "floor_strike": 3.5,
+    "last_price_dollars": "0.5300",
+    "latest_expiration_time": "2026-12-08T21:05:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.4800",
+    "no_bid_dollars": "0.4700",
+    "no_sub_title": "Philadelphia wins by over 3.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-07T00:05:00Z",
+    "open_interest_fp": "35939.47",
+    "open_time": "2026-11-29T23:06:00Z",
+    "previous_price_dollars": "0.5400",
+    "previous_yes_ask_dollars": "0.5400",
+    "previous_yes_bid_dollars": "0.5300",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Philadelphia wins by more than 3.5 points in the Philadelphia vs Arizona Pro Football game originally scheduled for Dec 6, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC06PHIARI-PHI4",
+    "title": "Philadelphia wins by over 3.5 points?",
+    "updated_time": "2026-11-30T23:35:54.469491Z",
+    "volume_24h_fp": "35695.36",
+    "volume_fp": "46158.46",
+    "yes_ask_dollars": "0.5300",
+    "yes_ask_size_fp": "490825.46",
+    "yes_bid_dollars": "0.5200",
+    "yes_bid_size_fp": "209123.75",
+    "yes_sub_title": "Philadelphia wins by over 3.5 points"
+  },
+  "sign": -1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "f4897f48a5351881280f7598bd826408",
+      "game_id": "2026_13_PHI_ARI",
+      "home_team": "ARI",
+      "away_team": "PHI",
+      "bookmaker_key": "draftkings",
+      "sportsbook": "DraftKings",
+      "home_line": 3.5,
+      "home_price_american": -103,
+      "away_line": -3.5,
+      "away_price_american": -116,
+      "provider_updated_at_utc": "2026-12-05T21:58:10+00:00",
+      "captured_at_utc": "2026-12-05T21:58:13.743472+00:00",
+      "kickoff_utc": "2026-12-06T21:05:00+00:00",
+      "snapshot_id": "20261205T215813743472Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "de960056518e6d69e78650c7"
+    },
+    {
+      "provider_event_id": "f4897f48a5351881280f7598bd826408",
+      "game_id": "2026_13_PHI_ARI",
+      "home_team": "ARI",
+      "away_team": "PHI",
+      "bookmaker_key": "fanduel",
+      "sportsbook": "FanDuel",
+      "home_line": 3.5,
+      "home_price_american": 100,
+      "away_line": -3.5,
+      "away_price_american": -120,
+      "provider_updated_at_utc": "2026-12-05T21:57:57+00:00",
+      "captured_at_utc": "2026-12-05T21:58:13.743472+00:00",
+      "kickoff_utc": "2026-12-06T21:05:00+00:00",
+      "snapshot_id": "20261205T215813743472Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "270e35c4d32294dc3a7b56ac"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.4700",
+        "490825.46"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.5200",
+        "209123.75"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-12-05T21:58:20.775557+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.49734199645599525,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.5179662548846111,
+      "offers": {
+        "yes": {
+          "ask": "0.5300",
+          "available": "490825.46",
+          "fee": "0.0175",
+          "probability": 0.5179662548846111,
+          "net_expected_dollars": -0.029533745115388865
+        },
+        "no": {
+          "ask": "0.4800",
+          "available": "209123.75",
+          "fee": "0.0175",
+          "probability": 0.4820337451153889,
+          "net_expected_dollars": -0.01546625488461112
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.5076541256703032,
+      "offers": {
+        "yes": {
+          "ask": "0.5300",
+          "available": "490825.46",
+          "fee": "0.0175",
+          "probability": 0.5076541256703032,
+          "net_expected_dollars": -0.03984587432969677
+        },
+        "no": {
+          "ask": "0.4800",
+          "available": "209123.75",
+          "fee": "0.0175",
+          "probability": 0.4923458743296968,
+          "net_expected_dollars": -0.005154125670303211
+        }
+      },
+      "decision": "pass"
+    }
+  },
+  "movement_v1": {
+    "status": "insufficient_books",
+    "direction": null,
+    "common_books": 2,
+    "up": 0,
+    "down": 1,
+    "median_change_pp": -0.04951718572259496,
+    "previous_quotes": [
+      {
+        "provider_event_id": "f4897f48a5351881280f7598bd826408",
+        "game_id": "2026_13_PHI_ARI",
+        "home_team": "ARI",
+        "away_team": "PHI",
+        "bookmaker_key": "draftkings",
+        "sportsbook": "DraftKings",
+        "home_line": 3.5,
+        "home_price_american": -103,
+        "away_line": -3.5,
+        "away_price_american": -117,
+        "provider_updated_at_utc": "2026-12-05T20:19:29+00:00",
+        "captured_at_utc": "2026-12-05T20:19:33.698320+00:00",
+        "kickoff_utc": "2026-12-06T21:05:00+00:00",
+        "snapshot_id": "20261205T201933698320Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "2e5da7c4ff3fbc7a47c789af"
+      },
+      {
+        "provider_event_id": "f4897f48a5351881280f7598bd826408",
+        "game_id": "2026_13_PHI_ARI",
+        "home_team": "ARI",
+        "away_team": "PHI",
+        "bookmaker_key": "fanduel",
+        "sportsbook": "FanDuel",
+        "home_line": 3.5,
+        "home_price_american": 100,
+        "away_line": -3.5,
+        "away_price_american": -120,
+        "provider_updated_at_utc": "2026-12-05T20:19:11+00:00",
+        "captured_at_utc": "2026-12-05T20:19:33.698320+00:00",
+        "kickoff_utc": "2026-12-06T21:05:00+00:00",
+        "snapshot_id": "20261205T201933698320Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "f8fc1d24a9975925074ed3ff"
+      }
+    ],
+    "current_quote_ids": [
+      "de960056518e6d69e78650c7",
+      "270e35c4d32294dc3a7b56ac"
+    ],
+    "previous_snapshot": "20261205T201933698320Z",
+    "current_snapshot": "20261205T215813743472Z",
+    "decision": "pass"
+  }
+}
