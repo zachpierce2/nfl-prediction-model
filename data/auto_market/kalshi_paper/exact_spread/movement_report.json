@@ -1,10 +1,10 @@
 {
   "coverage": {
-    "insufficient_books": 14,
-    "comparable": 15
+    "insufficient_books": 20,
+    "comparable": 18
   },
   "all_entries": {
-    "games": 29,
+    "games": 38,
     "baseline": {
       "trades": 1,
       "usable_closes": 1,
@@ -23,7 +23,7 @@
     }
   },
   "three_book_pairs": {
-    "games": 15,
+    "games": 18,
     "baseline": {
       "trades": 0,
       "usable_closes": 0,
@@ -510,6 +510,86 @@
       }
     },
     {
+      "game": "2026_13_BUF_NE",
+      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
+      "status": "insufficient_books",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_13_CAR_MIN",
+      "ticker": "KXNFLSPREAD-26DEC06CARMIN-MIN7",
+      "status": "insufficient_books",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_13_DET_ATL",
+      "ticker": "KXNFLSPREAD-26DEC06DETATL-DET7",
+      "status": "comparable",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_13_GB_NO",
+      "ticker": "KXNFLSPREAD-26DEC06GBNO-GB7",
+      "status": "insufficient_books",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_13_HOU_PIT",
+      "ticker": "KXNFLSPREAD-26DEC06HOUPIT-HOU3",
+      "status": "insufficient_books",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      }
+    },
+    {
       "game": "2026_13_KC_LA",
       "ticker": "KXNFLSPREAD-26DEC03KCLAR-KC2",
       "status": "insufficient_books",
@@ -522,6 +602,70 @@
       "filtered": {
         "side": "pass",
         "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_13_LAC_TB",
+      "ticker": "KXNFLSPREAD-26DEC06LACTB-TB6",
+      "status": "insufficient_books",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_13_PHI_ARI",
+      "ticker": "KXNFLSPREAD-26DEC06PHIARI-PHI4",
+      "status": "insufficient_books",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_13_SF_NYG",
+      "ticker": "KXNFLSPREAD-26DEC06SFNYG-SF7",
+      "status": "comparable",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_13_WAS_TEN",
+      "ticker": "KXNFLSPREAD-26DEC06WASTEN-WAS4",
+      "status": "comparable",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
         "advantage_cents": null
       }
     }
