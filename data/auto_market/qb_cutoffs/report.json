@@ -17,9 +17,9 @@
       "correct": 31
     },
     "90": {
-      "due": 37,
-      "captured": 14,
-      "quoted": 14,
+      "due": 41,
+      "captured": 18,
+      "quoted": 18,
       "graded_teams": 14,
       "named": 14,
       "correct": 14
@@ -1663,6 +1663,86 @@
         "90": {
           "home": "00-0040676",
           "away": "00-0039910"
+        }
+      }
+    },
+    {
+      "game": "2026_13_CAR_MIN",
+      "ticker": "KXNFLSPREAD-26DEC06CARMIN-MIN7",
+      "side": "yes",
+      "earlier": 360,
+      "later": 90,
+      "earlier_cost": "0.5475",
+      "later_cost": "0.5275",
+      "cost_change": "-0.0200",
+      "starters": {
+        "360": {
+          "home": "00-0029604",
+          "away": "00-0039150"
+        },
+        "90": {
+          "home": "00-0029604",
+          "away": "00-0039150"
+        }
+      }
+    },
+    {
+      "game": "2026_13_CAR_MIN",
+      "ticker": "KXNFLSPREAD-26DEC06CARMIN-MIN7",
+      "side": "no",
+      "earlier": 360,
+      "later": 90,
+      "earlier_cost": "0.4975",
+      "later_cost": "0.5175",
+      "cost_change": "0.0200",
+      "starters": {
+        "360": {
+          "home": "00-0029604",
+          "away": "00-0039150"
+        },
+        "90": {
+          "home": "00-0029604",
+          "away": "00-0039150"
+        }
+      }
+    },
+    {
+      "game": "2026_13_BUF_NE",
+      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
+      "side": "yes",
+      "earlier": 360,
+      "later": 90,
+      "earlier_cost": "0.4975",
+      "later_cost": "0.4975",
+      "cost_change": "0.0000",
+      "starters": {
+        "360": {
+          "home": "00-0038476",
+          "away": "00-0034857"
+        },
+        "90": {
+          "home": "00-0038476",
+          "away": "00-0034857"
+        }
+      }
+    },
+    {
+      "game": "2026_13_BUF_NE",
+      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF10",
+      "side": "no",
+      "earlier": 360,
+      "later": 90,
+      "earlier_cost": "0.5475",
+      "later_cost": "0.5475",
+      "cost_change": "0.0000",
+      "starters": {
+        "360": {
+          "home": "00-0038476",
+          "away": "00-0034857"
+        },
+        "90": {
+          "home": "00-0038476",
+          "away": "00-0034857"
         }
       }
     }
