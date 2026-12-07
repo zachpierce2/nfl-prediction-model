@@ -1,0 +1,10 @@
+{
+  "status": "usable",
+  "end_period_ts": 1796579940,
+  "yes_bid": "0.5000",
+  "yes_ask": "0.5100",
+  "yes_midpoint": "0.5050",
+  "seconds_before_kickoff": 60.0,
+  "ticker": "KXNFLSPREAD-26DEC06GBNO-GB7",
+  "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC06GBNO-GB7/candlesticks?start_ts=1796579700&end_ts=1796579999&period_interval=1"
+}

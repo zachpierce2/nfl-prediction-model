@@ -1,56 +1,56 @@
 {
   "agreement_vs_blend": {
-    "comparable": 29,
+    "comparable": 40,
     "excluded_settlements": 0,
     "agreement_v1": {
       "trades": 1,
-      "passes": 28,
+      "passes": 39,
       "net_paper_dollars": -0.4472,
-      "brier": 0.25452622785326384
+      "brier": 0.25305865453741766
     },
     "blend": {
       "trades": 1,
-      "passes": 28,
+      "passes": 39,
       "net_paper_dollars": -0.4472,
-      "brier": 0.25329454533856344
+      "brier": 0.2521376109821582
     }
   },
   "three_way": {
-    "comparable": 29,
+    "comparable": 40,
     "excluded_settlements": 0,
     "model": {
       "trades": 6,
-      "passes": 23,
+      "passes": 34,
       "net_paper_dollars": 0.00539999999999996,
-      "brier": 0.25104817697516735
+      "brier": 0.2508141651335945
     },
     "market": {
       "trades": 0,
-      "passes": 29,
+      "passes": 40,
       "net_paper_dollars": 0.0,
-      "brier": 0.2557422413793104
+      "brier": 0.25364
     },
     "blend": {
       "trades": 1,
-      "passes": 28,
+      "passes": 39,
       "net_paper_dollars": -0.4472,
-      "brier": 0.25329454533856344
+      "brier": 0.2521376109821582
     }
   },
   "probability_benchmark": {
-    "comparable": 29,
+    "comparable": 40,
     "excluded": 0,
-    "model_brier": 0.25104817697516735,
-    "kalshi_midpoint_brier": 0.2557422413793104,
-    "model_advantage": 0.00469406440414305
+    "model_brier": 0.2508141651335945,
+    "kalshi_midpoint_brier": 0.25364,
+    "model_advantage": 0.0028258348664054744
   },
-  "recorded": 41,
-  "graded": 29,
-  "awaiting_binary_settlement": 12,
+  "recorded": 53,
+  "graded": 40,
+  "awaiting_binary_settlement": 13,
   "graded_paper_trades": 6,
-  "graded_passes": 23,
+  "graded_passes": 34,
   "net_paper_dollars": 0.00539999999999996,
-  "mean_brier": 0.2510481769751674,
+  "mean_brier": 0.25081416513359445,
   "games": [
     {
       "comparison": {
@@ -1124,6 +1124,413 @@
       "result": "yes",
       "net_dollars": 0.0,
       "brier": 0.2550458805218946
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.5085646780862374,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.25863803179695827
+        },
+        "market": {
+          "p_yes": 0.495,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.245025
+        },
+        "blend": {
+          "p_yes": 0.5017823390431186,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2517855157755833
+        },
+        "agreement_v1": {
+          "p_yes": 0.495,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.245025
+        }
+      },
+      "model_yes_probability": 0.5085646780862374,
+      "kalshi_yes_midpoint": 0.495,
+      "midpoint_brier": 0.245025,
+      "game": "2026_13_BUF_NE",
+      "ticker": "KXNFLSPREAD-26DEC06BUFNE-BUF11",
+      "decision": "pass",
+      "result": "no",
+      "net_dollars": 0.0,
+      "brier": 0.25863803179695827
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.4991139988186651,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2508867861794283
+        },
+        "market": {
+          "p_yes": 0.51,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24009999999999998
+        },
+        "blend": {
+          "p_yes": 0.5045569994093325,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24546376683428414
+        },
+        "agreement_v1": {
+          "p_yes": 0.51,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24009999999999998
+        }
+      },
+      "model_yes_probability": 0.4991139988186651,
+      "kalshi_yes_midpoint": 0.51,
+      "midpoint_brier": 0.24009999999999998,
+      "game": "2026_13_CAR_MIN",
+      "ticker": "KXNFLSPREAD-26DEC06CARMIN-MIN6",
+      "decision": "pass",
+      "result": "yes",
+      "net_dollars": 0.0,
+      "brier": 0.2508867861794283
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.5209686946249261,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.27140838077919954
+        },
+        "market": {
+          "p_yes": 0.52,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.27040000000000003
+        },
+        "blend": {
+          "p_yes": 0.5204843473124631,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.27090395579728066
+        },
+        "agreement_v1": {
+          "p_yes": 0.5204843473124631,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.27090395579728066
+        }
+      },
+      "model_yes_probability": 0.5209686946249261,
+      "kalshi_yes_midpoint": 0.52,
+      "midpoint_brier": 0.27040000000000003,
+      "game": "2026_13_CIN_CLE",
+      "ticker": "KXNFLSPREAD-26DEC06CINCLE-CIN6",
+      "decision": "pass",
+      "result": "no",
+      "net_dollars": 0.0,
+      "brier": 0.27140838077919954
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.5103366804489072,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2397701665137956
+        },
+        "market": {
+          "p_yes": 0.485,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.265225
+        },
+        "blend": {
+          "p_yes": 0.4976683402244536,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2523370964128553
+        },
+        "agreement_v1": {
+          "p_yes": 0.485,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.265225
+        }
+      },
+      "model_yes_probability": 0.5103366804489072,
+      "kalshi_yes_midpoint": 0.485,
+      "midpoint_brier": 0.265225,
+      "game": "2026_13_DET_ATL",
+      "ticker": "KXNFLSPREAD-26DEC06DETATL-DET5",
+      "decision": "pass",
+      "result": "yes",
+      "net_dollars": 0.0,
+      "brier": 0.2397701665137956
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.5014766686355582,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24852551191470107
+        },
+        "market": {
+          "p_yes": 0.515,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.235225
+        },
+        "blend": {
+          "p_yes": 0.5082383343177791,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2418295358345524
+        },
+        "agreement_v1": {
+          "p_yes": 0.5082383343177791,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2418295358345524
+        }
+      },
+      "model_yes_probability": 0.5014766686355582,
+      "kalshi_yes_midpoint": 0.515,
+      "midpoint_brier": 0.235225,
+      "game": "2026_13_GB_NO",
+      "ticker": "KXNFLSPREAD-26DEC06GBNO-GB7",
+      "decision": "pass",
+      "result": "yes",
+      "net_dollars": 0.0,
+      "brier": 0.24852551191470107
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.5026580035440047,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24734906143883525
+        },
+        "market": {
+          "p_yes": 0.52,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2304
+        },
+        "blend": {
+          "p_yes": 0.5113290017720024,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.23879934450914767
+        },
+        "agreement_v1": {
+          "p_yes": 0.5113290017720024,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.23879934450914767
+        }
+      },
+      "model_yes_probability": 0.5026580035440047,
+      "kalshi_yes_midpoint": 0.52,
+      "midpoint_brier": 0.2304,
+      "game": "2026_13_JAX_CHI",
+      "ticker": "KXNFLSPREAD-26DEC06JACCHI-CHI4",
+      "decision": "pass",
+      "result": "yes",
+      "net_dollars": 0.0,
+      "brier": 0.24734906143883525
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.496751329001772,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2532592248614827
+        },
+        "market": {
+          "p_yes": 0.52,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2304
+        },
+        "blend": {
+          "p_yes": 0.508375664500886,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2416944872549454
+        },
+        "agreement_v1": {
+          "p_yes": 0.52,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2304
+        }
+      },
+      "model_yes_probability": 0.496751329001772,
+      "kalshi_yes_midpoint": 0.52,
+      "midpoint_brier": 0.2304,
+      "game": "2026_13_LAC_TB",
+      "ticker": "KXNFLSPREAD-26DEC06LACTB-TB7",
+      "decision": "pass",
+      "result": "yes",
+      "net_dollars": 0.0,
+      "brier": 0.2532592248614827
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.5026580035440047,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24734906143883525
+        },
+        "market": {
+          "p_yes": 0.51,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24009999999999998
+        },
+        "blend": {
+          "p_yes": 0.5063290017720024,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24371105449142766
+        },
+        "agreement_v1": {
+          "p_yes": 0.5063290017720024,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24371105449142766
+        }
+      },
+      "model_yes_probability": 0.5026580035440047,
+      "kalshi_yes_midpoint": 0.51,
+      "midpoint_brier": 0.24009999999999998,
+      "game": "2026_13_MIA_DEN",
+      "ticker": "KXNFLSPREAD-26DEC06MIADEN-DEN15",
+      "decision": "pass",
+      "result": "yes",
+      "net_dollars": 0.0,
+      "brier": 0.24734906143883525
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.49734199645599525,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2473490614388352
+        },
+        "market": {
+          "p_yes": 0.52,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.27040000000000003
+        },
+        "blend": {
+          "p_yes": 0.5086709982279977,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2587461844382676
+        },
+        "agreement_v1": {
+          "p_yes": 0.52,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.27040000000000003
+        }
+      },
+      "model_yes_probability": 0.49734199645599525,
+      "kalshi_yes_midpoint": 0.52,
+      "midpoint_brier": 0.27040000000000003,
+      "game": "2026_13_PHI_ARI",
+      "ticker": "KXNFLSPREAD-26DEC06PHIARI-PHI4",
+      "decision": "pass",
+      "result": "no",
+      "net_dollars": 0.0,
+      "brier": 0.2473490614388352
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.5363260484347312,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.21499353336015123
+        },
+        "market": {
+          "p_yes": 0.53,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.22089999999999999
+        },
+        "blend": {
+          "p_yes": 0.5331630242173656,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.21793676195787598
+        },
+        "agreement_v1": {
+          "p_yes": 0.5331630242173656,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.21793676195787598
+        }
+      },
+      "model_yes_probability": 0.5363260484347312,
+      "kalshi_yes_midpoint": 0.53,
+      "midpoint_brier": 0.22089999999999999,
+      "game": "2026_13_SF_NYG",
+      "ticker": "KXNFLSPREAD-26DEC06SFNYG-SF6",
+      "decision": "pass",
+      "result": "yes",
+      "net_dollars": 0.0,
+      "brier": 0.21499353336015123
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.5221500295333728,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.272640653341702
+        },
+        "market": {
+          "p_yes": 0.53,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.28090000000000004
+        },
+        "blend": {
+          "p_yes": 0.5260750147666864,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2767549211617693
+        },
+        "agreement_v1": {
+          "p_yes": 0.5260750147666864,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2767549211617693
+        }
+      },
+      "model_yes_probability": 0.5221500295333728,
+      "kalshi_yes_midpoint": 0.53,
+      "midpoint_brier": 0.28090000000000004,
+      "game": "2026_13_WAS_TEN",
+      "ticker": "KXNFLSPREAD-26DEC06WASTEN-WAS6",
+      "decision": "pass",
+      "result": "no",
+      "net_dollars": 0.0,
+      "brier": 0.272640653341702
     }
   ]
 }
