@@ -4,25 +4,25 @@
       "due": 42,
       "captured": 30,
       "quoted": 30,
-      "graded_teams": 46,
-      "named": 44,
-      "correct": 43
+      "graded_teams": 60,
+      "named": 55,
+      "correct": 54
     },
     "360": {
       "due": 42,
       "captured": 25,
       "quoted": 25,
-      "graded_teams": 32,
-      "named": 32,
-      "correct": 31
+      "graded_teams": 46,
+      "named": 43,
+      "correct": 42
     },
     "90": {
-      "due": 41,
-      "captured": 18,
-      "quoted": 18,
-      "graded_teams": 14,
-      "named": 14,
-      "correct": 14
+      "due": 42,
+      "captured": 19,
+      "quoted": 19,
+      "graded_teams": 28,
+      "named": 25,
+      "correct": 25
     }
   },
   "paired_one_contract_costs": [
