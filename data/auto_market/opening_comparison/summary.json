@@ -4,26 +4,26 @@
     "eligible": 29
   },
   "opening_forecasts": 29,
-  "paired_finals": 13,
+  "paired_finals": 14,
   "coverage": {
-    "awaiting_matched_final": 16
+    "awaiting_matched_final": 15
   },
   "categories": {
     "switched_teams": 6,
-    "same_team_same_grade": 7
+    "same_team_same_grade": 8
   },
   "opening": {
     "WIN": 6,
-    "LOSS": 7,
+    "LOSS": 8,
     "PUSH": 0,
     "NO_LEAN": 0,
-    "ats_pct": 46.15
+    "ats_pct": 42.86
   },
   "regular": {
     "WIN": 10,
-    "LOSS": 3,
+    "LOSS": 4,
     "PUSH": 0,
     "NO_LEAN": 0,
-    "ats_pct": 76.92
+    "ats_pct": 71.43
   }
 }

@@ -1,21 +1,21 @@
 {
   "matched_games": 40,
   "games_with_positive_sportsbook_edge": 1,
-  "awaiting_settlement": 1,
+  "awaiting_settlement": 0,
   "paired": {
-    "comparable": 39,
+    "comparable": 40,
     "excluded_settlements": 0,
     "sportsbooks": {
       "trades": 1,
-      "passes": 38,
+      "passes": 39,
       "net_paper_dollars": -0.4774,
-      "brier": 0.2509737943440353
+      "brier": 0.25062849711943513
     },
     "sportsbooks_epa_blend": {
       "trades": 15,
-      "passes": 24,
+      "passes": 25,
       "net_paper_dollars": -1.6723,
-      "brier": 0.25413270034859786
+      "brier": 0.2539226266733581
     }
   },
   "games": [
@@ -574,6 +574,24 @@
           "decision": "pass",
           "net_dollars": 0.0,
           "brier": 0.21193540756578358
+        }
+      }
+    },
+    {
+      "game": "2026_13_DAL_SEA",
+      "ticker": "KXNFLSPREAD-26DEC07DALSEA-SEA7",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5130072840790842,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.23716190536002976
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5042886390862049,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24572975333900682
         }
       }
     },
