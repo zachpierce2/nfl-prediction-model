@@ -12,17 +12,17 @@
       "due": 43,
       "captured": 26,
       "quoted": 26,
-      "graded_teams": 50,
-      "named": 47,
-      "correct": 46
+      "graded_teams": 52,
+      "named": 49,
+      "correct": 48
     },
     "90": {
       "due": 43,
       "captured": 20,
       "quoted": 20,
-      "graded_teams": 38,
-      "named": 35,
-      "correct": 35
+      "graded_teams": 40,
+      "named": 37,
+      "correct": 37
     }
   },
   "paired_one_contract_costs": [
