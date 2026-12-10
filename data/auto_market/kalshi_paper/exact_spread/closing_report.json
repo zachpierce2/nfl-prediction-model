@@ -1,9 +1,10 @@
 {
   "groups": {
     "EPA adds": {
-      "games": 14,
+      "games": 15,
       "closing_coverage": {
-        "usable": 14
+        "usable": 14,
+        "pending": 1
       },
       "sportsbooks": {
         "trades": 0,
@@ -14,7 +15,7 @@
         "net_paper_dollars": 0.0
       },
       "sportsbooks_epa_blend": {
-        "trades": 14,
+        "trades": 15,
         "usable_closes": 14,
         "beat_close": 2,
         "mean_advantage_cents": -2.177857142857143,
@@ -1209,6 +1210,28 @@
           "available": "422804.14",
           "p_yes": 0.5501417696343365,
           "advantage_cents": -1.25
+        }
+      }
+    },
+    {
+      "game": "2026_14_MIN_NE",
+      "ticker": "KXNFLSPREAD-26DEC10MINNE-MIN5",
+      "entry_time": "2026-12-10T01:54:16.527427+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "yes",
+          "net_paper_dollars": null,
+          "entry_cost": 0.5275,
+          "available": "1313408.42",
+          "p_yes": 0.5326849323484182
         }
       }
     }

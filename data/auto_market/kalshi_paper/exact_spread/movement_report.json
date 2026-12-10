@@ -1,10 +1,10 @@
 {
   "coverage": {
     "insufficient_books": 22,
-    "comparable": 18
+    "comparable": 19
   },
   "all_entries": {
-    "games": 40,
+    "games": 41,
     "baseline": {
       "trades": 1,
       "usable_closes": 1,
@@ -23,7 +23,7 @@
     }
   },
   "three_book_pairs": {
-    "games": 18,
+    "games": 19,
     "baseline": {
       "trades": 0,
       "usable_closes": 0,
@@ -698,6 +698,22 @@
       "filtered": {
         "side": "pass",
         "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_14_MIN_NE",
+      "ticker": "KXNFLSPREAD-26DEC10MINNE-MIN5",
+      "status": "comparable",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
         "advantage_cents": null
       }
     }
