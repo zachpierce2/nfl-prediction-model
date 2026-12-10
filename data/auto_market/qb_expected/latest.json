@@ -1,39 +1,39 @@
 {
   "version": "expected_qb_v1",
   "code_sha256": "2dcd4d383ea9a368b9684b333489b4a416b3765b5f60d3f8b2333dc067d3ffb0",
-  "snapshot_sha256": "3032dd532732d5c28ee6cc51ed10ae3351c43e228791edd3b87c72e4d83e7f40",
-  "observed_at_utc": "2026-12-10T05:00:00.343870+00:00",
+  "snapshot_sha256": "6dd37ae1cb160d3cc11276c8930af9bc17259e6c7d2b7c94ce70d41f02bc5b6d",
+  "observed_at_utc": "2026-12-10T08:10:25.300704+00:00",
   "upcoming_games": 16,
   "team_rows": 32,
   "status_counts": {
-    "expected": 32,
+    "expected": 29,
     "confirmed": 0,
-    "uncertain": 0,
+    "uncertain": 3,
     "unknown": 0
   },
-  "usable_both_sides": 16,
+  "usable_both_sides": 13,
   "sources": {
     "schedule": {
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-      "observed_at_utc": "2026-12-10T04:59:54.524177+00:00",
-      "sha256": "e3d708081acff242540fab745107caa0a259090446747b1ea9bf9a70a01bb084",
+      "observed_at_utc": "2026-12-10T08:10:18.934687+00:00",
+      "sha256": "349e641303b65aa635428665494d6dbc68e7b89fe491ae2390a9b45befb8a16f",
       "last_modified_utc": null
     },
     "depth": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
-      "observed_at_utc": "2026-12-10T04:59:55.318727+00:00",
-      "sha256": "9e88682c89f4db98b0d748f05fc3080c9fa916d329dadf50d18ccc9fe328e623",
-      "last_modified_utc": "2026-12-09T07:01:16+00:00"
+      "observed_at_utc": "2026-12-10T08:10:20.245587+00:00",
+      "sha256": "04afecb64df3fe0b145899e37cb073cd4eb6ee79e777010fc4e16d94e4289ec5",
+      "last_modified_utc": "2026-12-10T07:01:20+00:00"
     },
     "injuries": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-      "observed_at_utc": "2026-12-10T04:59:59.678100+00:00",
-      "sha256": "9a5a69143b9cb2099714a8437670ce006854b91a1c688df0fc363745ee3aaa80",
-      "last_modified_utc": "2026-12-09T07:01:11+00:00"
+      "observed_at_utc": "2026-12-10T08:10:24.491078+00:00",
+      "sha256": "b66d1049d28a118060c991489e86f6c1b3b959c50cb4b19a61713fab7c0f1904",
+      "last_modified_utc": "2026-12-10T07:00:56+00:00"
     },
     "players": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "observed_at_utc": "2026-12-10T04:59:59.811667+00:00",
+      "observed_at_utc": "2026-12-10T08:10:24.765699+00:00",
       "sha256": "e1ca1a8cb2253370c39673d7eec4331184a6d8ba024840fe10b4540373b24579",
       "last_modified_utc": "2026-12-09T23:26:44+00:00"
     }
