@@ -658,5 +658,27 @@
     "market_home_probability": 0.5,
     "challenger_home_probability": 0.4936676418991599,
     "reliability": 0.2191830313916171
+  },
+  {
+    "game_id": "2026_15_SF_LAC",
+    "quote_id": "54c4c2917edbd87f96ddd2ad",
+    "home_team": "LAC",
+    "away_team": "SF",
+    "sportsbook": "DraftKings",
+    "home_line": "13.5",
+    "home_price_american": "-110",
+    "away_price_american": "-110",
+    "forecast_created_at_utc": "2026-12-11T02:39:00.347230+00:00",
+    "captured_at_utc": "2026-12-11T02:38:57.091529+00:00",
+    "kickoff_utc": "2026-12-18T01:15:00+00:00",
+    "predicted_home_margin": "-13.793522513655194",
+    "locked_utc": "2026-12-11T02:40:37.283574+00:00",
+    "primary": "away",
+    "challenger": "away",
+    "price_rule": "away",
+    "raw_home_probability": 0.46843340882848605,
+    "market_home_probability": 0.5,
+    "challenger_home_probability": 0.4930723677606273,
+    "reliability": 0.2191830313916171
   }
 ]
