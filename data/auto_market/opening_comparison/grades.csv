@@ -13,3 +13,4 @@ game_id,opening_side,regular_side,opening_line,regular_line,opening,regular,cate
 2026_13_CAR_MIN,AWAY,HOME,-5.5,-7.0,LOSS,WIN,switched_teams,23.461460146666667,43.5,44.5
 2026_13_HOU_PIT,AWAY,HOME,3.0,1.5,LOSS,WIN,switched_teams,23.928955019166665,42.5,36.5
 2026_13_DAL_SEA,AWAY,AWAY,-6.0,-7.0,LOSS,LOSS,same_team_same_grade,23.766772121944445,50.5,51.5
+2026_14_MIN_NE,HOME,HOME,6.5,4.5,WIN,WIN,same_team_same_grade,23.36670690277778,39.5,39.5

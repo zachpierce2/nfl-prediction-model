@@ -1,0 +1,10 @@
+{
+  "status": "usable",
+  "end_period_ts": 1796951640,
+  "yes_bid": "0.5200",
+  "yes_ask": "0.5300",
+  "yes_midpoint": "0.5250",
+  "seconds_before_kickoff": 60.0,
+  "ticker": "KXNFLSPREAD-26DEC10MINNE-MIN5",
+  "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC10MINNE-MIN5/candlesticks?start_ts=1796951400&end_ts=1796951699&period_interval=1"
+}

@@ -1,10 +1,10 @@
 {
   "version": "signed_home_margin_gaussian_3pt_mean_tilt_v1",
-  "paired": 57,
-  "graded": 42,
+  "paired": 58,
+  "graded": 43,
   "pending": 15,
   "primary": {
-    "WIN": 20,
+    "WIN": 21,
     "LOSS": 19,
     "PUSH": 3,
     "NO_LEAN": 0
@@ -16,7 +16,7 @@
     "NO_LEAN": 0
   },
   "exact": {
-    "WIN": 17,
+    "WIN": 18,
     "LOSS": 22,
     "PUSH": 3,
     "NO_LEAN": 0
