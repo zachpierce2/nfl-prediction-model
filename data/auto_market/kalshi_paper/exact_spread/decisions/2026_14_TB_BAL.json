@@ -1,0 +1,330 @@
+{
+  "game": "2026_14_TB_BAL",
+  "ticker": "KXNFLSPREAD-26DEC13TBBAL-BAL3",
+  "forecast": {
+    "game_id": "2026_14_TB_BAL",
+    "quote_id": "49d9016e242cec30849aef40",
+    "home_team": "BAL",
+    "away_team": "TB",
+    "sportsbook": "DraftKings",
+    "home_line": "-1.5",
+    "home_price_american": "-110",
+    "away_line": "1.5",
+    "away_price_american": "-110",
+    "adjustment": "-0.0771455589528259",
+    "predicted_home_margin": "1.4228544410471742",
+    "home_model_spread": "-1.4228544410471742",
+    "captured_at_utc": "2026-12-07T01:30:03.620361+00:00",
+    "kickoff_utc": "2026-12-13T18:00:00+00:00",
+    "forecast_created_at_utc": "2026-12-07T01:30:06.674579+00:00",
+    "history_last_scored_date": "2026-12-03",
+    "snapshot_id": "20261207T013003620361Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "47729326453",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "0f755682992f9c1d43118328882807b253e942f779160a13936105b0564aba12",
+    "epa_inputs_sha256": "776285dd6fed259f2400530d2e66cbd83bea159a76f2571d5309136dd34d80ea",
+    "adj_off_epa_diff": "-0.0328395765458723",
+    "adj_def_epa_diff": "-0.06409944755472337",
+    "adj_off_success_diff": "-0.012603092393296156",
+    "adj_def_success_diff": "-0.01283604511167263"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-15T18:00:00Z",
+    "created_time": "2026-12-06T23:01:43.817588Z",
+    "custom_strike": {
+      "football_team": "a69a57af-f1a1-4d44-ab62-e220ebaa2a5c"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC13TBBAL",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-13T21:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 2.5,
+    "last_price_dollars": "0.5100",
+    "latest_expiration_time": "2026-12-15T18:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5100",
+    "no_bid_dollars": "0.5000",
+    "no_sub_title": "Baltimore wins by over 2.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-13T21:00:00Z",
+    "open_interest_fp": "41166.20",
+    "open_time": "2026-12-06T23:06:00Z",
+    "previous_price_dollars": "0.5100",
+    "previous_yes_ask_dollars": "0.5100",
+    "previous_yes_bid_dollars": "0.5000",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Baltimore wins by more than 2.5 points in the Tampa Bay vs Baltimore Pro Football game originally scheduled for Dec 13, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC13TBBAL-BAL3",
+    "title": "Baltimore wins by over 2.5 points?",
+    "updated_time": "2026-12-06T23:06:01.083756Z",
+    "volume_24h_fp": "40411.58",
+    "volume_fp": "62478.94",
+    "yes_ask_dollars": "0.5000",
+    "yes_ask_size_fp": "102.13",
+    "yes_bid_dollars": "0.4900",
+    "yes_bid_size_fp": "734614.50",
+    "yes_sub_title": "Baltimore wins by over 2.5 points"
+  },
+  "sign": 1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "bec99e2f2b4c80e345731d69ee38d831",
+      "game_id": "2026_14_TB_BAL",
+      "home_team": "BAL",
+      "away_team": "TB",
+      "bookmaker_key": "draftkings",
+      "sportsbook": "DraftKings",
+      "home_line": -2.5,
+      "home_price_american": -108,
+      "away_line": 2.5,
+      "away_price_american": -111,
+      "provider_updated_at_utc": "2026-12-13T04:25:55+00:00",
+      "captured_at_utc": "2026-12-13T04:26:54.739874+00:00",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "snapshot_id": "20261213T042654739874Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "65e2524ece6de5c5b845202f"
+    },
+    {
+      "provider_event_id": "bec99e2f2b4c80e345731d69ee38d831",
+      "game_id": "2026_14_TB_BAL",
+      "home_team": "BAL",
+      "away_team": "TB",
+      "bookmaker_key": "fanduel",
+      "sportsbook": "FanDuel",
+      "home_line": -2.5,
+      "home_price_american": -106,
+      "away_line": 2.5,
+      "away_price_american": -114,
+      "provider_updated_at_utc": "2026-12-13T04:26:49+00:00",
+      "captured_at_utc": "2026-12-13T04:26:54.739874+00:00",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "snapshot_id": "20261213T042654739874Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "00f9fb1efa44bad41f2dfa47"
+    },
+    {
+      "provider_event_id": "bec99e2f2b4c80e345731d69ee38d831",
+      "game_id": "2026_14_TB_BAL",
+      "home_team": "BAL",
+      "away_team": "TB",
+      "bookmaker_key": "betonlineag",
+      "sportsbook": "BetOnline.ag",
+      "home_line": -2.5,
+      "home_price_american": -110,
+      "away_line": 2.5,
+      "away_price_american": -110,
+      "provider_updated_at_utc": "2026-12-13T04:25:56+00:00",
+      "captured_at_utc": "2026-12-13T04:26:54.739874+00:00",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "snapshot_id": "20261213T042654739874Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "4b51ea35c3dc35738b17a5c6"
+    },
+    {
+      "provider_event_id": "bec99e2f2b4c80e345731d69ee38d831",
+      "game_id": "2026_14_TB_BAL",
+      "home_team": "BAL",
+      "away_team": "TB",
+      "bookmaker_key": "betrivers",
+      "sportsbook": "BetRivers",
+      "home_line": -2.5,
+      "home_price_american": -112,
+      "away_line": 2.5,
+      "away_price_american": -110,
+      "provider_updated_at_utc": "2026-12-13T04:26:34+00:00",
+      "captured_at_utc": "2026-12-13T04:26:54.739874+00:00",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "snapshot_id": "20261213T042654739874Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "b1db4297610c6064e95e8235"
+    },
+    {
+      "provider_event_id": "bec99e2f2b4c80e345731d69ee38d831",
+      "game_id": "2026_14_TB_BAL",
+      "home_team": "BAL",
+      "away_team": "TB",
+      "bookmaker_key": "betmgm",
+      "sportsbook": "BetMGM",
+      "home_line": -2.5,
+      "home_price_american": -108,
+      "away_line": 2.5,
+      "away_price_american": -110,
+      "provider_updated_at_utc": "2026-12-13T04:26:11+00:00",
+      "captured_at_utc": "2026-12-13T04:26:54.739874+00:00",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "snapshot_id": "20261213T042654739874Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "9ce960f6695c7a340fe17f2c"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.5000",
+        "102.13"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.4900",
+        "734614.50"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-12-13T04:28:34.496957+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.45894861193148256,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.4978050921861282,
+      "offers": {
+        "yes": {
+          "ask": "0.5000",
+          "available": "102.13",
+          "fee": "0.0175",
+          "probability": 0.4978050921861282,
+          "net_expected_dollars": -0.019694907813871787
+        },
+        "no": {
+          "ask": "0.5100",
+          "available": "734614.50",
+          "fee": "0.0175",
+          "probability": 0.5021949078138719,
+          "net_expected_dollars": -0.025305092186128086
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.47837685205880537,
+      "offers": {
+        "yes": {
+          "ask": "0.5000",
+          "available": "102.13",
+          "fee": "0.0175",
+          "probability": 0.47837685205880537,
+          "net_expected_dollars": -0.03912314794119459
+        },
+        "no": {
+          "ask": "0.5100",
+          "available": "734614.50",
+          "fee": "0.0175",
+          "probability": 0.5216231479411946,
+          "net_expected_dollars": -0.005876852058805393
+        }
+      },
+      "decision": "pass"
+    }
+  },
+  "movement_v1": {
+    "status": "comparable",
+    "direction": null,
+    "common_books": 4,
+    "up": 1,
+    "down": 1,
+    "median_change_pp": -0.16348417473188595,
+    "previous_quotes": [
+      {
+        "provider_event_id": "bec99e2f2b4c80e345731d69ee38d831",
+        "game_id": "2026_14_TB_BAL",
+        "home_team": "BAL",
+        "away_team": "TB",
+        "bookmaker_key": "draftkings",
+        "sportsbook": "DraftKings",
+        "home_line": -2.5,
+        "home_price_american": -113,
+        "away_line": 2.5,
+        "away_price_american": -107,
+        "provider_updated_at_utc": "2026-12-12T11:06:17+00:00",
+        "captured_at_utc": "2026-12-12T11:06:56.119976+00:00",
+        "kickoff_utc": "2026-12-13T18:00:00+00:00",
+        "snapshot_id": "20261212T110656119976Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "6a697e874a7ee09c442a196d"
+      },
+      {
+        "provider_event_id": "bec99e2f2b4c80e345731d69ee38d831",
+        "game_id": "2026_14_TB_BAL",
+        "home_team": "BAL",
+        "away_team": "TB",
+        "bookmaker_key": "fanduel",
+        "sportsbook": "FanDuel",
+        "home_line": -2.5,
+        "home_price_american": -105,
+        "away_line": 2.5,
+        "away_price_american": -115,
+        "provider_updated_at_utc": "2026-12-12T11:06:43+00:00",
+        "captured_at_utc": "2026-12-12T11:06:56.119976+00:00",
+        "kickoff_utc": "2026-12-13T18:00:00+00:00",
+        "snapshot_id": "20261212T110656119976Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "f17414a530aebdc6cdc13470"
+      },
+      {
+        "provider_event_id": "bec99e2f2b4c80e345731d69ee38d831",
+        "game_id": "2026_14_TB_BAL",
+        "home_team": "BAL",
+        "away_team": "TB",
+        "bookmaker_key": "betonlineag",
+        "sportsbook": "BetOnline.ag",
+        "home_line": -2.5,
+        "home_price_american": -110,
+        "away_line": 2.5,
+        "away_price_american": -110,
+        "provider_updated_at_utc": "2026-12-12T11:06:06+00:00",
+        "captured_at_utc": "2026-12-12T11:06:56.119976+00:00",
+        "kickoff_utc": "2026-12-13T18:00:00+00:00",
+        "snapshot_id": "20261212T110656119976Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "8471951c1121b7effea23d90"
+      },
+      {
+        "provider_event_id": "bec99e2f2b4c80e345731d69ee38d831",
+        "game_id": "2026_14_TB_BAL",
+        "home_team": "BAL",
+        "away_team": "TB",
+        "bookmaker_key": "betmgm",
+        "sportsbook": "BetMGM",
+        "home_line": -2.5,
+        "home_price_american": -108,
+        "away_line": 2.5,
+        "away_price_american": -110,
+        "provider_updated_at_utc": "2026-12-12T11:06:44+00:00",
+        "captured_at_utc": "2026-12-12T11:06:56.119976+00:00",
+        "kickoff_utc": "2026-12-13T18:00:00+00:00",
+        "snapshot_id": "20261212T110656119976Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "8e5315ee5d66bc6b60090e3a"
+      }
+    ],
+    "current_quote_ids": [
+      "65e2524ece6de5c5b845202f",
+      "00f9fb1efa44bad41f2dfa47",
+      "4b51ea35c3dc35738b17a5c6",
+      "9ce960f6695c7a340fe17f2c"
+    ],
+    "previous_snapshot": "20261212T110656119976Z",
+    "current_snapshot": "20261213T042654739874Z",
+    "decision": "pass"
+  }
+}

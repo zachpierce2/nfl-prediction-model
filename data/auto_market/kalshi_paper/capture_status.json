@@ -1,4 +1,7 @@
 {
-  "snapshot": "20261212T110656119976Z",
-  "games": {}
+  "snapshot": "20261213T042654739874Z",
+  "games": {
+    "2026_15_CHI_BUF": "RECORDED",
+    "2026_15_SEA_PHI": "RECORDED"
+  }
 }

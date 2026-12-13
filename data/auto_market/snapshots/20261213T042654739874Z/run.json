@@ -1,0 +1,101 @@
+{
+  "captured_at_utc": "2026-12-13T04:26:54.739874+00:00",
+  "snapshot_id": "20261213T042654739874Z",
+  "provider_events": 30,
+  "exact_line_shadow": {
+    "eligible": 2,
+    "saved": 2
+  },
+  "opening_comparison": {
+    "first_seen": 0,
+    "saved": 0,
+    "later_saved": 30
+  },
+  "consensus_shadow": {
+    "primary_forecasts": 2,
+    "paired": 2
+  },
+  "total_shadow": {
+    "paired": 2,
+    "missing_total": 0,
+    "new_overtime_pairs": 2,
+    "new_game_state_pairs": 2
+  },
+  "eligible_quotes": 17,
+  "new_forecasts": 2,
+  "epa_shadow": {
+    "status": "PAIRED_PREGAME_FORECASTS_SAVED",
+    "new_epa_forecasts": 2,
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1"
+  },
+  "advanced_shadow": {
+    "status": "ADVANCED_SHADOW_RECORDED",
+    "feature_cutoff_utc": "2026-12-13T04:27:11.998478+00:00",
+    "arms": {
+      "epa_baseline": {
+        "new_forecasts": 2,
+        "missing_feature_games": []
+      },
+      "epa_pressure": {
+        "new_forecasts": 2,
+        "missing_feature_games": []
+      },
+      "epa_explosive": {
+        "new_forecasts": 2,
+        "missing_feature_games": []
+      },
+      "epa_special": {
+        "new_forecasts": 2,
+        "missing_feature_games": []
+      },
+      "epa_injury": {
+        "new_forecasts": 0,
+        "missing_feature_games": [
+          "2026_15_CHI_BUF",
+          "2026_15_SEA_PHI"
+        ]
+      },
+      "epa_all": {
+        "new_forecasts": 0,
+        "missing_feature_games": [
+          "2026_15_CHI_BUF",
+          "2026_15_SEA_PHI"
+        ]
+      }
+    }
+  },
+  "qb_shadow": {
+    "status": "MISSING_CONFIRMED_STARTERS",
+    "new_qb_forecasts": 0,
+    "missing_confirmation_games": [
+      "2026_15_CHI_BUF",
+      "2026_15_SEA_PHI"
+    ],
+    "confirmation_rows": 0
+  },
+  "qb_passing_shadow": {
+    "status": "MISSING_CONFIRMED_STARTERS",
+    "new_qb_forecasts": 0,
+    "confirmation_rows": 0,
+    "missing_confirmation_games": [
+      "2026_15_CHI_BUF",
+      "2026_15_SEA_PHI"
+    ]
+  },
+  "expected_qb_shadow": {
+    "control_comparison": {
+      "new_last_observed_forecasts": 2,
+      "missing_prior_identity_games": []
+    },
+    "status": "EXPECTED_QB_SHADOW_SAVED",
+    "new_qb_forecasts": 2,
+    "missing_confirmation_games": [],
+    "confirmation_rows": 58
+  },
+  "skipped": [],
+  "remaining_credits": "311",
+  "last_request_credits": "2",
+  "schedule_sha256": "fa04c6bf9c4df0f1c93a1cd0dcdd8a10353ffee07b4f0afab6a2f6159ee5f7c0",
+  "odds_sha256": "4b7807ebd37005a45a3e6ce9c03706819450f242e9cd1fe4bfc94d377d62af0d",
+  "policy": "First automatic quote within 7 days of kickoff; fixed bookmaker priority; same-day scores excluded"
+}

@@ -1,0 +1,198 @@
+{
+  "game": "2026_14_IND_PHI",
+  "ticker": "KXNFLSPREAD-26DEC13INDPHI-PHI3",
+  "forecast": {
+    "game_id": "2026_14_IND_PHI",
+    "quote_id": "8c63962d02fd32edc1231b0d",
+    "home_team": "PHI",
+    "away_team": "IND",
+    "sportsbook": "DraftKings",
+    "home_line": "-4.5",
+    "home_price_american": "-110",
+    "away_line": "4.5",
+    "away_price_american": "-110",
+    "adjustment": "-0.15813339858768352",
+    "predicted_home_margin": "4.341866601412317",
+    "home_model_spread": "-4.341866601412317",
+    "captured_at_utc": "2026-12-07T01:30:03.620361+00:00",
+    "kickoff_utc": "2026-12-13T18:00:00+00:00",
+    "forecast_created_at_utc": "2026-12-07T01:30:06.674579+00:00",
+    "history_last_scored_date": "2026-12-03",
+    "snapshot_id": "20261207T013003620361Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "47729326453",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "298093fd6e13f021b853732bb0a59b13d0d79bc19c36fed2e939abe557ba7191",
+    "epa_inputs_sha256": "776285dd6fed259f2400530d2e66cbd83bea159a76f2571d5309136dd34d80ea",
+    "adj_off_epa_diff": "0.014489309405957704",
+    "adj_def_epa_diff": "-0.009523009706253239",
+    "adj_off_success_diff": "-0.030737739989412732",
+    "adj_def_success_diff": "0.005163038448359539"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-15T18:00:00Z",
+    "created_time": "2026-12-06T23:04:42.545285Z",
+    "custom_strike": {
+      "football_team": "bc65405b-5bda-425c-b7c5-681c382e6a5a"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC13INDPHI",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-13T21:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 2.5,
+    "last_price_dollars": "0.5300",
+    "latest_expiration_time": "2026-12-15T18:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.4800",
+    "no_bid_dollars": "0.4700",
+    "no_sub_title": "Philadelphia wins by over 2.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-13T21:00:00Z",
+    "open_interest_fp": "119011.05",
+    "open_time": "2026-12-06T23:06:00Z",
+    "previous_price_dollars": "0.5200",
+    "previous_yes_ask_dollars": "0.5300",
+    "previous_yes_bid_dollars": "0.5200",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Philadelphia wins by more than 2.5 points in the Indianapolis vs Philadelphia Pro Football game originally scheduled for Dec 13, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC13INDPHI-PHI3",
+    "title": "Philadelphia wins by over 2.5 points?",
+    "updated_time": "2026-12-06T23:06:01.083756Z",
+    "volume_24h_fp": "14966.52",
+    "volume_fp": "162572.94",
+    "yes_ask_dollars": "0.5300",
+    "yes_ask_size_fp": "660463.18",
+    "yes_bid_dollars": "0.5200",
+    "yes_bid_size_fp": "584990.12",
+    "yes_sub_title": "Philadelphia wins by over 2.5 points"
+  },
+  "sign": 1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "45203f985f8d1567ad19b0617dd267f8",
+      "game_id": "2026_14_IND_PHI",
+      "home_team": "PHI",
+      "away_team": "IND",
+      "bookmaker_key": "fanduel",
+      "sportsbook": "FanDuel",
+      "home_line": -2.5,
+      "home_price_american": -116,
+      "away_line": 2.5,
+      "away_price_american": -104,
+      "provider_updated_at_utc": "2026-12-13T04:26:49+00:00",
+      "captured_at_utc": "2026-12-13T04:26:54.739874+00:00",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "snapshot_id": "20261213T042654739874Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "56a85e93095962c0a580fbcd"
+    },
+    {
+      "provider_event_id": "45203f985f8d1567ad19b0617dd267f8",
+      "game_id": "2026_14_IND_PHI",
+      "home_team": "PHI",
+      "away_team": "IND",
+      "bookmaker_key": "betmgm",
+      "sportsbook": "BetMGM",
+      "home_line": -2.5,
+      "home_price_american": -118,
+      "away_line": 2.5,
+      "away_price_american": -102,
+      "provider_updated_at_utc": "2026-12-13T04:26:11+00:00",
+      "captured_at_utc": "2026-12-13T04:26:54.739874+00:00",
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "snapshot_id": "20261213T042654739874Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "c260b3714af2936a4b990942"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.4700",
+        "660463.18"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.5200",
+        "584990.12"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-12-13T04:28:32.382548+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.5735380980507974,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.5151857048976771,
+      "offers": {
+        "yes": {
+          "ask": "0.5300",
+          "available": "660463.18",
+          "fee": "0.0175",
+          "probability": 0.5151857048976771,
+          "net_expected_dollars": -0.032314295102322865
+        },
+        "no": {
+          "ask": "0.4800",
+          "available": "584990.12",
+          "fee": "0.0175",
+          "probability": 0.4848142951023229,
+          "net_expected_dollars": -0.01268570489767712
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.5443619014742372,
+      "offers": {
+        "yes": {
+          "ask": "0.5300",
+          "available": "660463.18",
+          "fee": "0.0175",
+          "probability": 0.5443619014742372,
+          "net_expected_dollars": -0.0031380985257627447
+        },
+        "no": {
+          "ask": "0.4800",
+          "available": "584990.12",
+          "fee": "0.0175",
+          "probability": 0.45563809852576276,
+          "net_expected_dollars": -0.04186190147423724
+        }
+      },
+      "decision": "pass"
+    }
+  },
+  "movement_v1": {
+    "status": "insufficient_books",
+    "direction": null,
+    "common_books": 0,
+    "up": 0,
+    "down": 0,
+    "median_change_pp": null,
+    "previous_quotes": [],
+    "current_quote_ids": [],
+    "previous_snapshot": "20261212T110656119976Z",
+    "current_snapshot": "20261213T042654739874Z",
+    "decision": "pass"
+  }
+}
