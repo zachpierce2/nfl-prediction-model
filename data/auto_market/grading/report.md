@@ -1,6 +1,6 @@
 # NFL prospective grading
 
-Updated: 2026-12-12T02:50:08.740589+00:00
+Updated: 2026-12-13T01:33:31.309855+00:00
 
 | Metric | Result |
 |---|---:|
