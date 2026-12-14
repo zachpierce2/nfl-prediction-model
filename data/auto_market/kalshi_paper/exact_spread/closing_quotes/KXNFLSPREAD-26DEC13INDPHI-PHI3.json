@@ -1,0 +1,10 @@
+{
+  "status": "usable",
+  "end_period_ts": 1797184740,
+  "yes_bid": "0.5200",
+  "yes_ask": "0.5300",
+  "yes_midpoint": "0.5250",
+  "seconds_before_kickoff": 60.0,
+  "ticker": "KXNFLSPREAD-26DEC13INDPHI-PHI3",
+  "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC13INDPHI-PHI3/candlesticks?start_ts=1797184500&end_ts=1797184799&period_interval=1"
+}

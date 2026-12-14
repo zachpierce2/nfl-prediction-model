@@ -1,16 +1,16 @@
 {
   "coverage": {
-    "insufficient_books": 22,
-    "comparable": 19
+    "insufficient_books": 29,
+    "comparable": 23
   },
   "all_entries": {
-    "games": 41,
+    "games": 52,
     "baseline": {
       "trades": 1,
       "usable_closes": 1,
       "mean_advantage_cents": -2.24,
       "beat_close": 0,
-      "settled_games": 41,
+      "settled_games": 51,
       "net_paper_dollars": -0.4774
     },
     "filtered": {
@@ -18,18 +18,18 @@
       "usable_closes": 0,
       "mean_advantage_cents": null,
       "beat_close": 0,
-      "settled_games": 41,
+      "settled_games": 51,
       "net_paper_dollars": 0
     }
   },
   "three_book_pairs": {
-    "games": 19,
+    "games": 23,
     "baseline": {
       "trades": 0,
       "usable_closes": 0,
       "mean_advantage_cents": null,
       "beat_close": 0,
-      "settled_games": 19,
+      "settled_games": 22,
       "net_paper_dollars": 0
     },
     "filtered": {
@@ -37,7 +37,7 @@
       "usable_closes": 0,
       "mean_advantage_cents": null,
       "beat_close": 0,
-      "settled_games": 19,
+      "settled_games": 22,
       "net_paper_dollars": 0
     }
   },
@@ -702,9 +702,185 @@
       }
     },
     {
+      "game": "2026_14_ATL_CLE",
+      "ticker": "KXNFLSPREAD-26DEC13ATLCLE-CLE4",
+      "status": "insufficient_books",
+      "close_status": "usable",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_14_BUF_GB",
+      "ticker": "KXNFLSPREAD-26DEC13BUFGB-BUF3",
+      "status": "comparable",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_14_CHI_MIA",
+      "ticker": "KXNFLSPREAD-26DEC13CHIMIA-CHI17",
+      "status": "insufficient_books",
+      "close_status": "usable",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_14_DEN_NYJ",
+      "ticker": "KXNFLSPREAD-26DEC13DENNYJ-DEN3",
+      "status": "insufficient_books",
+      "close_status": "usable",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_14_IND_PHI",
+      "ticker": "KXNFLSPREAD-26DEC13INDPHI-PHI3",
+      "status": "insufficient_books",
+      "close_status": "usable",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_14_KC_CIN",
+      "ticker": "KXNFLSPREAD-26DEC13KCCIN-KC3",
+      "status": "comparable",
+      "close_status": "usable",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_14_LA_SF",
+      "ticker": "KXNFLSPREAD-26DEC13LARSF-SF6",
+      "status": "insufficient_books",
+      "close_status": "usable",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
       "game": "2026_14_MIN_NE",
       "ticker": "KXNFLSPREAD-26DEC10MINNE-MIN5",
       "status": "comparable",
+      "close_status": "usable",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_14_NO_CAR",
+      "ticker": "KXNFLSPREAD-26DEC13NOCAR-CAR6",
+      "status": "comparable",
+      "close_status": "usable",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_14_NYG_SEA",
+      "ticker": "KXNFLSPREAD-26DEC13NYGSEA-SEA10",
+      "status": "insufficient_books",
+      "close_status": "usable",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_14_TB_BAL",
+      "ticker": "KXNFLSPREAD-26DEC13TBBAL-BAL3",
+      "status": "comparable",
+      "close_status": "usable",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_14_TEN_DET",
+      "ticker": "KXNFLSPREAD-26DEC13TENDET-DET10",
+      "status": "insufficient_books",
       "close_status": "usable",
       "baseline": {
         "side": "pass",

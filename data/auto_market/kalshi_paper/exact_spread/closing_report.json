@@ -1,25 +1,25 @@
 {
   "groups": {
     "EPA adds": {
-      "games": 15,
+      "games": 19,
       "closing_coverage": {
-        "usable": 15
+        "usable": 19
       },
       "sportsbooks": {
         "trades": 0,
         "usable_closes": 0,
         "beat_close": 0,
         "mean_advantage_cents": null,
-        "settled_games": 15,
+        "settled_games": 19,
         "net_paper_dollars": 0.0
       },
       "sportsbooks_epa_blend": {
-        "trades": 15,
-        "usable_closes": 15,
-        "beat_close": 2,
-        "mean_advantage_cents": -2.0493333333333337,
-        "settled_games": 15,
-        "net_paper_dollars": -1.7224
+        "trades": 19,
+        "usable_closes": 19,
+        "beat_close": 3,
+        "mean_advantage_cents": -1.8810526315789475,
+        "settled_games": 19,
+        "net_paper_dollars": -1.7824
       }
     },
     "EPA skips": {
@@ -85,16 +85,17 @@
       }
     },
     "both pass": {
-      "games": 25,
+      "games": 32,
       "closing_coverage": {
-        "usable": 25
+        "usable": 31,
+        "pending": 1
       },
       "sportsbooks": {
         "trades": 0,
         "usable_closes": 0,
         "beat_close": 0,
         "mean_advantage_cents": null,
-        "settled_games": 25,
+        "settled_games": 31,
         "net_paper_dollars": 0.0
       },
       "sportsbooks_epa_blend": {
@@ -102,7 +103,7 @@
         "usable_closes": 0,
         "beat_close": 0,
         "mean_advantage_cents": null,
-        "settled_games": 25,
+        "settled_games": 31,
         "net_paper_dollars": 0.0
       }
     }
@@ -1213,6 +1214,193 @@
       }
     },
     {
+      "game": "2026_14_ATL_CLE",
+      "ticker": "KXNFLSPREAD-26DEC13ATLCLE-CLE4",
+      "entry_time": "2026-12-13T04:28:30.893854+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "usable",
+        "end_period_ts": 1797184740,
+        "yes_bid": "0.4700",
+        "yes_ask": "0.4800",
+        "yes_midpoint": "0.4750",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC13ATLCLE-CLE4",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC13ATLCLE-CLE4/candlesticks?start_ts=1797184500&end_ts=1797184799&period_interval=1"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        },
+        "sportsbooks_epa_blend": {
+          "side": "yes",
+          "net_paper_dollars": 0.5125,
+          "entry_cost": 0.4875,
+          "available": "20770.53",
+          "p_yes": 0.4893279175933124,
+          "advantage_cents": -1.25
+        }
+      }
+    },
+    {
+      "game": "2026_14_BUF_GB",
+      "ticker": "KXNFLSPREAD-26DEC13BUFGB-BUF3",
+      "entry_time": "2026-12-13T04:28:31.263099+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": null
+        }
+      }
+    },
+    {
+      "game": "2026_14_CHI_MIA",
+      "ticker": "KXNFLSPREAD-26DEC13CHIMIA-CHI17",
+      "entry_time": "2026-12-13T04:28:31.636936+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "usable",
+        "end_period_ts": 1797184740,
+        "yes_bid": "0.5000",
+        "yes_ask": "0.5100",
+        "yes_midpoint": "0.5050",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC13CHIMIA-CHI17",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC13CHIMIA-CHI17/candlesticks?start_ts=1797184500&end_ts=1797184799&period_interval=1"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        }
+      }
+    },
+    {
+      "game": "2026_14_DEN_NYJ",
+      "ticker": "KXNFLSPREAD-26DEC13DENNYJ-DEN3",
+      "entry_time": "2026-12-13T04:28:32.012537+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "usable",
+        "end_period_ts": 1797184740,
+        "yes_bid": "0.5600",
+        "yes_ask": "0.5700",
+        "yes_midpoint": "0.5650",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC13DENNYJ-DEN3",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC13DENNYJ-DEN3/candlesticks?start_ts=1797184500&end_ts=1797184799&period_interval=1"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        }
+      }
+    },
+    {
+      "game": "2026_14_IND_PHI",
+      "ticker": "KXNFLSPREAD-26DEC13INDPHI-PHI3",
+      "entry_time": "2026-12-13T04:28:32.382548+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "usable",
+        "end_period_ts": 1797184740,
+        "yes_bid": "0.5200",
+        "yes_ask": "0.5300",
+        "yes_midpoint": "0.5250",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC13INDPHI-PHI3",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC13INDPHI-PHI3/candlesticks?start_ts=1797184500&end_ts=1797184799&period_interval=1"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        }
+      }
+    },
+    {
+      "game": "2026_14_KC_CIN",
+      "ticker": "KXNFLSPREAD-26DEC13KCCIN-KC3",
+      "entry_time": "2026-12-13T04:28:32.782414+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "usable",
+        "end_period_ts": 1797184740,
+        "yes_bid": "0.4700",
+        "yes_ask": "0.4800",
+        "yes_midpoint": "0.4750",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC13KCCIN-KC3",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC13KCCIN-KC3/candlesticks?start_ts=1797184500&end_ts=1797184799&period_interval=1"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        },
+        "sportsbooks_epa_blend": {
+          "side": "no",
+          "net_paper_dollars": 0.4925,
+          "entry_cost": 0.5075,
+          "available": "7951.23",
+          "p_yes": 0.4851867577860273,
+          "advantage_cents": 1.75
+        }
+      }
+    },
+    {
+      "game": "2026_14_LA_SF",
+      "ticker": "KXNFLSPREAD-26DEC13LARSF-SF6",
+      "entry_time": "2026-12-13T04:28:33.272301+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "usable",
+        "end_period_ts": 1797197040,
+        "yes_bid": "0.4800",
+        "yes_ask": "0.4900",
+        "yes_midpoint": "0.4850",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC13LARSF-SF6",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC13LARSF-SF6/candlesticks?start_ts=1797196800&end_ts=1797197099&period_interval=1"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        },
+        "sportsbooks_epa_blend": {
+          "side": "no",
+          "net_paper_dollars": -0.5275,
+          "entry_cost": 0.5275,
+          "available": "1053907.40",
+          "p_yes": 0.46027761370348497,
+          "advantage_cents": -1.25
+        }
+      }
+    },
+    {
       "game": "2026_14_MIN_NE",
       "ticker": "KXNFLSPREAD-26DEC10MINNE-MIN5",
       "entry_time": "2026-12-10T01:54:16.527427+00:00",
@@ -1239,6 +1427,114 @@
           "available": "1313408.42",
           "p_yes": 0.5326849323484182,
           "advantage_cents": -0.25
+        }
+      }
+    },
+    {
+      "game": "2026_14_NO_CAR",
+      "ticker": "KXNFLSPREAD-26DEC13NOCAR-CAR6",
+      "entry_time": "2026-12-13T04:28:33.640676+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "usable",
+        "end_period_ts": 1797184740,
+        "yes_bid": "0.5200",
+        "yes_ask": "0.5300",
+        "yes_midpoint": "0.5250",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC13NOCAR-CAR6",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC13NOCAR-CAR6/candlesticks?start_ts=1797184500&end_ts=1797184799&period_interval=1"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        }
+      }
+    },
+    {
+      "game": "2026_14_NYG_SEA",
+      "ticker": "KXNFLSPREAD-26DEC13NYGSEA-SEA10",
+      "entry_time": "2026-12-13T04:28:34.022417+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "usable",
+        "end_period_ts": 1797197040,
+        "yes_bid": "0.5000",
+        "yes_ask": "0.5100",
+        "yes_midpoint": "0.5050",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC13NYGSEA-SEA10",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC13NYGSEA-SEA10/candlesticks?start_ts=1797196800&end_ts=1797197099&period_interval=1"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        },
+        "sportsbooks_epa_blend": {
+          "side": "no",
+          "net_paper_dollars": -0.5375,
+          "entry_cost": 0.5375,
+          "available": "917107.21",
+          "p_yes": 0.450986123282149,
+          "advantage_cents": -4.25
+        }
+      }
+    },
+    {
+      "game": "2026_14_TB_BAL",
+      "ticker": "KXNFLSPREAD-26DEC13TBBAL-BAL3",
+      "entry_time": "2026-12-13T04:28:34.496957+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "usable",
+        "end_period_ts": 1797184740,
+        "yes_bid": "0.4900",
+        "yes_ask": "0.5000",
+        "yes_midpoint": "0.4950",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC13TBBAL-BAL3",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC13TBBAL-BAL3/candlesticks?start_ts=1797184500&end_ts=1797184799&period_interval=1"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        }
+      }
+    },
+    {
+      "game": "2026_14_TEN_DET",
+      "ticker": "KXNFLSPREAD-26DEC13TENDET-DET10",
+      "entry_time": "2026-12-13T04:28:34.979422+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "usable",
+        "end_period_ts": 1797184740,
+        "yes_bid": "0.5000",
+        "yes_ask": "0.5100",
+        "yes_midpoint": "0.5050",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC13TENDET-DET10",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC13TENDET-DET10/candlesticks?start_ts=1797184500&end_ts=1797184799&period_interval=1"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
         }
       }
     }

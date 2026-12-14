@@ -3,47 +3,47 @@
     "better": 0,
     "equal": 0,
     "worse": 0,
-    "changed_price": 38,
+    "changed_price": 39,
     "missing_price": 0,
     "comparable": 0,
-    "primary_forecasts": 59,
+    "primary_forecasts": 61,
     "mean_points": null
   },
   "primary_model": "market_plus_epa",
   "primary": {
-    "updated_at_utc": "2026-12-13T01:33:31.309855+00:00",
-    "forecasts": 59,
-    "graded_games": 44,
-    "pending_games": 15,
-    "hypothetical_wins": 21,
-    "hypothetical_losses": 20,
+    "updated_at_utc": "2026-12-14T01:20:20.329947+00:00",
+    "forecasts": 61,
+    "graded_games": 56,
+    "pending_games": 5,
+    "hypothetical_wins": 26,
+    "hypothetical_losses": 27,
     "pushes": 3,
     "no_lean": 0,
-    "hypothetical_win_pct": 51.21951219512195,
-    "market_mae": 8.522727272727273,
-    "model_mae": 8.528232729657157,
+    "hypothetical_win_pct": 49.056603773584904,
+    "market_mae": 9.3125,
+    "model_mae": 9.325933123837114,
     "missing_result_over_3_days": [],
     "interpretation": "Diagnostic direction of every nonzero model adjustment; excludes pushes from win rate. Not an executed betting record; no profitability claim.",
-    "mean_matched_line_value_points": 0.02631578947368421
+    "mean_matched_line_value_points": 0.038461538461538464
   },
   "total_comparison": {
-    "paired": 59,
-    "graded": 44,
-    "pending": 15,
-    "disagreements": 9,
+    "paired": 61,
+    "graded": 56,
+    "pending": 5,
+    "disagreements": 12,
     "baseline": {
-      "WIN": 21,
-      "LOSS": 20,
-      "PUSH": 3,
-      "NO_LEAN": 0,
-      "wins_on_disagreements": 4
-    },
-    "with_total": {
-      "WIN": 22,
-      "LOSS": 19,
+      "WIN": 26,
+      "LOSS": 27,
       "PUSH": 3,
       "NO_LEAN": 0,
       "wins_on_disagreements": 5
+    },
+    "with_total": {
+      "WIN": 28,
+      "LOSS": 25,
+      "PUSH": 3,
+      "NO_LEAN": 0,
+      "wins_on_disagreements": 7
     }
   }
 }

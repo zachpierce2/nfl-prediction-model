@@ -1,0 +1,10 @@
+{
+  "status": "usable",
+  "end_period_ts": 1797184740,
+  "yes_bid": "0.5600",
+  "yes_ask": "0.5700",
+  "yes_midpoint": "0.5650",
+  "seconds_before_kickoff": 60.0,
+  "ticker": "KXNFLSPREAD-26DEC13DENNYJ-DEN3",
+  "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC13DENNYJ-DEN3/candlesticks?start_ts=1797184500&end_ts=1797184799&period_interval=1"
+}
