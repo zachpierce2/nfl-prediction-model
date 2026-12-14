@@ -1,0 +1,56 @@
+{
+  "status": "ADVANCED_SHADOW_RECORDED",
+  "feature_cutoff_utc": "2026-12-14T14:05:25.437714+00:00",
+  "arms": {
+    "epa_baseline": {
+      "new_forecasts": 12,
+      "missing_feature_games": []
+    },
+    "epa_pressure": {
+      "new_forecasts": 12,
+      "missing_feature_games": []
+    },
+    "epa_explosive": {
+      "new_forecasts": 12,
+      "missing_feature_games": []
+    },
+    "epa_special": {
+      "new_forecasts": 12,
+      "missing_feature_games": []
+    },
+    "epa_injury": {
+      "new_forecasts": 0,
+      "missing_feature_games": [
+        "2026_15_ATL_WAS",
+        "2026_15_BAL_PIT",
+        "2026_15_CIN_CAR",
+        "2026_15_CLE_NYG",
+        "2026_15_DAL_LA",
+        "2026_15_DEN_LV",
+        "2026_15_DET_MIN",
+        "2026_15_IND_TEN",
+        "2026_15_JAX_HOU",
+        "2026_15_MIA_GB",
+        "2026_15_NO_TB",
+        "2026_15_NYJ_ARI"
+      ]
+    },
+    "epa_all": {
+      "new_forecasts": 0,
+      "missing_feature_games": [
+        "2026_15_ATL_WAS",
+        "2026_15_BAL_PIT",
+        "2026_15_CIN_CAR",
+        "2026_15_CLE_NYG",
+        "2026_15_DAL_LA",
+        "2026_15_DEN_LV",
+        "2026_15_DET_MIN",
+        "2026_15_IND_TEN",
+        "2026_15_JAX_HOU",
+        "2026_15_MIA_GB",
+        "2026_15_NO_TB",
+        "2026_15_NYJ_ARI"
+      ]
+    }
+  }
+}
