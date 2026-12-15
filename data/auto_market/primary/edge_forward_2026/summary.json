@@ -1,6 +1,6 @@
 {
   "locked": 45,
-  "graded": 28,
+  "graded": 30,
   "results": [
     {
       "game_id": "2026_12_CAR_TB",
@@ -105,6 +105,12 @@
       "price_rule": "win"
     },
     {
+      "game_id": "2026_14_BUF_GB",
+      "primary": "win",
+      "challenger": "win",
+      "price_rule": "win"
+    },
+    {
       "game_id": "2026_14_CHI_MIA",
       "primary": "loss",
       "challenger": "loss",
@@ -169,24 +175,30 @@
       "primary": "win",
       "challenger": "loss",
       "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_14_PIT_JAX",
+      "primary": "loss",
+      "challenger": "loss",
+      "price_rule": "loss"
     }
   ],
   "records": {
     "primary": {
-      "win": 9,
-      "loss": 19,
+      "win": 10,
+      "loss": 20,
       "push": 0,
       "no_pick": 0
     },
     "challenger": {
-      "win": 12,
-      "loss": 16,
+      "win": 13,
+      "loss": 17,
       "push": 0,
       "no_pick": 0
     },
     "price_rule": {
-      "win": 14,
-      "loss": 14,
+      "win": 15,
+      "loss": 15,
       "push": 0,
       "no_pick": 0
     }

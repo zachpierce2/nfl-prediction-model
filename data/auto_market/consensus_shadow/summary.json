@@ -1,22 +1,22 @@
 {
-  "paired": 60,
-  "graded": 55,
-  "pending": 5,
+  "paired": 72,
+  "graded": 57,
+  "pending": 15,
   "changed": 8,
   "primary": {
-    "WIN": 25,
-    "LOSS": 27,
+    "WIN": 26,
+    "LOSS": 28,
     "PUSH": 3,
     "NO_LEAN": 0,
     "changed_wins": 3,
-    "hypothetical_net_units": -4.07902475618257
+    "hypothetical_net_units": -4.231567129063926
   },
   "consensus": {
-    "WIN": 26,
-    "LOSS": 26,
+    "WIN": 27,
+    "LOSS": 27,
     "PUSH": 3,
     "NO_LEAN": 0,
     "changed_wins": 4,
-    "hypothetical_net_units": -2.292540991380203
+    "hypothetical_net_units": -2.445083364261559
   }
 }

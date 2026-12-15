@@ -1,21 +1,21 @@
 {
-  "matched_games": 52,
+  "matched_games": 53,
   "games_with_positive_sportsbook_edge": 1,
-  "awaiting_settlement": 1,
+  "awaiting_settlement": 0,
   "paired": {
-    "comparable": 51,
+    "comparable": 53,
     "excluded_settlements": 0,
     "sportsbooks": {
       "trades": 1,
-      "passes": 50,
+      "passes": 52,
       "net_paper_dollars": -0.4774,
-      "brier": 0.25240955662616543
+      "brier": 0.25242689964146275
     },
     "sportsbooks_epa_blend": {
       "trades": 20,
-      "passes": 31,
+      "passes": 33,
       "net_paper_dollars": -2.2598,
-      "brier": 0.25656215211119293
+      "brier": 0.25616858901370754
     }
   },
   "games": [
@@ -758,6 +758,24 @@
       }
     },
     {
+      "game": "2026_14_BUF_GB",
+      "ticker": "KXNFLSPREAD-26DEC13BUFGB-BUF3",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5103254950565252,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.23978112079163708
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5132844250238326,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.23689205092438118
+        }
+      }
+    },
+    {
       "game": "2026_14_CHI_MIA",
       "ticker": "KXNFLSPREAD-26DEC13CHIMIA-CHI17",
       "comparison": {
@@ -898,6 +916,24 @@
           "decision": "no",
           "net_dollars": -0.5375,
           "brier": 0.3014162368287637
+        }
+      }
+    },
+    {
+      "game": "2026_14_PIT_JAX",
+      "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC7",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.4842896430442266,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2659571722714512
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.49465515820256223,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.25537340913127743
         }
       }
     },

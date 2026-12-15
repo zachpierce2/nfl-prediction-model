@@ -1,16 +1,16 @@
 {
   "coverage": {
-    "insufficient_books": 29,
+    "insufficient_books": 30,
     "comparable": 23
   },
   "all_entries": {
-    "games": 52,
+    "games": 53,
     "baseline": {
       "trades": 1,
       "usable_closes": 1,
       "mean_advantage_cents": -2.24,
       "beat_close": 0,
-      "settled_games": 51,
+      "settled_games": 53,
       "net_paper_dollars": -0.4774
     },
     "filtered": {
@@ -18,7 +18,7 @@
       "usable_closes": 0,
       "mean_advantage_cents": null,
       "beat_close": 0,
-      "settled_games": 51,
+      "settled_games": 53,
       "net_paper_dollars": 0
     }
   },
@@ -29,7 +29,7 @@
       "usable_closes": 0,
       "mean_advantage_cents": null,
       "beat_close": 0,
-      "settled_games": 22,
+      "settled_games": 23,
       "net_paper_dollars": 0
     },
     "filtered": {
@@ -37,7 +37,7 @@
       "usable_closes": 0,
       "mean_advantage_cents": null,
       "beat_close": 0,
-      "settled_games": 22,
+      "settled_games": 23,
       "net_paper_dollars": 0
     }
   },
@@ -721,15 +721,15 @@
       "game": "2026_14_BUF_GB",
       "ticker": "KXNFLSPREAD-26DEC13BUFGB-BUF3",
       "status": "comparable",
-      "close_status": "pending",
+      "close_status": "usable",
       "baseline": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       },
       "filtered": {
         "side": "pass",
-        "net_dollars": null,
+        "net_dollars": 0,
         "advantage_cents": null
       }
     },
@@ -848,6 +848,22 @@
     {
       "game": "2026_14_NYG_SEA",
       "ticker": "KXNFLSPREAD-26DEC13NYGSEA-SEA10",
+      "status": "insufficient_books",
+      "close_status": "usable",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_14_PIT_JAX",
+      "ticker": "KXNFLSPREAD-26DEC14PITJAC-JAC7",
       "status": "insufficient_books",
       "close_status": "usable",
       "baseline": {

@@ -54,3 +54,5 @@ game_id,primary_side,primary_grade,primary_price,primary_units,consensus_side,co
 2026_14_LAC_LV,away,WIN,-104.0,0.9615384615384616,away,WIN,-104.0,0.9615384615384616,False
 2026_14_LA_SF,away,LOSS,-104.0,-1.0,home,WIN,-115.0,0.8695652173913043,True
 2026_14_NYG_SEA,away,LOSS,-110.0,-1.0,away,LOSS,-110.0,-1.0,False
+2026_14_BUF_GB,away,WIN,-118.0,0.847457627118644,away,WIN,-118.0,0.847457627118644,False
+2026_14_PIT_JAX,away,LOSS,-110.0,-1.0,away,LOSS,-110.0,-1.0,False
