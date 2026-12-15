@@ -988,5 +988,27 @@
     "market_home_probability": 0.5151837230488916,
     "challenger_home_probability": 0.5145750425256284,
     "reliability": 0.2191830313916171
+  },
+  {
+    "game_id": "2026_15_NE_KC",
+    "quote_id": "957f02472b0aa76842b0ef75",
+    "home_team": "KC",
+    "away_team": "NE",
+    "sportsbook": "DraftKings",
+    "home_line": "-10.5",
+    "home_price_american": "-110",
+    "away_price_american": "-109",
+    "forecast_created_at_utc": "2026-12-15T12:01:13.380059+00:00",
+    "captured_at_utc": "2026-12-15T12:01:07.528738+00:00",
+    "kickoff_utc": "2026-12-22T01:15:00+00:00",
+    "predicted_home_margin": "10.50534563368742",
+    "locked_utc": "2026-12-15T12:02:42.507105+00:00",
+    "primary": "home",
+    "challenger": "away",
+    "price_rule": "home",
+    "raw_home_probability": 0.47024655684574135,
+    "market_home_probability": 0.5010897994768962,
+    "challenger_home_probability": 0.49432201546737087,
+    "reliability": 0.2191830313916171
   }
 ]
