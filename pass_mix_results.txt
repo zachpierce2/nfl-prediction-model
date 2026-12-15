@@ -1,0 +1,13 @@
+2021-25 1424 (714, 677, 33) (725, 666, 33) (723, 668, 33) changed vs total (27, 29, 0) vs primary (79, 70, 3) Wilson ConfidenceInterval(low=np.float64(0.49349645823152416), high=np.float64(0.5459345463835101))
+2021 285 (150, 131, 4) (154, 127, 4) (154, 127, 4) changed vs total (7, 7, 0) vs primary (11, 7, 0) Wilson ConfidenceInterval(low=np.float64(0.48959454111864115), high=np.float64(0.605195030988544))
+2022 284 (130, 144, 10) (132, 142, 10) (134, 140, 10) changed vs total (8, 6, 0) vs primary (13, 9, 1) Wilson ConfidenceInterval(low=np.float64(0.4304241971275263), high=np.float64(0.5479807535754136))
+2023 285 (144, 127, 14) (143, 128, 14) (140, 131, 14) changed vs total (7, 10, 0) vs primary (18, 22, 1) Wilson ConfidenceInterval(low=np.float64(0.4572930473961337), high=np.float64(0.5754531039254964))
+2024 285 (153, 128, 4) (157, 124, 4) (156, 125, 4) changed vs total (2, 3, 0) vs primary (21, 18, 1) Wilson ConfidenceInterval(low=np.float64(0.4967005907799736), high=np.float64(0.6121318808986465))
+2025 285 (137, 147, 1) (139, 145, 1) (139, 145, 1) changed vs total (3, 3, 0) vs primary (16, 14, 0) Wilson ConfidenceInterval(low=np.float64(0.43182842244017666), high=np.float64(0.5473267693637337))
+2026 208 (107, 94, 7) (107, 94, 7) (107, 94, 7) changed vs total (0, 0, 0) vs primary (17, 17, 1) Wilson ConfidenceInterval(low=np.float64(0.4634011332498078), high=np.float64(0.6000625819318899))
+pending 16
+live 58 (27, 28, 3) (30, 25, 3) (31, 27, 0) (28, 29, 1) changed total (8, 5, 0)
+11 13 (8, 5, 0) (8, 5, 0) (9, 4, 0) (8, 5, 0) changed total (1, 1, 0)
+12 16 (9, 4, 3) (6, 7, 3) (10, 6, 0) (10, 5, 1) changed total (0, 3, 0)
+13 14 (4, 10, 0) (7, 7, 0) (4, 10, 0) (4, 10, 0) changed total (3, 0, 0)
+14 15 (6, 9, 0) (9, 6, 0) (8, 7, 0) (6, 9, 0) changed total (4, 1, 0)
