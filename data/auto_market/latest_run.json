@@ -1,97 +1,51 @@
 {
-  "captured_at_utc": "2026-12-15T12:01:07.528738+00:00",
-  "snapshot_id": "20261215T120107528738Z",
-  "provider_events": 16,
+  "captured_at_utc": "2026-12-16T05:57:36.495622+00:00",
+  "snapshot_id": "20261216T055736495622Z",
+  "provider_events": 32,
   "exact_line_shadow": {
-    "eligible": 1,
-    "saved": 1
+    "eligible": 0,
+    "saved": 0
   },
   "opening_comparison": {
-    "first_seen": 0,
-    "saved": 0,
+    "first_seen": 16,
+    "saved": 16,
     "later_saved": 16
   },
   "consensus_shadow": {
-    "primary_forecasts": 1,
-    "paired": 1
+    "primary_forecasts": 0,
+    "paired": 0
   },
   "total_shadow": {
-    "paired": 1,
-    "missing_total": 0,
-    "new_overtime_pairs": 1,
-    "new_game_state_pairs": 1
+    "paired": 0,
+    "missing_total": 0
   },
   "eligible_quotes": 16,
-  "new_forecasts": 1,
+  "new_forecasts": 0,
   "epa_shadow": {
-    "status": "PAIRED_PREGAME_FORECASTS_SAVED",
-    "new_epa_forecasts": 1,
+    "status": "NO_NEW_CORE_FORECASTS",
+    "new_epa_forecasts": 0,
     "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1"
   },
   "advanced_shadow": {
-    "status": "ADVANCED_SHADOW_RECORDED",
-    "feature_cutoff_utc": "2026-12-15T12:01:29.588676+00:00",
-    "arms": {
-      "epa_baseline": {
-        "new_forecasts": 1,
-        "missing_feature_games": []
-      },
-      "epa_pressure": {
-        "new_forecasts": 1,
-        "missing_feature_games": []
-      },
-      "epa_explosive": {
-        "new_forecasts": 1,
-        "missing_feature_games": []
-      },
-      "epa_special": {
-        "new_forecasts": 1,
-        "missing_feature_games": []
-      },
-      "epa_injury": {
-        "new_forecasts": 0,
-        "missing_feature_games": [
-          "2026_15_NE_KC"
-        ]
-      },
-      "epa_all": {
-        "new_forecasts": 0,
-        "missing_feature_games": [
-          "2026_15_NE_KC"
-        ]
-      }
-    }
+    "status": "NO_NEW_CORE_FORECASTS",
+    "arms": {}
   },
   "qb_shadow": {
-    "status": "MISSING_CONFIRMED_STARTERS",
-    "new_qb_forecasts": 0,
-    "missing_confirmation_games": [
-      "2026_15_NE_KC"
-    ],
-    "confirmation_rows": 0
+    "status": "NO_NEW_CORE_FORECASTS",
+    "new_qb_forecasts": 0
   },
   "qb_passing_shadow": {
-    "status": "MISSING_CONFIRMED_STARTERS",
-    "new_qb_forecasts": 0,
-    "confirmation_rows": 0,
-    "missing_confirmation_games": [
-      "2026_15_NE_KC"
-    ]
+    "status": "NO_NEW_CORE_FORECASTS",
+    "new_qb_forecasts": 0
   },
   "expected_qb_shadow": {
-    "control_comparison": {
-      "new_last_observed_forecasts": 1,
-      "missing_prior_identity_games": []
-    },
-    "status": "EXPECTED_QB_SHADOW_SAVED",
-    "new_qb_forecasts": 1,
-    "missing_confirmation_games": [],
-    "confirmation_rows": 32
+    "status": "NO_NEW_CORE_FORECASTS",
+    "new_qb_forecasts": 0
   },
   "skipped": [],
-  "remaining_credits": "300",
+  "remaining_credits": "296",
   "last_request_credits": "2",
-  "schedule_sha256": "8c8a7b650a4ab4b5568d0c43abddad4a834bbe798fa944930c02925fdc457332",
-  "odds_sha256": "80bc91c34fb22faf1fca80e03aaf9f70c5bda484361b9ac6687e41e58631fd4b",
+  "schedule_sha256": "d37ec07003888a647bdd80371f5269dce786e18775743cb06b4d5dce9fd15233",
+  "odds_sha256": "1dedd8fd7253c7263eda5c38ade9016fec6b90cca40416237c05cc5d42a4a383",
   "policy": "First automatic quote within 7 days of kickoff; fixed bookmaker priority; same-day scores excluded"
 }
