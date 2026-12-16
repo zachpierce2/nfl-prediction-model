@@ -1,12 +1,12 @@
 {
   "first_sightings": {
     "already_listed_at_start": 28,
-    "eligible": 45
+    "eligible": 61
   },
-  "opening_forecasts": 45,
+  "opening_forecasts": 61,
   "paired_finals": 29,
   "coverage": {
-    "awaiting_matched_final": 16
+    "awaiting_matched_final": 32
   },
   "categories": {
     "switched_teams": 14,
