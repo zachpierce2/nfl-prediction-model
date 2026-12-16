@@ -1,12 +1,12 @@
 # NFL prospective grading
 
-Updated: 2026-12-15T07:02:12.385750+00:00
+Updated: 2026-12-16T04:31:28.854039+00:00
 
 | Metric | Result |
 |---|---:|
-| Forecasts | 75 |
+| Forecasts | 76 |
 | Graded games | 60 |
-| Pending | 15 |
+| Pending | 16 |
 | Hypothetical wins | 24 |
 | Hypothetical losses | 33 |
 | Pushes | 3 |
@@ -37,11 +37,11 @@ Earlier last observations: 16 (excluded from that average).
 
 Positive means the saved pick had a better spread than the later same-book quote. Each CSV row shows the quote time and minutes before kickoff. Three-hour polling may miss the closing price. These are proxies, not certified closing lines; odds/juice are shown separately and are not included in point value.
 
-Status counts: {"EARLY_LAST_OBSERVATION": 16, "NEAR_KICKOFF_PROXY": 40, "NO_LATER_SAME_BOOK_QUOTE": 4, "PENDING_KICKOFF": 15}
+Status counts: {"EARLY_LAST_OBSERVATION": 16, "NEAR_KICKOFF_PROXY": 40, "NO_LATER_SAME_BOOK_QUOTE": 4, "PENDING_KICKOFF": 16}
 
 ## Prospective core versus EPA (paired games only)
 
-Paired pregame forecasts: 73. Historical predictions are not backfilled.
+Paired pregame forecasts: 74. Historical predictions are not backfilled.
 
 | Model | Graded | Wins | Losses | Pushes | ATS win rate | MAE |
 |---|---:|---:|---:|---:|---:|---:|
@@ -59,6 +59,6 @@ All three models use the same games and sportsbook quotes.
 | last_observed | 36 | 16–17–3 | 48.48% | 9.9555 |
 | expected | 36 | 16–17–3 | 48.48% | 9.9581 |
 
-Complete forecast triples: 51. Starter identity changes: 8. Expected forecasts missing a control: 0. Controls missing EPA: 0.
+Complete forecast triples: 52. Starter identity changes: 8. Expected forecasts missing a control: 0. Controls missing EPA: 0.
 
 The changed-starter subgroup and pairwise disagreements are in summary.json; per-game IDs, picks, results and errors are in changed_picks.csv. A small early sample does not establish improvement.

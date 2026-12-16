@@ -1,18 +1,18 @@
 {
   "version": "market_epa_last_observed_same_fit_v1",
-  "updated_at_utc": "2026-12-15T07:02:12.385750+00:00",
-  "complete_triples": 51,
-  "expected_forecasts": 51,
-  "last_observed_forecasts": 51,
+  "updated_at_utc": "2026-12-16T04:31:28.854039+00:00",
+  "complete_triples": 52,
+  "expected_forecasts": 52,
+  "last_observed_forecasts": 52,
   "expected_missing_control": 0,
   "controls_missing_epa": 0,
   "starter_changed_forecasts": 8,
   "same_game_results": {
     "epa": {
-      "updated_at_utc": "2026-12-15T07:02:12.385750+00:00",
-      "forecasts": 51,
+      "updated_at_utc": "2026-12-16T04:31:28.854039+00:00",
+      "forecasts": 52,
       "graded_games": 36,
-      "pending_games": 15,
+      "pending_games": 16,
       "hypothetical_wins": 18,
       "hypothetical_losses": 15,
       "pushes": 3,
@@ -24,10 +24,10 @@
       "interpretation": "Diagnostic direction of every nonzero model adjustment; excludes pushes from win rate. Not an executed betting record; no profitability claim."
     },
     "last_observed": {
-      "updated_at_utc": "2026-12-15T07:02:12.385750+00:00",
-      "forecasts": 51,
+      "updated_at_utc": "2026-12-16T04:31:28.854039+00:00",
+      "forecasts": 52,
       "graded_games": 36,
-      "pending_games": 15,
+      "pending_games": 16,
       "hypothetical_wins": 16,
       "hypothetical_losses": 17,
       "pushes": 3,
@@ -39,10 +39,10 @@
       "interpretation": "Diagnostic direction of every nonzero model adjustment; excludes pushes from win rate. Not an executed betting record; no profitability claim."
     },
     "expected": {
-      "updated_at_utc": "2026-12-15T07:02:12.385750+00:00",
-      "forecasts": 51,
+      "updated_at_utc": "2026-12-16T04:31:28.854039+00:00",
+      "forecasts": 52,
       "graded_games": 36,
-      "pending_games": 15,
+      "pending_games": 16,
       "hypothetical_wins": 16,
       "hypothetical_losses": 17,
       "pushes": 3,
@@ -56,7 +56,7 @@
   },
   "changed_starter_results": {
     "epa": {
-      "updated_at_utc": "2026-12-15T07:02:12.385750+00:00",
+      "updated_at_utc": "2026-12-16T04:31:28.854039+00:00",
       "forecasts": 8,
       "graded_games": 6,
       "pending_games": 2,
@@ -71,7 +71,7 @@
       "interpretation": "Diagnostic direction of every nonzero model adjustment; excludes pushes from win rate. Not an executed betting record; no profitability claim."
     },
     "last_observed": {
-      "updated_at_utc": "2026-12-15T07:02:12.385750+00:00",
+      "updated_at_utc": "2026-12-16T04:31:28.854039+00:00",
       "forecasts": 8,
       "graded_games": 6,
       "pending_games": 2,
@@ -86,7 +86,7 @@
       "interpretation": "Diagnostic direction of every nonzero model adjustment; excludes pushes from win rate. Not an executed betting record; no profitability claim."
     },
     "expected": {
-      "updated_at_utc": "2026-12-15T07:02:12.385750+00:00",
+      "updated_at_utc": "2026-12-16T04:31:28.854039+00:00",
       "forecasts": 8,
       "graded_games": 6,
       "pending_games": 2,

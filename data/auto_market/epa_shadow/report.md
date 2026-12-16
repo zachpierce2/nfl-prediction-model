@@ -1,7 +1,7 @@
 
 ## Prospective core versus EPA (paired games only)
 
-Paired pregame forecasts: 73. Historical predictions are not backfilled.
+Paired pregame forecasts: 74. Historical predictions are not backfilled.
 
 | Model | Graded | Wins | Losses | Pushes | ATS win rate | MAE |
 |---|---:|---:|---:|---:|---:|---:|

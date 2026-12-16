@@ -1,8 +1,8 @@
 {
   "version": "signed_home_margin_gaussian_3pt_mean_tilt_v1",
-  "paired": 72,
+  "paired": 73,
   "graded": 57,
-  "pending": 15,
+  "pending": 16,
   "primary": {
     "WIN": 29,
     "LOSS": 25,
