@@ -1,9 +1,10 @@
 {
   "groups": {
     "EPA adds": {
-      "games": 19,
+      "games": 20,
       "closing_coverage": {
-        "usable": 19
+        "usable": 19,
+        "pending": 1
       },
       "sportsbooks": {
         "trades": 0,
@@ -14,7 +15,7 @@
         "net_paper_dollars": 0.0
       },
       "sportsbooks_epa_blend": {
-        "trades": 19,
+        "trades": 20,
         "usable_closes": 19,
         "beat_close": 3,
         "mean_advantage_cents": -1.8810526315789475,
@@ -1567,6 +1568,28 @@
         "sportsbooks_epa_blend": {
           "side": "pass",
           "net_paper_dollars": 0.0
+        }
+      }
+    },
+    {
+      "game": "2026_15_SF_LAC",
+      "ticker": "KXNFLSPREAD-26DEC17SFLAC-SF11",
+      "entry_time": "2026-12-17T05:52:40.938672+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "yes",
+          "net_paper_dollars": null,
+          "entry_cost": 0.5275,
+          "available": "1302408.52",
+          "p_yes": 0.5604932881395326
         }
       }
     }

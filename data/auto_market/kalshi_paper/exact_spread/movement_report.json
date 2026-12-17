@@ -1,10 +1,10 @@
 {
   "coverage": {
     "insufficient_books": 30,
-    "comparable": 23
+    "comparable": 24
   },
   "all_entries": {
-    "games": 53,
+    "games": 54,
     "baseline": {
       "trades": 1,
       "usable_closes": 1,
@@ -23,7 +23,7 @@
     }
   },
   "three_book_pairs": {
-    "games": 23,
+    "games": 24,
     "baseline": {
       "trades": 0,
       "usable_closes": 0,
@@ -906,6 +906,22 @@
       "filtered": {
         "side": "pass",
         "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_15_SF_LAC",
+      "ticker": "KXNFLSPREAD-26DEC17SFLAC-SF11",
+      "status": "comparable",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
         "advantage_cents": null
       }
     }
