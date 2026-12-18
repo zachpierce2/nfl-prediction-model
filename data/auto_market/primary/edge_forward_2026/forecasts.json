@@ -1010,5 +1010,27 @@
     "market_home_probability": 0.5010897994768962,
     "challenger_home_probability": 0.49432201546737087,
     "reliability": 0.2191830313916171
+  },
+  {
+    "game_id": "2026_16_HOU_PHI",
+    "quote_id": "c84d7559875cc954d7533d63",
+    "home_team": "PHI",
+    "away_team": "HOU",
+    "sportsbook": "DraftKings",
+    "home_line": "6.5",
+    "home_price_american": "-104",
+    "away_price_american": "-115",
+    "forecast_created_at_utc": "2026-12-18T09:36:21.823504+00:00",
+    "captured_at_utc": "2026-12-18T09:36:19.495467+00:00",
+    "kickoff_utc": "2026-12-25T01:15:00+00:00",
+    "predicted_home_margin": "-6.599284142758853",
+    "locked_utc": "2026-12-18T09:37:28.655529+00:00",
+    "primary": "away",
+    "challenger": "away",
+    "price_rule": "away",
+    "raw_home_probability": 0.5286761781511173,
+    "market_home_probability": 0.48799650807507633,
+    "challenger_home_probability": 0.49691794438343284,
+    "reliability": 0.2191830313916171
   }
 ]
