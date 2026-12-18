@@ -1,6 +1,6 @@
 {
   "locked": 47,
-  "graded": 30,
+  "graded": 31,
   "results": [
     {
       "game_id": "2026_12_CAR_TB",
@@ -181,24 +181,30 @@
       "primary": "loss",
       "challenger": "loss",
       "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_15_SF_LAC",
+      "primary": "loss",
+      "challenger": "loss",
+      "price_rule": "loss"
     }
   ],
   "records": {
     "primary": {
       "win": 10,
-      "loss": 20,
+      "loss": 21,
       "push": 0,
       "no_pick": 0
     },
     "challenger": {
       "win": 13,
-      "loss": 17,
+      "loss": 18,
       "push": 0,
       "no_pick": 0
     },
     "price_rule": {
       "win": 15,
-      "loss": 15,
+      "loss": 16,
       "push": 0,
       "no_pick": 0
     }

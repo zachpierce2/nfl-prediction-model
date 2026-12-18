@@ -1,0 +1,10 @@
+{
+  "status": "usable",
+  "end_period_ts": 1797556440,
+  "yes_bid": "0.4300",
+  "yes_ask": "0.4400",
+  "yes_midpoint": "0.4350",
+  "seconds_before_kickoff": 60.0,
+  "ticker": "KXNFLSPREAD-26DEC17SFLAC-SF11",
+  "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC17SFLAC-SF11/candlesticks?start_ts=1797556200&end_ts=1797556499&period_interval=1"
+}

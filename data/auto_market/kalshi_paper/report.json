@@ -1,56 +1,56 @@
 {
   "agreement_vs_blend": {
-    "comparable": 53,
+    "comparable": 54,
     "excluded_settlements": 0,
     "agreement_v1": {
       "trades": 1,
-      "passes": 52,
+      "passes": 53,
       "net_paper_dollars": -0.4472,
-      "brier": 0.2502331174090479
+      "brier": 0.2504022911766809
     },
     "blend": {
       "trades": 1,
-      "passes": 52,
+      "passes": 53,
       "net_paper_dollars": -0.4472,
-      "brier": 0.2502351823023454
+      "brier": 0.25040431783121364
     }
   },
   "three_way": {
-    "comparable": 53,
+    "comparable": 54,
     "excluded_settlements": 0,
     "model": {
       "trades": 6,
-      "passes": 47,
+      "passes": 48,
       "net_paper_dollars": 0.00539999999999996,
-      "brier": 0.25080989915443824
+      "brier": 0.25095486457374416
     },
     "market": {
       "trades": 0,
-      "passes": 53,
+      "passes": 54,
       "net_paper_dollars": 0.0,
-      "brier": 0.24985377358490565
+      "brier": 0.2500435185185185
     },
     "blend": {
       "trades": 1,
-      "passes": 52,
+      "passes": 53,
       "net_paper_dollars": -0.4472,
-      "brier": 0.2502351823023454
+      "brier": 0.25040431783121364
     }
   },
   "probability_benchmark": {
-    "comparable": 53,
+    "comparable": 54,
     "excluded": 0,
-    "model_brier": 0.25080989915443824,
-    "kalshi_midpoint_brier": 0.24985377358490565,
-    "model_advantage": -0.0009561255695325899
+    "model_brier": 0.25095486457374416,
+    "kalshi_midpoint_brier": 0.2500435185185185,
+    "model_advantage": -0.0009113460552256369
   },
-  "recorded": 69,
-  "graded": 53,
+  "recorded": 70,
+  "graded": 54,
   "awaiting_binary_settlement": 16,
   "graded_paper_trades": 6,
-  "graded_passes": 47,
+  "graded_passes": 48,
   "net_paper_dollars": 0.00539999999999996,
-  "mean_brier": 0.25080989915443824,
+  "mean_brier": 0.25095486457374416,
   "games": [
     {
       "comparison": {
@@ -2012,6 +2012,43 @@
       "result": "no",
       "net_dollars": 0.0,
       "brier": 0.2550458805218947
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.5085646780862374,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.25863803179695827
+        },
+        "market": {
+          "p_yes": 0.51,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2601
+        },
+        "blend": {
+          "p_yes": 0.5092823390431187,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2593685008612301
+        },
+        "agreement_v1": {
+          "p_yes": 0.5092823390431187,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2593685008612301
+        }
+      },
+      "model_yes_probability": 0.5085646780862374,
+      "kalshi_yes_midpoint": 0.51,
+      "midpoint_brier": 0.2601,
+      "game": "2026_15_SF_LAC",
+      "ticker": "KXNFLSPREAD-26DEC17SFLAC-SF14",
+      "decision": "pass",
+      "result": "no",
+      "net_dollars": 0.0,
+      "brier": 0.25863803179695827
     }
   ]
 }

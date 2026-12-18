@@ -28,3 +28,4 @@ game_id,opening_side,regular_side,opening_line,regular_line,opening,regular,cate
 2026_14_NYG_SEA,HOME,HOME,-7.0,-9.5,WIN,WIN,same_team_same_grade,16.990072257222224,41.5,39.5
 2026_14_BUF_GB,AWAY,AWAY,3.0,2.5,PUSH,WIN,same_team_line_changed_grade,20.93396114611111,46.5,50.5
 2026_14_PIT_JAX,AWAY,HOME,-7.0,-6.5,LOSS,WIN,switched_teams,27.6577145075,42.5,37.5
+2026_15_SF_LAC,AWAY,AWAY,13.5,10.5,LOSS,LOSS,same_team_same_grade,25.177468224722222,46.5,50.5

@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-17T16:01:56.493019+00:00",
-  "forecasts": 76,
+  "updated_at_utc": "2026-12-18T15:56:25.157888+00:00",
+  "forecasts": 77,
   "status_counts": {
     "EARLY_LAST_OBSERVATION": 16,
-    "NEAR_KICKOFF_PROXY": 40,
+    "NEAR_KICKOFF_PROXY": 41,
     "NO_LATER_SAME_BOOK_QUOTE": 4,
     "PENDING_KICKOFF": 16
   },
-  "near_kickoff_games": 40,
+  "near_kickoff_games": 41,
   "early_observations": 16,
-  "mean_near_kickoff_line_value_points": 0.1625,
+  "mean_near_kickoff_line_value_points": 0.06097560975609756,
   "positive_near_kickoff_games": 15,
-  "negative_near_kickoff_games": 11,
+  "negative_near_kickoff_games": 12,
   "unchanged_near_kickoff_games": 14,
   "certified_closing_lines": 0,
   "interpretation": "Same sportsbook, later pre-kickoff archived quote. Positive points mean a better original spread for the selected side. Near-kickoff means within 60 minutes; earlier observations excluded from primary average. Not certified closing odds, price-adjusted CLV, or profit."

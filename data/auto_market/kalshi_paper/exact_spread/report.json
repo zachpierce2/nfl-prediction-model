@@ -1,21 +1,21 @@
 {
   "matched_games": 54,
   "games_with_positive_sportsbook_edge": 1,
-  "awaiting_settlement": 1,
+  "awaiting_settlement": 0,
   "paired": {
-    "comparable": 53,
+    "comparable": 54,
     "excluded_settlements": 0,
     "sportsbooks": {
       "trades": 1,
-      "passes": 52,
+      "passes": 53,
       "net_paper_dollars": -0.4774,
-      "brier": 0.25242689964146275
+      "brier": 0.25246248484884815
     },
     "sportsbooks_epa_blend": {
-      "trades": 20,
+      "trades": 21,
       "passes": 33,
-      "net_paper_dollars": -2.2598,
-      "brier": 0.25616858901370754
+      "net_paper_dollars": -2.7872999999999997,
+      "brier": 0.25724236932918454
     }
   },
   "games": [
@@ -970,6 +970,24 @@
           "decision": "pass",
           "net_dollars": 0.0,
           "brier": 0.25469707133871833
+        }
+      }
+    },
+    {
+      "game": "2026_15_SF_LAC",
+      "ticker": "KXNFLSPREAD-26DEC17SFLAC-SF11",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5043297540699688,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2543485008402752
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5604932881395326,
+          "decision": "yes",
+          "net_dollars": -0.5275,
+          "brier": 0.3141527260494651
         }
       }
     }
