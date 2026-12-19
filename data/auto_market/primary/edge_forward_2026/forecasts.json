@@ -1076,5 +1076,27 @@
     "market_home_probability": 0.5,
     "challenger_home_probability": 0.49286801966767463,
     "reliability": 0.2191830313916171
+  },
+  {
+    "game_id": "2026_16_LA_SEA",
+    "quote_id": "38c3fa1ba27f90fc84336f82",
+    "home_team": "SEA",
+    "away_team": "LAR",
+    "sportsbook": "DraftKings",
+    "home_line": "-4.5",
+    "home_price_american": "-108",
+    "away_price_american": "-111",
+    "forecast_created_at_utc": "2026-12-19T05:12:37.773496+00:00",
+    "captured_at_utc": "2026-12-19T05:12:34.817101+00:00",
+    "kickoff_utc": "2026-12-26T01:15:00+00:00",
+    "predicted_home_margin": "4.3633162899869165",
+    "locked_utc": "2026-12-19T05:14:05.526145+00:00",
+    "primary": "away",
+    "challenger": "away",
+    "price_rule": "away",
+    "raw_home_probability": 0.4678866280617867,
+    "market_home_probability": 0.49673031650536237,
+    "challenger_home_probability": 0.4903997106372108,
+    "reliability": 0.2191830313916171
   }
 ]

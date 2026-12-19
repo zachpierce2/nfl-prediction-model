@@ -1,0 +1,198 @@
+{
+  "game": "2026_15_CHI_BUF",
+  "ticker": "KXNFLSPREAD-26DEC19CHIBUF-BUF4",
+  "forecast": {
+    "game_id": "2026_15_CHI_BUF",
+    "quote_id": "9490691207ad0365bff025a7",
+    "home_team": "BUF",
+    "away_team": "CHI",
+    "sportsbook": "DraftKings",
+    "home_line": "-1.5",
+    "home_price_american": "-110",
+    "away_line": "1.5",
+    "away_price_american": "-110",
+    "adjustment": "-0.01674038878893532",
+    "predicted_home_margin": "1.4832596112110648",
+    "home_model_spread": "-1.4832596112110648",
+    "captured_at_utc": "2026-12-13T04:26:54.739874+00:00",
+    "kickoff_utc": "2026-12-20T01:20:00+00:00",
+    "forecast_created_at_utc": "2026-12-13T04:26:57.711314+00:00",
+    "history_last_scored_date": "2026-12-10",
+    "snapshot_id": "20261213T042654739874Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "49066568957",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "1129e13f23a5dea0ebca0b7f2d2f6ffd84d1d12ffed065ef3a4197702c286b5f",
+    "epa_inputs_sha256": "378ed8ab8542af9680367e20a2ee17a4bf8d00c8123a762f9494413a56fd7d6b",
+    "adj_off_epa_diff": "0.02586017154766345",
+    "adj_def_epa_diff": "0.028517631419321357",
+    "adj_off_success_diff": "0.010533403598983368",
+    "adj_def_success_diff": "-0.007221268172660505"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-22T01:20:00Z",
+    "created_time": "2026-12-13T02:01:23.670095Z",
+    "custom_strike": {
+      "football_team": "f9acd396-ba35-4cae-a431-a44b2af707b0"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC19CHIBUF",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-20T04:20:00Z",
+    "expiration_value": "",
+    "floor_strike": 3.5,
+    "last_price_dollars": "0.4800",
+    "latest_expiration_time": "2026-12-22T01:20:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5200",
+    "no_bid_dollars": "0.5100",
+    "no_sub_title": "Buffalo wins by over 3.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-20T04:20:00Z",
+    "open_interest_fp": "511320.52",
+    "open_time": "2026-12-13T02:06:00Z",
+    "previous_price_dollars": "0.4600",
+    "previous_yes_ask_dollars": "0.4600",
+    "previous_yes_bid_dollars": "0.4500",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Buffalo wins by more than 3.5 points in the Chicago vs Buffalo Pro Football game originally scheduled for Dec 19, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC19CHIBUF-BUF4",
+    "title": "Buffalo wins by over 3.5 points?",
+    "updated_time": "2026-12-13T02:06:01.081957Z",
+    "volume_24h_fp": "555022.16",
+    "volume_fp": "591821.43",
+    "yes_ask_dollars": "0.4900",
+    "yes_ask_size_fp": "7153.55",
+    "yes_bid_dollars": "0.4800",
+    "yes_bid_size_fp": "1070549.69",
+    "yes_sub_title": "Buffalo wins by over 3.5 points"
+  },
+  "sign": 1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "784568b1df055bf7eb8780c110d5e910",
+      "game_id": "2026_15_CHI_BUF",
+      "home_team": "BUF",
+      "away_team": "CHI",
+      "bookmaker_key": "fanduel",
+      "sportsbook": "FanDuel",
+      "home_line": -3.5,
+      "home_price_american": 100,
+      "away_line": 3.5,
+      "away_price_american": -120,
+      "provider_updated_at_utc": "2026-12-19T05:12:33+00:00",
+      "captured_at_utc": "2026-12-19T05:12:34.817101+00:00",
+      "kickoff_utc": "2026-12-20T01:20:00+00:00",
+      "snapshot_id": "20261219T051234817101Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "fe74063cc2bfb1cda368ab8b"
+    },
+    {
+      "provider_event_id": "784568b1df055bf7eb8780c110d5e910",
+      "game_id": "2026_15_CHI_BUF",
+      "home_team": "BUF",
+      "away_team": "CHI",
+      "bookmaker_key": "bovada",
+      "sportsbook": "Bovada",
+      "home_line": -3.5,
+      "home_price_american": 100,
+      "away_line": 3.5,
+      "away_price_american": -120,
+      "provider_updated_at_utc": "2026-12-19T05:12:02+00:00",
+      "captured_at_utc": "2026-12-19T05:12:34.817101+00:00",
+      "kickoff_utc": "2026-12-20T01:20:00+00:00",
+      "snapshot_id": "20261219T051234817101Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "47589f35e6c61f6b4c7ac838"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.5100",
+        "7153.55"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.4800",
+        "1070549.69"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-12-19T05:14:07.195794+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.42291789722386297,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.4782608695652174,
+      "offers": {
+        "yes": {
+          "ask": "0.4900",
+          "available": "7153.55",
+          "fee": "0.0175",
+          "probability": 0.4782608695652174,
+          "net_expected_dollars": -0.029239130434782545
+        },
+        "no": {
+          "ask": "0.5200",
+          "available": "1070549.69",
+          "fee": "0.0175",
+          "probability": 0.5217391304347826,
+          "net_expected_dollars": -0.015760869565217384
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.4505893833945402,
+      "offers": {
+        "yes": {
+          "ask": "0.4900",
+          "available": "7153.55",
+          "fee": "0.0175",
+          "probability": 0.4505893833945402,
+          "net_expected_dollars": -0.05691061660545976
+        },
+        "no": {
+          "ask": "0.5200",
+          "available": "1070549.69",
+          "fee": "0.0175",
+          "probability": 0.5494106166054598,
+          "net_expected_dollars": 0.011910616605459778
+        }
+      },
+      "decision": "no"
+    }
+  },
+  "movement_v1": {
+    "status": "insufficient_books",
+    "direction": null,
+    "common_books": 0,
+    "up": 0,
+    "down": 0,
+    "median_change_pp": null,
+    "previous_quotes": [],
+    "current_quote_ids": [],
+    "previous_snapshot": "20261218T215920718434Z",
+    "current_snapshot": "20261219T051234817101Z",
+    "decision": "pass"
+  }
+}
