@@ -1,10 +1,10 @@
 {
-  "captured_at_utc": "2026-12-19T05:12:34.817101+00:00",
-  "snapshot_id": "20261219T051234817101Z",
+  "captured_at_utc": "2026-12-19T12:07:09.394783+00:00",
+  "snapshot_id": "20261219T120709394783Z",
   "provider_events": 31,
   "exact_line_shadow": {
-    "eligible": 1,
-    "saved": 1
+    "eligible": 0,
+    "saved": 0
   },
   "opening_comparison": {
     "first_seen": 0,
@@ -12,86 +12,40 @@
     "later_saved": 31
   },
   "consensus_shadow": {
-    "primary_forecasts": 1,
-    "paired": 1
+    "primary_forecasts": 0,
+    "paired": 0
   },
   "total_shadow": {
-    "paired": 1,
-    "missing_total": 0,
-    "new_overtime_pairs": 1,
-    "new_game_state_pairs": 1
+    "paired": 0,
+    "missing_total": 0
   },
   "eligible_quotes": 19,
-  "new_forecasts": 1,
+  "new_forecasts": 0,
   "epa_shadow": {
-    "status": "PAIRED_PREGAME_FORECASTS_SAVED",
-    "new_epa_forecasts": 1,
+    "status": "NO_NEW_CORE_FORECASTS",
+    "new_epa_forecasts": 0,
     "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1"
   },
   "advanced_shadow": {
-    "status": "ADVANCED_SHADOW_RECORDED",
-    "feature_cutoff_utc": "2026-12-19T05:12:51.947002+00:00",
-    "arms": {
-      "epa_baseline": {
-        "new_forecasts": 1,
-        "missing_feature_games": []
-      },
-      "epa_pressure": {
-        "new_forecasts": 1,
-        "missing_feature_games": []
-      },
-      "epa_explosive": {
-        "new_forecasts": 1,
-        "missing_feature_games": []
-      },
-      "epa_special": {
-        "new_forecasts": 1,
-        "missing_feature_games": []
-      },
-      "epa_injury": {
-        "new_forecasts": 0,
-        "missing_feature_games": [
-          "2026_16_LA_SEA"
-        ]
-      },
-      "epa_all": {
-        "new_forecasts": 0,
-        "missing_feature_games": [
-          "2026_16_LA_SEA"
-        ]
-      }
-    }
+    "status": "NO_NEW_CORE_FORECASTS",
+    "arms": {}
   },
   "qb_shadow": {
-    "status": "MISSING_CONFIRMED_STARTERS",
-    "new_qb_forecasts": 0,
-    "missing_confirmation_games": [
-      "2026_16_LA_SEA"
-    ],
-    "confirmation_rows": 0
+    "status": "NO_NEW_CORE_FORECASTS",
+    "new_qb_forecasts": 0
   },
   "qb_passing_shadow": {
-    "status": "MISSING_CONFIRMED_STARTERS",
-    "new_qb_forecasts": 0,
-    "confirmation_rows": 0,
-    "missing_confirmation_games": [
-      "2026_16_LA_SEA"
-    ]
+    "status": "NO_NEW_CORE_FORECASTS",
+    "new_qb_forecasts": 0
   },
   "expected_qb_shadow": {
-    "control_comparison": {
-      "new_last_observed_forecasts": 1,
-      "missing_prior_identity_games": []
-    },
-    "status": "EXPECTED_QB_SHADOW_SAVED",
-    "new_qb_forecasts": 1,
-    "missing_confirmation_games": [],
-    "confirmation_rows": 42
+    "status": "NO_NEW_CORE_FORECASTS",
+    "new_qb_forecasts": 0
   },
   "skipped": [],
-  "remaining_credits": "270",
+  "remaining_credits": "268",
   "last_request_credits": "2",
-  "schedule_sha256": "90b23ea86fce7ed05776b8ff7fc1388e1d30849fd63ff4991a210afbaaf357d8",
-  "odds_sha256": "c870b2b4d640e61a3b2553ac301f539a0c742868e5ed5c524e7b9658f948d264",
+  "schedule_sha256": "0c4dd07cc6b393bcbd2554db341bb25905027fa31c00914c08c93ac1f746ac36",
+  "odds_sha256": "48191476e0280478667b9f913f1de887f57e2730779d78f6909062f2ac2c0b43",
   "policy": "First automatic quote within 7 days of kickoff; fixed bookmaker priority; same-day scores excluded"
 }
