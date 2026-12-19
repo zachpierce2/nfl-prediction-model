@@ -1,0 +1,252 @@
+{
+  "game": "2026_15_MIA_GB",
+  "ticker": "KXNFLSPREAD-26DEC20MIAGB-GB14",
+  "forecast": {
+    "game_id": "2026_15_MIA_GB",
+    "quote_id": "2290680610fe9937428768b4",
+    "home_team": "GB",
+    "away_team": "MIA",
+    "sportsbook": "DraftKings",
+    "home_line": "-13.5",
+    "home_price_american": "-115",
+    "away_line": "13.5",
+    "away_price_american": "-105",
+    "adjustment": "0.22427268917250326",
+    "predicted_home_margin": "13.724272689172503",
+    "home_model_spread": "-13.724272689172503",
+    "captured_at_utc": "2026-12-14T14:05:06.478810+00:00",
+    "kickoff_utc": "2026-12-20T18:00:00+00:00",
+    "forecast_created_at_utc": "2026-12-14T14:05:10.052763+00:00",
+    "history_last_scored_date": "2026-12-13",
+    "snapshot_id": "20261214T140506478810Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "49304258434",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "db265db0c32973cad9a85dbcd4d5b3c87d4574966205bee6d8b55f1c8b6aabbe",
+    "epa_inputs_sha256": "4e00c5436cb38bf35aecb77f8a0fb3d478997360c9b0c697f444fae4e7483faf",
+    "adj_off_epa_diff": "0.1077523406728994",
+    "adj_def_epa_diff": "0.05125326744240624",
+    "adj_off_success_diff": "0.06519408008426374",
+    "adj_def_success_diff": "0.00844709662903432"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-22T18:00:00Z",
+    "created_time": "2026-12-13T23:01:23.202668Z",
+    "custom_strike": {
+      "football_team": "08c52d1f-7ce1-445f-be72-97de0554ecc8"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC20MIAGB",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-20T21:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 13.5,
+    "last_price_dollars": "0.5100",
+    "latest_expiration_time": "2026-12-22T18:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5000",
+    "no_bid_dollars": "0.4900",
+    "no_sub_title": "Green Bay wins by over 13.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-20T21:00:00Z",
+    "open_interest_fp": "631447.88",
+    "open_time": "2026-12-13T23:05:00Z",
+    "previous_price_dollars": "0.4900",
+    "previous_yes_ask_dollars": "0.5100",
+    "previous_yes_bid_dollars": "0.4900",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Green Bay wins by more than 13.5 points in the Miami vs Green Bay Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC20MIAGB-GB14",
+    "title": "Green Bay wins by over 13.5 points?",
+    "updated_time": "2026-12-13T23:05:00.894314Z",
+    "volume_24h_fp": "621329.91",
+    "volume_fp": "650050.92",
+    "yes_ask_dollars": "0.5100",
+    "yes_ask_size_fp": "734816.25",
+    "yes_bid_dollars": "0.5000",
+    "yes_bid_size_fp": "63686.25",
+    "yes_sub_title": "Green Bay wins by over 13.5 points"
+  },
+  "sign": 1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "99719df35bc2efdcc72096f865ed8841",
+      "game_id": "2026_15_MIA_GB",
+      "home_team": "GB",
+      "away_team": "MIA",
+      "bookmaker_key": "draftkings",
+      "sportsbook": "DraftKings",
+      "home_line": -13.5,
+      "home_price_american": -114,
+      "away_line": 13.5,
+      "away_price_american": -105,
+      "provider_updated_at_utc": "2026-12-19T21:17:36+00:00",
+      "captured_at_utc": "2026-12-19T21:18:01.520130+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "snapshot_id": "20261219T211801520130Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "62066d669274d2002d272463"
+    },
+    {
+      "provider_event_id": "99719df35bc2efdcc72096f865ed8841",
+      "game_id": "2026_15_MIA_GB",
+      "home_team": "GB",
+      "away_team": "MIA",
+      "bookmaker_key": "fanduel",
+      "sportsbook": "FanDuel",
+      "home_line": -13.5,
+      "home_price_american": -110,
+      "away_line": 13.5,
+      "away_price_american": -110,
+      "provider_updated_at_utc": "2026-12-19T21:17:28+00:00",
+      "captured_at_utc": "2026-12-19T21:18:01.520130+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "snapshot_id": "20261219T211801520130Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "7d7a53d7638d66e96de25297"
+    },
+    {
+      "provider_event_id": "99719df35bc2efdcc72096f865ed8841",
+      "game_id": "2026_15_MIA_GB",
+      "home_team": "GB",
+      "away_team": "MIA",
+      "bookmaker_key": "betonlineag",
+      "sportsbook": "BetOnline.ag",
+      "home_line": -13.5,
+      "home_price_american": -115,
+      "away_line": 13.5,
+      "away_price_american": -105,
+      "provider_updated_at_utc": "2026-12-19T21:17:44+00:00",
+      "captured_at_utc": "2026-12-19T21:18:01.520130+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "snapshot_id": "20261219T211801520130Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "5c782d0a9bc1033082341c25"
+    },
+    {
+      "provider_event_id": "99719df35bc2efdcc72096f865ed8841",
+      "game_id": "2026_15_MIA_GB",
+      "home_team": "GB",
+      "away_team": "MIA",
+      "bookmaker_key": "betmgm",
+      "sportsbook": "BetMGM",
+      "home_line": -13.5,
+      "home_price_american": -110,
+      "away_line": 13.5,
+      "away_price_american": -108,
+      "provider_updated_at_utc": "2026-12-19T21:17:28+00:00",
+      "captured_at_utc": "2026-12-19T21:18:01.520130+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "snapshot_id": "20261219T211801520130Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "f0e7ffb21833ba5ce8d690fc"
+    },
+    {
+      "provider_event_id": "99719df35bc2efdcc72096f865ed8841",
+      "game_id": "2026_15_MIA_GB",
+      "home_team": "GB",
+      "away_team": "MIA",
+      "bookmaker_key": "bovada",
+      "sportsbook": "Bovada",
+      "home_line": -13.5,
+      "home_price_american": -112,
+      "away_line": 13.5,
+      "away_price_american": -108,
+      "provider_updated_at_utc": "2026-12-19T21:16:27+00:00",
+      "captured_at_utc": "2026-12-19T21:18:01.520130+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "snapshot_id": "20261219T211801520130Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "84f2e790572001ecd5fc6a49"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.4900",
+        "734816.25"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.5000",
+        "63686.25"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-12-19T21:18:10.303799+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.5132900177200236,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.5043297540699688,
+      "offers": {
+        "yes": {
+          "ask": "0.5100",
+          "available": "734816.25",
+          "fee": "0.0175",
+          "probability": 0.5043297540699688,
+          "net_expected_dollars": -0.02317024593003114
+        },
+        "no": {
+          "ask": "0.5000",
+          "available": "63686.25",
+          "fee": "0.0175",
+          "probability": 0.4956702459300312,
+          "net_expected_dollars": -0.021829754069968788
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.5088098858949962,
+      "offers": {
+        "yes": {
+          "ask": "0.5100",
+          "available": "734816.25",
+          "fee": "0.0175",
+          "probability": 0.5088098858949962,
+          "net_expected_dollars": -0.018690114105003763
+        },
+        "no": {
+          "ask": "0.5000",
+          "available": "63686.25",
+          "fee": "0.0175",
+          "probability": 0.4911901141050038,
+          "net_expected_dollars": -0.026309885894996166
+        }
+      },
+      "decision": "pass"
+    }
+  },
+  "movement_v1": {
+    "status": "insufficient_books",
+    "direction": null,
+    "common_books": 0,
+    "up": 0,
+    "down": 0,
+    "median_change_pp": null,
+    "previous_quotes": [],
+    "current_quote_ids": [],
+    "previous_snapshot": "20261219T170458767685Z",
+    "current_snapshot": "20261219T211801520130Z",
+    "decision": "pass"
+  }
+}

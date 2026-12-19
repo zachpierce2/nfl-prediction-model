@@ -1,0 +1,238 @@
+{
+  "game": "2026_15_IND_TEN",
+  "ticker": "KXNFLSPREAD-26DEC20INDTEN-IND2",
+  "forecast": {
+    "game_id": "2026_15_IND_TEN",
+    "quote_id": "0b1daf16a86cf649f9636259",
+    "home_team": "TEN",
+    "away_team": "IND",
+    "sportsbook": "DraftKings",
+    "home_line": "-1.5",
+    "home_price_american": "102",
+    "away_line": "1.5",
+    "away_price_american": "-122",
+    "adjustment": "0.20643020330726788",
+    "predicted_home_margin": "1.7064302033072678",
+    "home_model_spread": "-1.7064302033072678",
+    "captured_at_utc": "2026-12-14T14:05:06.478810+00:00",
+    "kickoff_utc": "2026-12-20T18:00:00+00:00",
+    "forecast_created_at_utc": "2026-12-14T14:05:10.052763+00:00",
+    "history_last_scored_date": "2026-12-13",
+    "snapshot_id": "20261214T140506478810Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "49304258434",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "ab60e55192eb1d091521ac59b5a5d0c75ba4708e8313ca381a827e50f2cb037e",
+    "epa_inputs_sha256": "4e00c5436cb38bf35aecb77f8a0fb3d478997360c9b0c697f444fae4e7483faf",
+    "adj_off_epa_diff": "0.12992952069521319",
+    "adj_def_epa_diff": "-0.09673649821459103",
+    "adj_off_success_diff": "0.06003084332932235",
+    "adj_def_success_diff": "-0.06514395632845113"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-22T18:00:00Z",
+    "created_time": "2026-12-13T23:02:22.869869Z",
+    "custom_strike": {
+      "football_team": "fe5f8219-fef4-4498-83d5-f6cc6f2cb7bf"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC20INDTEN",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-20T21:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 1.5,
+    "last_price_dollars": "0.4800",
+    "latest_expiration_time": "2026-12-22T18:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5200",
+    "no_bid_dollars": "0.5100",
+    "no_sub_title": "Indianapolis wins by over 1.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-20T21:00:00Z",
+    "open_interest_fp": "5458.02",
+    "open_time": "2026-12-13T23:05:00Z",
+    "previous_price_dollars": "0.4800",
+    "previous_yes_ask_dollars": "0.5000",
+    "previous_yes_bid_dollars": "0.4800",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Indianapolis wins by more than 1.5 points in the Indianapolis vs Tennessee Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC20INDTEN-IND2",
+    "title": "Indianapolis wins by over 1.5 points?",
+    "updated_time": "2026-12-13T23:05:00.894314Z",
+    "volume_24h_fp": "2553.13",
+    "volume_fp": "6788.38",
+    "yes_ask_dollars": "0.4900",
+    "yes_ask_size_fp": "222025.00",
+    "yes_bid_dollars": "0.4800",
+    "yes_bid_size_fp": "10355.21",
+    "yes_sub_title": "Indianapolis wins by over 1.5 points"
+  },
+  "sign": -1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "3b696c07ff6a1ef461d023a73db17584",
+      "game_id": "2026_15_IND_TEN",
+      "home_team": "TEN",
+      "away_team": "IND",
+      "bookmaker_key": "draftkings",
+      "sportsbook": "DraftKings",
+      "home_line": 1.5,
+      "home_price_american": -113,
+      "away_line": -1.5,
+      "away_price_american": -106,
+      "provider_updated_at_utc": "2026-12-19T21:17:36+00:00",
+      "captured_at_utc": "2026-12-19T21:18:01.520130+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "snapshot_id": "20261219T211801520130Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "3c035480b24b9375ec48557f"
+    },
+    {
+      "provider_event_id": "3b696c07ff6a1ef461d023a73db17584",
+      "game_id": "2026_15_IND_TEN",
+      "home_team": "TEN",
+      "away_team": "IND",
+      "bookmaker_key": "fanduel",
+      "sportsbook": "FanDuel",
+      "home_line": 1.5,
+      "home_price_american": -115,
+      "away_line": -1.5,
+      "away_price_american": -105,
+      "provider_updated_at_utc": "2026-12-19T21:17:28+00:00",
+      "captured_at_utc": "2026-12-19T21:18:01.520130+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "snapshot_id": "20261219T211801520130Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "e41d671c8676ab58e5c9b868"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.5100",
+        "222025.00"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.4800",
+        "10355.21"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-12-19T21:18:09.563062+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.38275251033668045,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.4907665874197355,
+      "offers": {
+        "yes": {
+          "ask": "0.4900",
+          "available": "222025.00",
+          "fee": "0.0175",
+          "probability": 0.4907665874197355,
+          "net_expected_dollars": -0.01673341258026445
+        },
+        "no": {
+          "ask": "0.5200",
+          "available": "10355.21",
+          "fee": "0.0175",
+          "probability": 0.5092334125802644,
+          "net_expected_dollars": -0.028266587419735534
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.436759548878208,
+      "offers": {
+        "yes": {
+          "ask": "0.4900",
+          "available": "222025.00",
+          "fee": "0.0175",
+          "probability": 0.436759548878208,
+          "net_expected_dollars": -0.07074045112179195
+        },
+        "no": {
+          "ask": "0.5200",
+          "available": "10355.21",
+          "fee": "0.0175",
+          "probability": 0.563240451121792,
+          "net_expected_dollars": 0.02574045112179202
+        }
+      },
+      "decision": "no"
+    }
+  },
+  "movement_v1": {
+    "status": "insufficient_books",
+    "direction": null,
+    "common_books": 2,
+    "up": 0,
+    "down": 0,
+    "median_change_pp": 0.0,
+    "previous_quotes": [
+      {
+        "provider_event_id": "3b696c07ff6a1ef461d023a73db17584",
+        "game_id": "2026_15_IND_TEN",
+        "home_team": "TEN",
+        "away_team": "IND",
+        "bookmaker_key": "draftkings",
+        "sportsbook": "DraftKings",
+        "home_line": 1.5,
+        "home_price_american": -113,
+        "away_line": -1.5,
+        "away_price_american": -106,
+        "provider_updated_at_utc": "2026-12-19T17:04:55+00:00",
+        "captured_at_utc": "2026-12-19T17:04:58.767685+00:00",
+        "kickoff_utc": "2026-12-20T18:00:00+00:00",
+        "snapshot_id": "20261219T170458767685Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "9d018f4b8ae97369f09d9cfb"
+      },
+      {
+        "provider_event_id": "3b696c07ff6a1ef461d023a73db17584",
+        "game_id": "2026_15_IND_TEN",
+        "home_team": "TEN",
+        "away_team": "IND",
+        "bookmaker_key": "fanduel",
+        "sportsbook": "FanDuel",
+        "home_line": 1.5,
+        "home_price_american": -115,
+        "away_line": -1.5,
+        "away_price_american": -105,
+        "provider_updated_at_utc": "2026-12-19T17:04:48+00:00",
+        "captured_at_utc": "2026-12-19T17:04:58.767685+00:00",
+        "kickoff_utc": "2026-12-20T18:00:00+00:00",
+        "snapshot_id": "20261219T170458767685Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "8649168e150a8780685874fb"
+      }
+    ],
+    "current_quote_ids": [
+      "3c035480b24b9375ec48557f",
+      "e41d671c8676ab58e5c9b868"
+    ],
+    "previous_snapshot": "20261219T170458767685Z",
+    "current_snapshot": "20261219T211801520130Z",
+    "decision": "pass"
+  }
+}
