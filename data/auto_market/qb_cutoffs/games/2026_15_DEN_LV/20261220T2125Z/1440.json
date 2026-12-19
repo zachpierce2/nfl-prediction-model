@@ -1,0 +1,133 @@
+{
+  "game": "2026_15_DEN_LV",
+  "kickoff": "2026-12-20T21:25:00+00:00",
+  "minutes": 1440,
+  "cutoff": "2026-12-19T21:25:00+00:00",
+  "observed": "2026-12-19T21:11:51.340346+00:00",
+  "qbs": {
+    "home": {
+      "qb_id": "00-0041562",
+      "evidence": [
+        {
+          "game_id": "2026_15_DEN_LV",
+          "team": "LV",
+          "qb_id": "00-0041562",
+          "qb_name": "Fernando Mendoza",
+          "status": "expected",
+          "reason": "DEPTH_CHART",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
+          "published_at_utc": "2026-12-19T17:01:18Z",
+          "observed_at_utc": "2026-12-19T21:11:49.302730+00:00",
+          "kickoff_utc": "2026-12-20T21:25:00+00:00",
+          "injury_status": "unknown",
+          "practice_status": "unknown",
+          "evidence_json": "[{\"kind\": \"depth_chart\", \"published_at_utc\": \"2026-12-19T17:01:18Z\", \"qb_id\": \"00-0041562\", \"qb_name\": \"Fernando Mendoza\", \"rank\": 1.0, \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv\"}, {\"kind\": \"depth_chart\", \"published_at_utc\": \"2026-12-19T17:01:18Z\", \"qb_id\": \"00-0038579\", \"qb_name\": \"Aidan O'Connell\", \"rank\": 2.0, \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv\"}, {\"first_name\": \"Jaquavian\", \"full_name\": \"Quay Walker\", \"game_type\": \"REG\", \"gsis_id\": \"00-0037074\", \"kind\": \"injury_report\", \"last_name\": \"Walker\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"LB\", \"practice_primary_injury\": \"Hand\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"LV\", \"week\": \"15\"}, {\"first_name\": \"Jalen\", \"full_name\": \"Jalen Nailor\", \"game_type\": \"REG\", \"gsis_id\": \"00-0037291\", \"kind\": \"injury_report\", \"last_name\": \"Nailor\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"WR\", \"practice_primary_injury\": \"Knee\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"LV\", \"week\": \"15\"}, {\"first_name\": \"Connor\", \"full_name\": \"Connor Heyward\", \"game_type\": \"REG\", \"gsis_id\": \"00-0037304\", \"kind\": \"injury_report\", \"last_name\": \"Heyward\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"FB\", \"practice_primary_injury\": \"Illness\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"LV\", \"week\": \"15\"}, {\"first_name\": \"Nakobe\", \"full_name\": \"Nakobe Dean\", \"game_type\": \"REG\", \"gsis_id\": \"00-0037615\", \"kind\": \"injury_report\", \"last_name\": \"Dean\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"LB\", \"practice_primary_injury\": \"Elbow\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"LV\", \"week\": \"15\"}, {\"first_name\": \"Spencer\", \"full_name\": \"Spencer Burford\", \"game_type\": \"REG\", \"gsis_id\": \"00-0037829\", \"kind\": \"injury_report\", \"last_name\": \"Burford\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"G\", \"practice_primary_injury\": \"Concussion\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"LV\", \"week\": \"15\"}, {\"first_name\": \"Darrell\", \"full_name\": \"Darrell Luter Jr.\", \"game_type\": \"REG\", \"gsis_id\": \"00-0038594\", \"kind\": \"injury_report\", \"last_name\": \"Luter\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"CB\", \"practice_primary_injury\": \"Hamstring\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"Hamstring\", \"report_secondary_injury\": \"\", \"report_status\": \"Questionable\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"LV\", \"week\": \"15\"}, {\"first_name\": \"Brock\", \"full_name\": \"Brock Bowers\", \"game_type\": \"REG\", \"gsis_id\": \"00-0039338\", \"kind\": \"injury_report\", \"last_name\": \"Bowers\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"TE\", \"practice_primary_injury\": \"Ankle\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Limited Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"LV\", \"week\": \"15\"}, {\"first_name\": \"Jeremiah\", \"full_name\": \"JJ Pegues\", \"game_type\": \"REG\", \"gsis_id\": \"00-0040199\", \"kind\": \"injury_report\", \"last_name\": \"Pegues\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"DT\", \"practice_primary_injury\": \"Elbow\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"Elbow\", \"report_secondary_injury\": \"\", \"report_status\": \"Questionable\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"LV\", \"week\": \"15\"}, {\"first_name\": \"Carter\", \"full_name\": \"Carter Runyon\", \"game_type\": \"REG\", \"gsis_id\": \"00-0040488\", \"kind\": \"injury_report\", \"last_name\": \"Runyon\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"TE\", \"practice_primary_injury\": \"Quadricep\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"LV\", \"week\": \"15\"}, {\"first_name\": \"Jack\", \"full_name\": \"Jack Bech\", \"game_type\": \"REG\", \"gsis_id\": \"00-0040729\", \"kind\": \"injury_report\", \"last_name\": \"Bech\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"WR\", \"practice_primary_injury\": \"Concussion\", \"practice_secondary_injury\": \"Neck\", \"practice_status\": \"Did Not Participate In Practice\", \"report_primary_injury\": \"Concussion\", \"report_secondary_injury\": \"Neck\", \"report_status\": \"Questionable\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"LV\", \"week\": \"15\"}, {\"first_name\": \"Trey\", \"full_name\": \"Trey Zuhn III\", \"game_type\": \"REG\", \"gsis_id\": \"00-0040871\", \"kind\": \"injury_report\", \"last_name\": \"Zuhn\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"C\", \"practice_primary_injury\": \"Illness\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Did Not Participate In Practice\", \"report_primary_injury\": \"Illness\", \"report_secondary_injury\": \"\", \"report_status\": \"Questionable\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"LV\", \"week\": \"15\"}]"
+        }
+      ]
+    },
+    "away": {
+      "qb_id": "00-0039732",
+      "evidence": [
+        {
+          "game_id": "2026_15_DEN_LV",
+          "team": "DEN",
+          "qb_id": "00-0039732",
+          "qb_name": "Bo Nix",
+          "status": "expected",
+          "reason": "DEPTH_CHART",
+          "source_url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
+          "published_at_utc": "2026-12-19T17:01:18Z",
+          "observed_at_utc": "2026-12-19T21:11:49.302730+00:00",
+          "kickoff_utc": "2026-12-20T21:25:00+00:00",
+          "injury_status": "unknown",
+          "practice_status": "unknown",
+          "evidence_json": "[{\"kind\": \"depth_chart\", \"published_at_utc\": \"2026-12-19T17:01:18Z\", \"qb_id\": \"00-0039732\", \"qb_name\": \"Bo Nix\", \"rank\": 1.0, \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv\"}, {\"kind\": \"depth_chart\", \"published_at_utc\": \"2026-12-19T17:01:18Z\", \"qb_id\": \"00-0035264\", \"qb_name\": \"Jarrett Stidham\", \"rank\": 2.0, \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv\"}, {\"kind\": \"depth_chart\", \"published_at_utc\": \"2026-12-19T17:01:18Z\", \"qb_id\": \"00-0036879\", \"qb_name\": \"Sam Ehlinger\", \"rank\": 3.0, \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv\"}, {\"first_name\": \"Garett\", \"full_name\": \"Garett Bolles\", \"game_type\": \"REG\", \"gsis_id\": \"00-0033538\", \"kind\": \"injury_report\", \"last_name\": \"Bolles\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"T\", \"practice_primary_injury\": \"Illness\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Did Not Participate In Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"DEN\", \"week\": \"15\"}, {\"first_name\": \"Zachary\", \"full_name\": \"Zach Allen\", \"game_type\": \"REG\", \"gsis_id\": \"00-0035248\", \"kind\": \"injury_report\", \"last_name\": \"Allen\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"DE\", \"practice_primary_injury\": \"Not injury related - resting player\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"DEN\", \"week\": \"15\"}, {\"first_name\": \"Justin\", \"full_name\": \"Justin Strnad\", \"game_type\": \"REG\", \"gsis_id\": \"00-0036428\", \"kind\": \"injury_report\", \"last_name\": \"Strnad\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"LB\", \"practice_primary_injury\": \"Shoulder\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"DEN\", \"week\": \"15\"}, {\"first_name\": \"Talanoa\", \"full_name\": \"Talanoa Hufanga\", \"game_type\": \"REG\", \"gsis_id\": \"00-0036564\", \"kind\": \"injury_report\", \"last_name\": \"Hufanga\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"S\", \"practice_primary_injury\": \"Knee\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"DEN\", \"week\": \"15\"}, {\"first_name\": \"Jaylen\", \"full_name\": \"Jaylen Waddle\", \"game_type\": \"REG\", \"gsis_id\": \"00-0036613\", \"kind\": \"injury_report\", \"last_name\": \"Waddle\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"WR\", \"practice_primary_injury\": \"Ankle\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"DEN\", \"week\": \"15\"}, {\"first_name\": \"Devon\", \"full_name\": \"Devon Key\", \"game_type\": \"REG\", \"gsis_id\": \"00-0036683\", \"kind\": \"injury_report\", \"last_name\": \"Key\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"S\", \"practice_primary_injury\": \"Toe\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"DEN\", \"week\": \"15\"}, {\"first_name\": \"Jonathon\", \"full_name\": \"Jonathon Cooper\", \"game_type\": \"REG\", \"gsis_id\": \"00-0036952\", \"kind\": \"injury_report\", \"last_name\": \"Cooper\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"LB\", \"practice_primary_injury\": \"Ankle\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Did Not Participate In Practice\", \"report_primary_injury\": \"Ankle\", \"report_secondary_injury\": \"\", \"report_status\": \"Out\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"DEN\", \"week\": \"15\"}, {\"first_name\": \"Luke\", \"full_name\": \"Luke Wattenberg\", \"game_type\": \"REG\", \"gsis_id\": \"00-0037278\", \"kind\": \"injury_report\", \"last_name\": \"Wattenberg\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"C\", \"practice_primary_injury\": \"Elbow\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"DEN\", \"week\": \"15\"}, {\"first_name\": \"Nathan\", \"full_name\": \"Nate Adkins\", \"game_type\": \"REG\", \"gsis_id\": \"00-0038783\", \"kind\": \"injury_report\", \"last_name\": \"Adkins\", \"observed_at_utc\": \"2026-12-19T21:11:48.574921+00:00\", \"position\": \"TE\", \"practice_primary_injury\": \"Foot\", \"practice_secondary_injury\": \"\", \"practice_status\": \"Full Participation in Practice\", \"report_primary_injury\": \"\", \"report_secondary_injury\": \"\", \"report_status\": \"\", \"season\": \"2026\", \"season_type\": \"REG\", \"source_url\": \"https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv\", \"team\": \"DEN\", \"week\": \"15\"}]"
+        }
+      ]
+    }
+  },
+  "quote": {
+    "status": "OBSERVED",
+    "ticker": "KXNFLSPREAD-26DEC20DENLV-DEN7",
+    "market": {
+      "can_close_early": true,
+      "close_time": "2026-12-22T21:25:00Z",
+      "created_time": "2026-12-13T23:06:20.035704Z",
+      "custom_strike": {
+        "football_team": "0aa02fd7-1bb1-474b-98e1-5379d0a191e3"
+      },
+      "early_close_condition": "This market will close and expire after a winner is declared.",
+      "event_ticker": "KXNFLSPREAD-26DEC20DENLV",
+      "exchange_index": 0,
+      "expected_expiration_time": "2026-12-21T00:25:00Z",
+      "expiration_value": "",
+      "floor_strike": 6.5,
+      "last_price_dollars": "0.5300",
+      "latest_expiration_time": "2026-12-22T21:25:00Z",
+      "market_type": "binary",
+      "no_ask_dollars": "0.4900",
+      "no_bid_dollars": "0.4700",
+      "no_sub_title": "Denver wins by over 6.5 points",
+      "notional_value_dollars": "1.0000",
+      "occurrence_datetime": "2026-12-21T00:25:00Z",
+      "open_interest_fp": "98114.84",
+      "open_time": "2026-12-13T23:07:00Z",
+      "previous_price_dollars": "0.5200",
+      "previous_yes_ask_dollars": "0.5300",
+      "previous_yes_bid_dollars": "0.5200",
+      "price_level_structure": "linear_cent",
+      "price_ranges": [
+        {
+          "end": "1.0000",
+          "start": "0.0000",
+          "step": "0.0100"
+        }
+      ],
+      "result": "",
+      "rules_primary": "If Denver wins by more than 6.5 points in the Denver vs Las Vegas Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
+      "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "settlement_bounds_type": "default",
+      "settlement_timer_seconds": 60,
+      "status": "active",
+      "strike_type": "greater",
+      "ticker": "KXNFLSPREAD-26DEC20DENLV-DEN7",
+      "title": "Denver wins by over 6.5 points?",
+      "updated_time": "2026-12-13T23:07:21.94182Z",
+      "volume_24h_fp": "18094.95",
+      "volume_fp": "104756.12",
+      "yes_ask_dollars": "0.5300",
+      "yes_ask_size_fp": "184235.62",
+      "yes_bid_dollars": "0.5100",
+      "yes_bid_size_fp": "496551.54",
+      "yes_sub_title": "Denver wins by over 6.5 points"
+    },
+    "book": {
+      "no_dollars": [
+        [
+          "0.4700",
+          "184235.62"
+        ]
+      ],
+      "yes_dollars": [
+        [
+          "0.5100",
+          "496551.54"
+        ]
+      ]
+    },
+    "offers": {
+      "yes": {
+        "ask": "0.5300",
+        "available": "184235.62",
+        "fee": "0.0175"
+      },
+      "no": {
+        "ask": "0.4900",
+        "available": "496551.54",
+        "fee": "0.0175"
+      }
+    },
+    "fee_type": "quadratic_with_maker_fees",
+    "fee_multiplier": "1"
+  }
+}
