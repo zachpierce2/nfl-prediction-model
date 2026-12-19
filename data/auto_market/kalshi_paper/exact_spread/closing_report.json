@@ -1,9 +1,10 @@
 {
   "groups": {
     "EPA adds": {
-      "games": 20,
+      "games": 21,
       "closing_coverage": {
-        "usable": 20
+        "usable": 20,
+        "pending": 1
       },
       "sportsbooks": {
         "trades": 0,
@@ -14,7 +15,7 @@
         "net_paper_dollars": 0.0
       },
       "sportsbooks_epa_blend": {
-        "trades": 20,
+        "trades": 21,
         "usable_closes": 20,
         "beat_close": 3,
         "mean_advantage_cents": -2.2495000000000003,
@@ -1567,6 +1568,28 @@
         "sportsbooks_epa_blend": {
           "side": "pass",
           "net_paper_dollars": 0.0
+        }
+      }
+    },
+    {
+      "game": "2026_15_CHI_BUF",
+      "ticker": "KXNFLSPREAD-26DEC19CHIBUF-BUF4",
+      "entry_time": "2026-12-19T05:14:07.195794+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "no",
+          "net_paper_dollars": null,
+          "entry_cost": 0.5375,
+          "available": "1070549.69",
+          "p_yes": 0.4505893833945402
         }
       }
     },

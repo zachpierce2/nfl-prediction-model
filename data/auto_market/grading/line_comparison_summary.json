@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-18T15:56:25.157888+00:00",
-  "forecasts": 77,
+  "updated_at_utc": "2026-12-19T15:09:59.429848+00:00",
+  "forecasts": 80,
   "status_counts": {
     "EARLY_LAST_OBSERVATION": 16,
     "NEAR_KICKOFF_PROXY": 41,
     "NO_LATER_SAME_BOOK_QUOTE": 4,
-    "PENDING_KICKOFF": 16
+    "PENDING_KICKOFF": 19
   },
   "near_kickoff_games": 41,
   "early_observations": 16,
