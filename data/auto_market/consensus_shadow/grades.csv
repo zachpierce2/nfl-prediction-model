@@ -57,3 +57,5 @@ game_id,primary_side,primary_grade,primary_price,primary_units,consensus_side,co
 2026_14_BUF_GB,away,WIN,-118.0,0.847457627118644,away,WIN,-118.0,0.847457627118644,False
 2026_14_PIT_JAX,away,LOSS,-110.0,-1.0,away,LOSS,-110.0,-1.0,False
 2026_15_SF_LAC,away,LOSS,-110.0,-1.0,away,LOSS,-110.0,-1.0,False
+2026_15_SEA_PHI,away,WIN,-111.0,0.9009009009009009,away,WIN,-111.0,0.9009009009009009,False
+2026_15_CHI_BUF,away,LOSS,-110.0,-1.0,home,WIN,-110.0,0.9090909090909091,True

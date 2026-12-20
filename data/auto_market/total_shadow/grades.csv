@@ -58,3 +58,5 @@ game_id,baseline,with_total,disagreement
 2026_14_BUF_GB,WIN,WIN,False
 2026_14_PIT_JAX,LOSS,WIN,True
 2026_15_SF_LAC,LOSS,LOSS,False
+2026_15_SEA_PHI,WIN,WIN,False
+2026_15_CHI_BUF,LOSS,LOSS,False

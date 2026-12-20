@@ -1,21 +1,21 @@
 {
-  "matched_games": 55,
+  "matched_games": 67,
   "games_with_positive_sportsbook_edge": 1,
-  "awaiting_settlement": 1,
+  "awaiting_settlement": 12,
   "paired": {
-    "comparable": 54,
+    "comparable": 55,
     "excluded_settlements": 0,
     "sportsbooks": {
       "trades": 1,
-      "passes": 53,
+      "passes": 54,
       "net_paper_dollars": -0.4774,
-      "brier": 0.25246248484884815
+      "brier": 0.2528215618557208
     },
     "sportsbooks_epa_blend": {
-      "trades": 21,
+      "trades": 22,
       "passes": 33,
-      "net_paper_dollars": -2.7872999999999997,
-      "brier": 0.25724236932918454
+      "net_paper_dollars": -3.3247999999999998,
+      "brier": 0.2580534539893592
     }
   },
   "games": [
@@ -970,6 +970,24 @@
           "decision": "pass",
           "net_dollars": 0.0,
           "brier": 0.25469707133871833
+        }
+      }
+    },
+    {
+      "game": "2026_15_CHI_BUF",
+      "ticker": "KXNFLSPREAD-26DEC19CHIBUF-BUF4",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.4782608695652174,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2722117202268431
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.4505893833945402,
+          "decision": "no",
+          "net_dollars": -0.5375,
+          "brier": 0.3018520256387915
         }
       }
     },

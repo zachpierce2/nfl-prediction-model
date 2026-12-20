@@ -1,56 +1,56 @@
 {
   "agreement_vs_blend": {
-    "comparable": 54,
+    "comparable": 56,
     "excluded_settlements": 0,
     "agreement_v1": {
       "trades": 1,
-      "passes": 53,
+      "passes": 55,
       "net_paper_dollars": -0.4472,
-      "brier": 0.2504022911766809
+      "brier": 0.2498081554584634
     },
     "blend": {
       "trades": 1,
-      "passes": 53,
+      "passes": 55,
       "net_paper_dollars": -0.4472,
-      "brier": 0.25040431783121364
+      "brier": 0.24976539482372356
     }
   },
   "three_way": {
-    "comparable": 54,
+    "comparable": 56,
     "excluded_settlements": 0,
     "model": {
       "trades": 6,
-      "passes": 48,
+      "passes": 50,
       "net_paper_dollars": 0.00539999999999996,
-      "brier": 0.25095486457374416
+      "brier": 0.25027521659343427
     },
     "market": {
       "trades": 0,
-      "passes": 54,
+      "passes": 56,
       "net_paper_dollars": 0.0,
-      "brier": 0.2500435185185185
+      "brier": 0.24943883928571428
     },
     "blend": {
       "trades": 1,
-      "passes": 53,
+      "passes": 55,
       "net_paper_dollars": -0.4472,
-      "brier": 0.25040431783121364
+      "brier": 0.24976539482372356
     }
   },
   "probability_benchmark": {
-    "comparable": 54,
+    "comparable": 56,
     "excluded": 0,
-    "model_brier": 0.25095486457374416,
-    "kalshi_midpoint_brier": 0.2500435185185185,
-    "model_advantage": -0.0009113460552256369
+    "model_brier": 0.25027521659343427,
+    "kalshi_midpoint_brier": 0.24943883928571428,
+    "model_advantage": -0.0008363773077199876
   },
   "recorded": 72,
-  "graded": 54,
-  "awaiting_binary_settlement": 18,
+  "graded": 56,
+  "awaiting_binary_settlement": 16,
   "graded_paper_trades": 6,
-  "graded_passes": 48,
+  "graded_passes": 50,
   "net_paper_dollars": 0.00539999999999996,
-  "mean_brier": 0.25095486457374416,
+  "mean_brier": 0.2502752165934342,
   "games": [
     {
       "comparison": {
@@ -2012,6 +2012,80 @@
       "result": "no",
       "net_dollars": 0.0,
       "brier": 0.2550458805218947
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.5050206733608978,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24500453380009898
+        },
+        "market": {
+          "p_yes": 0.5,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.25
+        },
+        "blend": {
+          "p_yes": 0.5025103366804489,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24749596510980035
+        },
+        "agreement_v1": {
+          "p_yes": 0.5,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.25
+        }
+      },
+      "model_yes_probability": 0.5050206733608978,
+      "kalshi_yes_midpoint": 0.5,
+      "midpoint_brier": 0.25,
+      "game": "2026_15_CHI_BUF",
+      "ticker": "KXNFLSPREAD-26DEC19CHIBUF-BUF2",
+      "decision": "pass",
+      "result": "yes",
+      "net_dollars": 0.0,
+      "brier": 0.24500453380009898
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.5321913762551683,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2188449084500335
+        },
+        "market": {
+          "p_yes": 0.535,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.21622499999999997
+        },
+        "blend": {
+          "p_yes": 0.5335956881275842,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.21753298213318173
+        },
+        "agreement_v1": {
+          "p_yes": 0.5335956881275842,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.21753298213318173
+        }
+      },
+      "model_yes_probability": 0.5321913762551683,
+      "kalshi_yes_midpoint": 0.535,
+      "midpoint_brier": 0.21622499999999997,
+      "game": "2026_15_SEA_PHI",
+      "ticker": "KXNFLSPREAD-26DEC19SEAPHI-SEA7",
+      "decision": "pass",
+      "result": "yes",
+      "net_dollars": 0.0,
+      "brier": 0.2188449084500335
     },
     {
       "comparison": {
