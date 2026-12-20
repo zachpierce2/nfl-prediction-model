@@ -1,0 +1,7 @@
+{
+  "status": "EPA_UNAVAILABLE_AT_FORECAST",
+  "new_epa_forecasts": 0,
+  "error_type": "ValueError",
+  "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+  "reason": "EPA feed not complete for prior scored games; no EPA forecasts saved"
+}

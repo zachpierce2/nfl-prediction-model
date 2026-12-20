@@ -1,0 +1,198 @@
+{
+  "game": "2026_15_CLE_NYG",
+  "ticker": "KXNFLSPREAD-26DEC20CLENYG-NYG3",
+  "forecast": {
+    "game_id": "2026_15_CLE_NYG",
+    "quote_id": "80e41700053b85187abace70",
+    "home_team": "NYG",
+    "away_team": "CLE",
+    "sportsbook": "DraftKings",
+    "home_line": "-2.5",
+    "home_price_american": "-118",
+    "away_line": "2.5",
+    "away_price_american": "-102",
+    "adjustment": "0.02466865180009373",
+    "predicted_home_margin": "2.5246686518000936",
+    "home_model_spread": "-2.5246686518000936",
+    "captured_at_utc": "2026-12-14T14:05:06.478810+00:00",
+    "kickoff_utc": "2026-12-20T18:00:00+00:00",
+    "forecast_created_at_utc": "2026-12-14T14:05:10.052763+00:00",
+    "history_last_scored_date": "2026-12-13",
+    "snapshot_id": "20261214T140506478810Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "49304258434",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "eb1cc5bc7480026b71e45e83aff7d8fe25ef7b3ed583e9ec91750412e3ef8dff",
+    "epa_inputs_sha256": "4e00c5436cb38bf35aecb77f8a0fb3d478997360c9b0c697f444fae4e7483faf",
+    "adj_off_epa_diff": "0.025654224347425664",
+    "adj_def_epa_diff": "-0.04807002301388877",
+    "adj_off_success_diff": "-0.0038164420975856164",
+    "adj_def_success_diff": "-0.01748382300210561"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-22T18:00:00Z",
+    "created_time": "2026-12-13T23:03:22.202387Z",
+    "custom_strike": {
+      "football_team": "4fa3f3ec-f7e7-41ec-9383-a40af2d26297"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC20CLENYG",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-20T21:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 2.5,
+    "last_price_dollars": "0.5200",
+    "latest_expiration_time": "2026-12-22T18:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.4900",
+    "no_bid_dollars": "0.4800",
+    "no_sub_title": "New York G wins by over 2.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-20T21:00:00Z",
+    "open_interest_fp": "1189249.06",
+    "open_time": "2026-12-13T23:06:00Z",
+    "previous_price_dollars": "0.5400",
+    "previous_yes_ask_dollars": "0.5500",
+    "previous_yes_bid_dollars": "0.5400",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If New York G wins by more than 2.5 points in the Cleveland vs New York G Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC20CLENYG-NYG3",
+    "title": "New York G wins by over 2.5 points?",
+    "updated_time": "2026-12-13T23:06:00.906652Z",
+    "volume_24h_fp": "1162695.05",
+    "volume_fp": "1394372.70",
+    "yes_ask_dollars": "0.5200",
+    "yes_ask_size_fp": "963186.46",
+    "yes_bid_dollars": "0.5100",
+    "yes_bid_size_fp": "58383.92",
+    "yes_sub_title": "New York G wins by over 2.5 points"
+  },
+  "sign": 1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "1cb23c83ae4af84cffcdae6b31d06e83",
+      "game_id": "2026_15_CLE_NYG",
+      "home_team": "NYG",
+      "away_team": "CLE",
+      "bookmaker_key": "draftkings",
+      "sportsbook": "DraftKings",
+      "home_line": -2.5,
+      "home_price_american": -120,
+      "away_line": 2.5,
+      "away_price_american": 100,
+      "provider_updated_at_utc": "2026-12-20T04:59:29+00:00",
+      "captured_at_utc": "2026-12-20T05:00:08.286045+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "snapshot_id": "20261220T050008286045Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "810a116b80d72e83200f8314"
+    },
+    {
+      "provider_event_id": "1cb23c83ae4af84cffcdae6b31d06e83",
+      "game_id": "2026_15_CLE_NYG",
+      "home_team": "NYG",
+      "away_team": "CLE",
+      "bookmaker_key": "bovada",
+      "sportsbook": "Bovada",
+      "home_line": -2.5,
+      "home_price_american": -122,
+      "away_line": 2.5,
+      "away_price_american": 102,
+      "provider_updated_at_utc": "2026-12-20T04:59:32+00:00",
+      "captured_at_utc": "2026-12-20T05:00:08.286045+00:00",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "snapshot_id": "20261220T050008286045Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "b715a07e8a47bf57888ad2e3"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.4800",
+        "963186.46"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.5100",
+        "58383.92"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-12-20T05:01:28.566220+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.5050206733608978,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.5239128578482511,
+      "offers": {
+        "yes": {
+          "ask": "0.5200",
+          "available": "963186.46",
+          "fee": "0.0175",
+          "probability": 0.5239128578482511,
+          "net_expected_dollars": -0.013587142151748832
+        },
+        "no": {
+          "ask": "0.4900",
+          "available": "58383.92",
+          "fee": "0.0175",
+          "probability": 0.47608714215174885,
+          "net_expected_dollars": -0.0314128578482511
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.5144667656045745,
+      "offers": {
+        "yes": {
+          "ask": "0.5200",
+          "available": "963186.46",
+          "fee": "0.0175",
+          "probability": 0.5144667656045745,
+          "net_expected_dollars": -0.023033234395425484
+        },
+        "no": {
+          "ask": "0.4900",
+          "available": "58383.92",
+          "fee": "0.0175",
+          "probability": 0.4855332343954255,
+          "net_expected_dollars": -0.021966765604574445
+        }
+      },
+      "decision": "pass"
+    }
+  },
+  "movement_v1": {
+    "status": "insufficient_books",
+    "direction": null,
+    "common_books": 0,
+    "up": 0,
+    "down": 0,
+    "median_change_pp": null,
+    "previous_quotes": [],
+    "current_quote_ids": [],
+    "previous_snapshot": "20261219T211801520130Z",
+    "current_snapshot": "20261220T050008286045Z",
+    "decision": "pass"
+  }
+}
