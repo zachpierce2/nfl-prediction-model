@@ -4,9 +4,9 @@
       "due": 74,
       "captured": 42,
       "quoted": 42,
-      "graded_teams": 80,
-      "named": 74,
-      "correct": 72
+      "graded_teams": 84,
+      "named": 78,
+      "correct": 76
     },
     "360": {
       "due": 73,
@@ -20,9 +20,9 @@
       "due": 73,
       "captured": 29,
       "quoted": 29,
-      "graded_teams": 56,
-      "named": 51,
-      "correct": 50
+      "graded_teams": 58,
+      "named": 53,
+      "correct": 52
     }
   },
   "paired_one_contract_costs": [
