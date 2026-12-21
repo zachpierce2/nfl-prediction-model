@@ -1,51 +1,125 @@
 {
-  "captured_at_utc": "2026-12-20T21:37:27.196404+00:00",
-  "snapshot_id": "20261220T213727196404Z",
-  "provider_events": 6,
+  "captured_at_utc": "2026-12-21T05:40:42.521296+00:00",
+  "snapshot_id": "20261221T054042521296Z",
+  "provider_events": 17,
   "exact_line_shadow": {
-    "eligible": 0,
-    "saved": 0
+    "eligible": 9,
+    "saved": 9
   },
   "opening_comparison": {
     "first_seen": 0,
     "saved": 0,
-    "later_saved": 2
+    "later_saved": 17
   },
   "consensus_shadow": {
-    "primary_forecasts": 0,
-    "paired": 0
+    "primary_forecasts": 9,
+    "paired": 9
   },
   "total_shadow": {
-    "paired": 0,
-    "missing_total": 0
+    "paired": 9,
+    "missing_total": 0,
+    "new_overtime_pairs": 9,
+    "new_game_state_pairs": 9
   },
-  "eligible_quotes": 2,
-  "new_forecasts": 0,
+  "eligible_quotes": 16,
+  "new_forecasts": 9,
   "epa_shadow": {
-    "status": "NO_NEW_CORE_FORECASTS",
-    "new_epa_forecasts": 0,
+    "status": "PAIRED_PREGAME_FORECASTS_SAVED",
+    "new_epa_forecasts": 9,
     "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1"
   },
   "advanced_shadow": {
-    "status": "NO_NEW_CORE_FORECASTS",
-    "arms": {}
+    "status": "ADVANCED_SHADOW_RECORDED",
+    "feature_cutoff_utc": "2026-12-21T05:40:50.854668+00:00",
+    "arms": {
+      "epa_baseline": {
+        "new_forecasts": 9,
+        "missing_feature_games": []
+      },
+      "epa_pressure": {
+        "new_forecasts": 9,
+        "missing_feature_games": []
+      },
+      "epa_explosive": {
+        "new_forecasts": 9,
+        "missing_feature_games": []
+      },
+      "epa_special": {
+        "new_forecasts": 9,
+        "missing_feature_games": []
+      },
+      "epa_injury": {
+        "new_forecasts": 0,
+        "missing_feature_games": [
+          "2026_16_ARI_NO",
+          "2026_16_CAR_PIT",
+          "2026_16_CLE_BAL",
+          "2026_16_JAX_DAL",
+          "2026_16_LAC_MIA",
+          "2026_16_NE_NYJ",
+          "2026_16_SF_KC",
+          "2026_16_TB_ATL",
+          "2026_16_TEN_LV"
+        ]
+      },
+      "epa_all": {
+        "new_forecasts": 0,
+        "missing_feature_games": [
+          "2026_16_ARI_NO",
+          "2026_16_CAR_PIT",
+          "2026_16_CLE_BAL",
+          "2026_16_JAX_DAL",
+          "2026_16_LAC_MIA",
+          "2026_16_NE_NYJ",
+          "2026_16_SF_KC",
+          "2026_16_TB_ATL",
+          "2026_16_TEN_LV"
+        ]
+      }
+    }
   },
   "qb_shadow": {
-    "status": "NO_NEW_CORE_FORECASTS",
-    "new_qb_forecasts": 0
+    "status": "MISSING_CONFIRMED_STARTERS",
+    "new_qb_forecasts": 0,
+    "missing_confirmation_games": [
+      "2026_16_ARI_NO",
+      "2026_16_CAR_PIT",
+      "2026_16_CLE_BAL",
+      "2026_16_JAX_DAL",
+      "2026_16_LAC_MIA",
+      "2026_16_NE_NYJ",
+      "2026_16_SF_KC",
+      "2026_16_TB_ATL",
+      "2026_16_TEN_LV"
+    ],
+    "confirmation_rows": 0
   },
   "qb_passing_shadow": {
-    "status": "NO_NEW_CORE_FORECASTS",
-    "new_qb_forecasts": 0
+    "status": "MISSING_CONFIRMED_STARTERS",
+    "new_qb_forecasts": 0,
+    "confirmation_rows": 0,
+    "missing_confirmation_games": [
+      "2026_16_ARI_NO",
+      "2026_16_CAR_PIT",
+      "2026_16_CLE_BAL",
+      "2026_16_JAX_DAL",
+      "2026_16_LAC_MIA",
+      "2026_16_NE_NYJ",
+      "2026_16_SF_KC",
+      "2026_16_TB_ATL",
+      "2026_16_TEN_LV"
+    ]
   },
   "expected_qb_shadow": {
-    "status": "NO_NEW_CORE_FORECASTS",
-    "new_qb_forecasts": 0
+    "status": "EXPECTED_QB_UNAVAILABLE_AT_FORECAST",
+    "new_qb_forecasts": 0,
+    "error_type": "ValueError",
+    "reason": "Expected starter kickoff changed"
   },
   "skipped": [],
-  "remaining_credits": "251",
+  "remaining_credits": "248",
   "last_request_credits": "2",
-  "schedule_sha256": "11b9b24bd384656360028e95e4e702d757ad6a8933446802980a8529a6371e73",
-  "odds_sha256": "7fb4ac2ef970cf3bd74e88473aea007ae0dff3da26c30dcb87c7112876a12bd0",
+  "schedule_sha256": "e54d4e1077f9b929f5be1c9187c7a54c69b5fa7d5960284fe2c13078684a7fa8",
+  "odds_sha256": "ba3cd560b3d087174d661481683c9bb3a6daed92b3fc016f6910e62fe06dc819",
   "policy": "First automatic quote within 7 days of kickoff; fixed bookmaker priority; same-day scores excluded"
 }

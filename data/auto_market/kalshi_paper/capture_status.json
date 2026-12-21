@@ -1,4 +1,14 @@
 {
-  "snapshot": "20261220T213727196404Z",
-  "games": {}
+  "snapshot": "20261221T054042521296Z",
+  "games": {
+    "2026_16_ARI_NO": "RECORDED",
+    "2026_16_CAR_PIT": "RECORDED",
+    "2026_16_CLE_BAL": "RECORDED",
+    "2026_16_JAX_DAL": "RECORDED",
+    "2026_16_LAC_MIA": "RECORDED",
+    "2026_16_NE_NYJ": "RECORDED",
+    "2026_16_SF_KC": "RECORDED",
+    "2026_16_TB_ATL": "RECORDED",
+    "2026_16_TEN_LV": "RECORDED"
+  }
 }
