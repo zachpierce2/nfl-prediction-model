@@ -4,9 +4,9 @@ All three models use the same games and sportsbook quotes.
 
 | Model | Graded | W–L–P | ATS | MAE |
 |---|---:|---|---:|---:|
-| epa | 39 | 19–17–3 | 52.78% | 9.4289 |
-| last_observed | 39 | 17–19–3 | 47.22% | 9.4229 |
-| expected | 39 | 17–19–3 | 47.22% | 9.4253 |
+| epa | 51 | 27–21–3 | 56.25% | 9.3471 |
+| last_observed | 51 | 25–23–3 | 52.08% | 9.3433 |
+| expected | 51 | 24–24–3 | 50.00% | 9.3462 |
 
 Complete forecast triples: 56. Starter identity changes: 8. Expected forecasts missing a control: 0. Controls missing EPA: 0.
 

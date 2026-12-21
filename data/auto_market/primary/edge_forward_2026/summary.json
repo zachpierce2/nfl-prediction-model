@@ -1,6 +1,6 @@
 {
   "locked": 59,
-  "graded": 33,
+  "graded": 45,
   "results": [
     {
       "game_id": "2026_12_CAR_TB",
@@ -199,35 +199,107 @@
       "primary": "win",
       "challenger": "loss",
       "price_rule": "win"
+    },
+    {
+      "game_id": "2026_15_ATL_WAS",
+      "primary": "loss",
+      "challenger": "win",
+      "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_15_BAL_PIT",
+      "primary": "win",
+      "challenger": "win",
+      "price_rule": "win"
+    },
+    {
+      "game_id": "2026_15_CIN_CAR",
+      "primary": "loss",
+      "challenger": "win",
+      "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_15_CLE_NYG",
+      "primary": "win",
+      "challenger": "win",
+      "price_rule": "win"
+    },
+    {
+      "game_id": "2026_15_DAL_LA",
+      "primary": "loss",
+      "challenger": "win",
+      "price_rule": "win"
+    },
+    {
+      "game_id": "2026_15_DEN_LV",
+      "primary": "win",
+      "challenger": "loss",
+      "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_15_DET_MIN",
+      "primary": "win",
+      "challenger": "win",
+      "price_rule": "win"
+    },
+    {
+      "game_id": "2026_15_IND_TEN",
+      "primary": "win",
+      "challenger": "loss",
+      "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_15_JAX_HOU",
+      "primary": "win",
+      "challenger": "loss",
+      "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_15_MIA_GB",
+      "primary": "win",
+      "challenger": "win",
+      "price_rule": "win"
+    },
+    {
+      "game_id": "2026_15_NO_TB",
+      "primary": "loss",
+      "challenger": "win",
+      "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_15_NYJ_ARI",
+      "primary": "win",
+      "challenger": "loss",
+      "price_rule": "loss"
     }
   ],
   "records": {
     "primary": {
-      "win": 11,
-      "loss": 22,
+      "win": 19,
+      "loss": 26,
       "push": 0,
       "no_pick": 0
     },
     "challenger": {
-      "win": 14,
-      "loss": 19,
+      "win": 22,
+      "loss": 23,
       "push": 0,
       "no_pick": 0
     },
     "price_rule": {
-      "win": 16,
-      "loss": 17,
+      "win": 21,
+      "loss": 24,
       "push": 0,
       "no_pick": 0
     }
   },
   "disagreements": {
     "primary": {
-      "won": 10,
-      "lost": 7
+      "won": 14,
+      "lost": 11
     },
     "price_rule": {
-      "won": 4,
+      "won": 7,
       "lost": 6
     }
   }
