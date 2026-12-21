@@ -1,12 +1,12 @@
 {
   "cutoffs": {
     "1440": {
-      "due": 73,
+      "due": 74,
       "captured": 42,
       "quoted": 42,
-      "graded_teams": 64,
-      "named": 59,
-      "correct": 58
+      "graded_teams": 80,
+      "named": 74,
+      "correct": 72
     },
     "360": {
       "due": 73,
@@ -17,12 +17,12 @@
       "correct": 48
     },
     "90": {
-      "due": 72,
-      "captured": 28,
-      "quoted": 28,
-      "graded_teams": 40,
-      "named": 37,
-      "correct": 37
+      "due": 73,
+      "captured": 29,
+      "quoted": 29,
+      "graded_teams": 56,
+      "named": 51,
+      "correct": 50
     }
   },
   "paired_one_contract_costs": [
