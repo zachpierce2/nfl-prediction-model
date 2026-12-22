@@ -1,0 +1,10 @@
+{
+  "status": "usable",
+  "end_period_ts": 1797789540,
+  "yes_bid": "0.5200",
+  "yes_ask": "0.5300",
+  "yes_midpoint": "0.5250",
+  "seconds_before_kickoff": 60.0,
+  "ticker": "KXNFLSPREAD-26DEC20MIAGB-GB14",
+  "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC20MIAGB-GB14/candlesticks?start_ts=1797789300&end_ts=1797789599&period_interval=1"
+}

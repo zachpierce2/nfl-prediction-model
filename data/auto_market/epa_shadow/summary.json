@@ -1,38 +1,38 @@
 {
-  "updated_at_utc": "2026-12-21T19:25:33.354311+00:00",
+  "updated_at_utc": "2026-12-22T17:13:20.604333+00:00",
   "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
-  "paired_forecasts": 87,
+  "paired_forecasts": 88,
   "core": {
-    "updated_at_utc": "2026-12-21T19:25:33.354311+00:00",
-    "forecasts": 87,
-    "graded_games": 73,
+    "updated_at_utc": "2026-12-22T17:13:20.604333+00:00",
+    "forecasts": 88,
+    "graded_games": 74,
     "pending_games": 14,
-    "hypothetical_wins": 32,
+    "hypothetical_wins": 33,
     "hypothetical_losses": 38,
     "pushes": 3,
     "no_lean": 0,
-    "hypothetical_win_pct": 45.714285714285715,
-    "market_mae": 8.931506849315069,
-    "model_mae": 8.942477505992029,
+    "hypothetical_win_pct": 46.478873239436616,
+    "market_mae": 8.993243243243244,
+    "model_mae": 9.003986403797423,
     "missing_result_over_3_days": [],
     "interpretation": "Diagnostic direction of every nonzero model adjustment; excludes pushes from win rate. Not an executed betting record; no profitability claim.",
-    "mean_matched_line_value_points": 0.01
+    "mean_matched_line_value_points": 0.00980392156862745
   },
   "epa": {
-    "updated_at_utc": "2026-12-21T19:25:33.354311+00:00",
-    "forecasts": 87,
-    "graded_games": 73,
+    "updated_at_utc": "2026-12-22T17:13:20.604333+00:00",
+    "forecasts": 88,
+    "graded_games": 74,
     "pending_games": 14,
     "hypothetical_wins": 36,
-    "hypothetical_losses": 34,
+    "hypothetical_losses": 35,
     "pushes": 3,
     "no_lean": 0,
-    "hypothetical_win_pct": 51.42857142857143,
-    "market_mae": 8.931506849315069,
-    "model_mae": 8.930507254297494,
+    "hypothetical_win_pct": 50.70422535211268,
+    "market_mae": 8.993243243243244,
+    "model_mae": 8.992329394559519,
     "missing_result_over_3_days": [],
     "interpretation": "Diagnostic direction of every nonzero model adjustment; excludes pushes from win rate. Not an executed betting record; no profitability claim.",
-    "mean_matched_line_value_points": -0.09
+    "mean_matched_line_value_points": -0.08823529411764706
   },
-  "matched_near_kickoff_comparisons": 50
+  "matched_near_kickoff_comparisons": 51
 }

@@ -1,6 +1,6 @@
 {
   "locked": 60,
-  "graded": 45,
+  "graded": 46,
   "results": [
     {
       "game_id": "2026_12_CAR_TB",
@@ -271,35 +271,41 @@
       "primary": "win",
       "challenger": "loss",
       "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_15_NE_KC",
+      "primary": "loss",
+      "challenger": "win",
+      "price_rule": "loss"
     }
   ],
   "records": {
     "primary": {
       "win": 19,
-      "loss": 26,
+      "loss": 27,
       "push": 0,
       "no_pick": 0
     },
     "challenger": {
-      "win": 22,
+      "win": 23,
       "loss": 23,
       "push": 0,
       "no_pick": 0
     },
     "price_rule": {
       "win": 21,
-      "loss": 24,
+      "loss": 25,
       "push": 0,
       "no_pick": 0
     }
   },
   "disagreements": {
     "primary": {
-      "won": 14,
+      "won": 15,
       "lost": 11
     },
     "price_rule": {
-      "won": 7,
+      "won": 8,
       "lost": 6
     }
   }

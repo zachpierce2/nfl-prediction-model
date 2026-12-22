@@ -71,3 +71,4 @@ game_id,primary_side,primary_grade,primary_price,primary_units,consensus_side,co
 2026_15_DAL_LA,away,LOSS,-102.0,-1.0,home,WIN,-117.0,0.8547008547008547,True
 2026_15_DEN_LV,home,WIN,-107.0,0.9345794392523364,home,WIN,-107.0,0.9345794392523364,False
 2026_15_DET_MIN,away,WIN,-111.0,0.9009009009009009,away,WIN,-111.0,0.9009009009009009,False
+2026_15_NE_KC,home,LOSS,-110.0,-1.0,home,LOSS,-110.0,-1.0,False
