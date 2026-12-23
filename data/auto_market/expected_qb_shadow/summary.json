@@ -2,7 +2,7 @@
   "model_version": "market_epa_expected_qb_passing_v1",
   "paired_forecasts": 57,
   "core": {
-    "updated_at_utc": "2026-12-22T17:13:20.604333+00:00",
+    "updated_at_utc": "2026-12-23T16:51:57.078544+00:00",
     "forecasts": 57,
     "graded_games": 52,
     "pending_games": 5,
@@ -17,7 +17,7 @@
     "interpretation": "Diagnostic direction of every nonzero model adjustment; excludes pushes from win rate. Not an executed betting record; no profitability claim."
   },
   "qb_passing": {
-    "updated_at_utc": "2026-12-22T17:13:20.604333+00:00",
+    "updated_at_utc": "2026-12-23T16:51:57.078544+00:00",
     "forecasts": 57,
     "graded_games": 52,
     "pending_games": 5,
@@ -35,7 +35,7 @@
     "paired_forecasts": 57,
     "missing_epa_forecasts": 0,
     "epa_baseline": {
-      "updated_at_utc": "2026-12-22T17:13:20.604333+00:00",
+      "updated_at_utc": "2026-12-23T16:51:57.078544+00:00",
       "forecasts": 57,
       "graded_games": 52,
       "pending_games": 5,
@@ -50,7 +50,7 @@
       "interpretation": "Diagnostic direction of every nonzero model adjustment; excludes pushes from win rate. Not an executed betting record; no profitability claim."
     },
     "qb_passing": {
-      "updated_at_utc": "2026-12-22T17:13:20.604333+00:00",
+      "updated_at_utc": "2026-12-23T16:51:57.078544+00:00",
       "forecasts": 57,
       "graded_games": 52,
       "pending_games": 5,
