@@ -1,0 +1,201 @@
+{
+  "game": "2026_16_HOU_PHI",
+  "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU8",
+  "forecast": {
+    "game_id": "2026_16_HOU_PHI",
+    "quote_id": "c84d7559875cc954d7533d63",
+    "home_team": "PHI",
+    "away_team": "HOU",
+    "sportsbook": "DraftKings",
+    "home_line": "6.5",
+    "home_price_american": "-104",
+    "away_line": "-6.5",
+    "away_price_american": "-115",
+    "adjustment": "-0.09928414275885296",
+    "predicted_home_margin": "-6.599284142758853",
+    "home_model_spread": "6.599284142758853",
+    "captured_at_utc": "2026-12-18T09:36:19.495467+00:00",
+    "kickoff_utc": "2026-12-25T01:15:00+00:00",
+    "forecast_created_at_utc": "2026-12-18T09:36:21.823504+00:00",
+    "history_last_scored_date": "2026-12-17",
+    "snapshot_id": "20261218T093619495467Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "50267670513",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "043e04bee8f7f4f1ad4ffe94ab2966b37ff144f8964a6977d1e68988e0635f98",
+    "epa_inputs_sha256": "39f7691d449f4869e180cbe35091c12f24d5bafee5414f5044b6151424c012a3",
+    "adj_off_epa_diff": "-0.14198991845956688",
+    "adj_def_epa_diff": "-0.010048375206891731",
+    "adj_off_success_diff": "-0.0385029235282123",
+    "adj_def_success_diff": "-0.006723180717785604"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-27T01:15:00Z",
+    "created_time": "2026-12-18T02:00:56.401449Z",
+    "custom_strike": {
+      "football_team": "96edbad3-1be5-4528-a3ed-c6e0c28c5fa0"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC24HOUPHI",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-25T04:15:00Z",
+    "expiration_value": "",
+    "floor_strike": 7.5,
+    "last_price_dollars": "0.4600",
+    "latest_expiration_time": "2026-12-27T01:15:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5400",
+    "no_bid_dollars": "0.5300",
+    "no_sub_title": "Houston wins by over 7.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-25T04:15:00Z",
+    "open_interest_fp": "59553.10",
+    "open_time": "2026-12-18T02:05:00Z",
+    "previous_price_dollars": "0.4600",
+    "previous_yes_ask_dollars": "0.4700",
+    "previous_yes_bid_dollars": "0.4600",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Houston wins by more than 7.5 points in the Houston vs Philadelphia Pro Football game originally scheduled for Dec 24, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU8",
+    "title": "Houston wins by over 7.5 points?",
+    "updated_time": "2026-12-18T02:05:00.804669Z",
+    "volume_24h_fp": "15749.58",
+    "volume_fp": "65942.63",
+    "yes_ask_dollars": "0.4700",
+    "yes_ask_size_fp": "767477.01",
+    "yes_bid_dollars": "0.4600",
+    "yes_bid_size_fp": "776398.73",
+    "yes_sub_title": "Houston wins by over 7.5 points"
+  },
+  "sign": -1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+      "game_id": "2026_16_HOU_PHI",
+      "home_team": "PHI",
+      "away_team": "HOU",
+      "bookmaker_key": "betonlineag",
+      "sportsbook": "BetOnline.ag",
+      "home_line": 7.5,
+      "home_price_american": -120,
+      "away_line": -7.5,
+      "away_price_american": 100,
+      "provider_updated_at_utc": "2026-12-24T01:29:20+00:00",
+      "captured_at_utc": "2026-12-24T01:29:25.592980+00:00",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "snapshot_id": "20261224T012925592980Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "0e36551558044ef16241fcb4"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.5300",
+        "767477.01"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.4600",
+        "776398.73"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-12-24T01:29:33.450211+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.4583579444772593,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.4782608695652174,
+      "offers": {
+        "yes": {
+          "ask": "0.4700",
+          "available": "767477.01",
+          "fee": "0.0175",
+          "probability": 0.4782608695652174,
+          "net_expected_dollars": -0.009239130434782583
+        },
+        "no": {
+          "ask": "0.5400",
+          "available": "776398.73",
+          "fee": "0.0174",
+          "probability": 0.5217391304347826,
+          "net_expected_dollars": -0.03566086956521741
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.46830940702123836,
+      "offers": {
+        "yes": {
+          "ask": "0.4700",
+          "available": "767477.01",
+          "fee": "0.0175",
+          "probability": 0.46830940702123836,
+          "net_expected_dollars": -0.019190592978761634
+        },
+        "no": {
+          "ask": "0.5400",
+          "available": "776398.73",
+          "fee": "0.0174",
+          "probability": 0.5316905929787616,
+          "net_expected_dollars": -0.025709407021238362
+        }
+      },
+      "decision": "pass"
+    }
+  },
+  "movement_v1": {
+    "status": "insufficient_books",
+    "direction": null,
+    "common_books": 1,
+    "up": 0,
+    "down": 0,
+    "median_change_pp": 0.0,
+    "previous_quotes": [
+      {
+        "provider_event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+        "game_id": "2026_16_HOU_PHI",
+        "home_team": "PHI",
+        "away_team": "HOU",
+        "bookmaker_key": "betonlineag",
+        "sportsbook": "BetOnline.ag",
+        "home_line": 7.5,
+        "home_price_american": -120,
+        "away_line": -7.5,
+        "away_price_american": 100,
+        "provider_updated_at_utc": "2026-12-23T18:59:28+00:00",
+        "captured_at_utc": "2026-12-23T18:59:52.843022+00:00",
+        "kickoff_utc": "2026-12-25T01:15:00+00:00",
+        "snapshot_id": "20261223T185952843022Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "14bf6885438231cdb1384f35"
+      }
+    ],
+    "current_quote_ids": [
+      "0e36551558044ef16241fcb4"
+    ],
+    "previous_snapshot": "20261223T185952843022Z",
+    "current_snapshot": "20261224T012925592980Z",
+    "decision": "pass"
+  }
+}
