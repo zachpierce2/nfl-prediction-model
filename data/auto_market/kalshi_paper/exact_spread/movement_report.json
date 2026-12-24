@@ -1,10 +1,10 @@
 {
   "coverage": {
-    "insufficient_books": 37,
+    "insufficient_books": 38,
     "comparable": 31
   },
   "all_entries": {
-    "games": 68,
+    "games": 69,
     "baseline": {
       "trades": 1,
       "usable_closes": 1,
@@ -1146,6 +1146,22 @@
       "filtered": {
         "side": "pass",
         "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_16_HOU_PHI",
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU8",
+      "status": "insufficient_books",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
         "advantage_cents": null
       }
     }

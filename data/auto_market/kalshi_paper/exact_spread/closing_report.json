@@ -85,9 +85,10 @@
       }
     },
     "both pass": {
-      "games": 42,
+      "games": 43,
       "closing_coverage": {
-        "usable": 42
+        "usable": 42,
+        "pending": 1
       },
       "sportsbooks": {
         "trades": 0,
@@ -1981,6 +1982,25 @@
           "available": "1302408.52",
           "p_yes": 0.5604932881395326,
           "advantage_cents": -9.25
+        }
+      }
+    },
+    {
+      "game": "2026_16_HOU_PHI",
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU8",
+      "entry_time": "2026-12-24T01:29:33.450211+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": null
         }
       }
     }
