@@ -1,7 +1,7 @@
 {
   "cutoffs": {
     "1440": {
-      "due": 75,
+      "due": 76,
       "captured": 42,
       "quoted": 42,
       "graded_teams": 84,
@@ -9,7 +9,7 @@
       "correct": 76
     },
     "360": {
-      "due": 74,
+      "due": 75,
       "captured": 26,
       "quoted": 26,
       "graded_teams": 52,
