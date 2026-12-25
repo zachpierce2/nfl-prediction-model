@@ -1,16 +1,16 @@
 {
   "coverage": {
-    "insufficient_books": 38,
-    "comparable": 31
+    "insufficient_books": 39,
+    "comparable": 33
   },
   "all_entries": {
-    "games": 69,
+    "games": 72,
     "baseline": {
       "trades": 1,
       "usable_closes": 1,
       "mean_advantage_cents": -2.24,
       "beat_close": 0,
-      "settled_games": 68,
+      "settled_games": 69,
       "net_paper_dollars": -0.4774
     },
     "filtered": {
@@ -18,12 +18,12 @@
       "usable_closes": 0,
       "mean_advantage_cents": null,
       "beat_close": 0,
-      "settled_games": 68,
+      "settled_games": 69,
       "net_paper_dollars": 0
     }
   },
   "three_book_pairs": {
-    "games": 31,
+    "games": 33,
     "baseline": {
       "trades": 0,
       "usable_closes": 0,
@@ -1150,9 +1150,57 @@
       }
     },
     {
+      "game": "2026_16_BUF_DEN",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF4",
+      "status": "insufficient_books",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_16_GB_CHI",
+      "ticker": "KXNFLSPREAD-26DEC25GBCHI-CHI4",
+      "status": "comparable",
+      "close_status": "pending",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": null,
+        "advantage_cents": null
+      }
+    },
+    {
       "game": "2026_16_HOU_PHI",
       "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU8",
       "status": "insufficient_books",
+      "close_status": "usable",
+      "baseline": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      },
+      "filtered": {
+        "side": "pass",
+        "net_dollars": 0,
+        "advantage_cents": null
+      }
+    },
+    {
+      "game": "2026_16_LA_SEA",
+      "ticker": "KXNFLSPREAD-26DEC25LARSEA-SEA4",
+      "status": "comparable",
       "close_status": "pending",
       "baseline": {
         "side": "pass",

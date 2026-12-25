@@ -1,9 +1,10 @@
 {
   "groups": {
     "EPA adds": {
-      "games": 25,
+      "games": 27,
       "closing_coverage": {
-        "usable": 25
+        "usable": 25,
+        "pending": 2
       },
       "sportsbooks": {
         "trades": 0,
@@ -14,7 +15,7 @@
         "net_paper_dollars": 0.0
       },
       "sportsbooks_epa_blend": {
-        "trades": 25,
+        "trades": 27,
         "usable_closes": 25,
         "beat_close": 4,
         "mean_advantage_cents": -1.9296,
@@ -85,9 +86,9 @@
       }
     },
     "both pass": {
-      "games": 43,
+      "games": 44,
       "closing_coverage": {
-        "usable": 42,
+        "usable": 43,
         "pending": 1
       },
       "sportsbooks": {
@@ -95,7 +96,7 @@
         "usable_closes": 0,
         "beat_close": 0,
         "mean_advantage_cents": null,
-        "settled_games": 42,
+        "settled_games": 43,
         "net_paper_dollars": 0.0
       },
       "sportsbooks_epa_blend": {
@@ -103,7 +104,7 @@
         "usable_closes": 0,
         "beat_close": 0,
         "mean_advantage_cents": null,
-        "settled_games": 42,
+        "settled_games": 43,
         "net_paper_dollars": 0.0
       }
     }
@@ -1986,9 +1987,9 @@
       }
     },
     {
-      "game": "2026_16_HOU_PHI",
-      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU8",
-      "entry_time": "2026-12-24T01:29:33.450211+00:00",
+      "game": "2026_16_BUF_DEN",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF4",
+      "entry_time": "2026-12-25T10:32:20.508896+00:00",
       "group": "both pass",
       "closing_quote": {
         "status": "pending"
@@ -2001,6 +2002,76 @@
         "sportsbooks_epa_blend": {
           "side": "pass",
           "net_paper_dollars": null
+        }
+      }
+    },
+    {
+      "game": "2026_16_GB_CHI",
+      "ticker": "KXNFLSPREAD-26DEC25GBCHI-CHI4",
+      "entry_time": "2026-12-24T18:45:20.470992+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "yes",
+          "net_paper_dollars": null,
+          "entry_cost": 0.4975,
+          "available": "821371.17",
+          "p_yes": 0.5134313845404932
+        }
+      }
+    },
+    {
+      "game": "2026_16_HOU_PHI",
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU8",
+      "entry_time": "2026-12-24T01:29:33.450211+00:00",
+      "group": "both pass",
+      "closing_quote": {
+        "status": "usable",
+        "end_period_ts": 1798161240,
+        "yes_bid": "0.4200",
+        "yes_ask": "0.4300",
+        "yes_midpoint": "0.4250",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU8",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC24HOUPHI-HOU8/candlesticks?start_ts=1798161000&end_ts=1798161299&period_interval=1"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        },
+        "sportsbooks_epa_blend": {
+          "side": "pass",
+          "net_paper_dollars": 0.0
+        }
+      }
+    },
+    {
+      "game": "2026_16_LA_SEA",
+      "ticker": "KXNFLSPREAD-26DEC25LARSEA-SEA4",
+      "entry_time": "2026-12-25T01:23:01.754698+00:00",
+      "group": "EPA adds",
+      "closing_quote": {
+        "status": "pending"
+      },
+      "arms": {
+        "sportsbooks": {
+          "side": "pass",
+          "net_paper_dollars": null
+        },
+        "sportsbooks_epa_blend": {
+          "side": "yes",
+          "net_paper_dollars": null,
+          "entry_cost": 0.5175,
+          "available": "48021.84",
+          "p_yes": 0.5229368081789332
         }
       }
     }

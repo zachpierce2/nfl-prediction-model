@@ -1,56 +1,56 @@
 {
   "agreement_vs_blend": {
-    "comparable": 69,
+    "comparable": 70,
     "excluded_settlements": 0,
     "agreement_v1": {
       "trades": 1,
-      "passes": 68,
+      "passes": 69,
       "net_paper_dollars": -0.4472,
-      "brier": 0.25060764898296156
+      "brier": 0.250490551425275
     },
     "blend": {
       "trades": 1,
-      "passes": 68,
+      "passes": 69,
       "net_paper_dollars": -0.4472,
-      "brier": 0.2500341248417282
+      "brier": 0.24992522048605922
     }
   },
   "three_way": {
-    "comparable": 69,
+    "comparable": 70,
     "excluded_settlements": 0,
     "model": {
       "trades": 7,
-      "passes": 62,
+      "passes": 63,
       "net_paper_dollars": 0.5078999999999999,
-      "brier": 0.2502624485010282
+      "brier": 0.25025448142951207
     },
     "market": {
       "trades": 0,
-      "passes": 69,
+      "passes": 70,
       "net_paper_dollars": 0.0,
-      "brier": 0.24998550724637686
+      "brier": 0.24977464285714288
     },
     "blend": {
       "trades": 1,
-      "passes": 68,
+      "passes": 69,
       "net_paper_dollars": -0.4472,
-      "brier": 0.2500341248417282
+      "brier": 0.24992522048605922
     }
   },
   "probability_benchmark": {
-    "comparable": 69,
+    "comparable": 70,
     "excluded": 0,
-    "model_brier": 0.2502624485010282,
-    "kalshi_midpoint_brier": 0.24998550724637686,
-    "model_advantage": -0.00027694125465133057
+    "model_brier": 0.25025448142951207,
+    "kalshi_midpoint_brier": 0.24977464285714288,
+    "model_advantage": -0.00047983857236919003
   },
   "recorded": 82,
-  "graded": 69,
-  "awaiting_binary_settlement": 13,
+  "graded": 70,
+  "awaiting_binary_settlement": 12,
   "graded_paper_trades": 7,
-  "graded_passes": 62,
+  "graded_passes": 63,
   "net_paper_dollars": 0.5078999999999999,
-  "mean_brier": 0.2502624485010281,
+  "mean_brier": 0.25025448142951195,
   "games": [
     {
       "comparison": {
@@ -2604,6 +2604,43 @@
       "result": "no",
       "net_dollars": 0.0,
       "brier": 0.25863803179695827
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.49970466627288834,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2497047534948987
+        },
+        "market": {
+          "p_yes": 0.485,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.235225
+        },
+        "blend": {
+          "p_yes": 0.49235233313644416,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2424108199449001
+        },
+        "agreement_v1": {
+          "p_yes": 0.49235233313644416,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2424108199449001
+        }
+      },
+      "model_yes_probability": 0.49970466627288834,
+      "kalshi_yes_midpoint": 0.485,
+      "midpoint_brier": 0.235225,
+      "game": "2026_16_HOU_PHI",
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU7",
+      "decision": "pass",
+      "result": "no",
+      "net_dollars": 0.0,
+      "brier": 0.2497047534948987
     }
   ]
 }

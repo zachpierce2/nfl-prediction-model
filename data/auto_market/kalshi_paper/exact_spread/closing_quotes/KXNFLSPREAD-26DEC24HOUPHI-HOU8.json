@@ -1,0 +1,10 @@
+{
+  "status": "usable",
+  "end_period_ts": 1798161240,
+  "yes_bid": "0.4200",
+  "yes_ask": "0.4300",
+  "yes_midpoint": "0.4250",
+  "seconds_before_kickoff": 60.0,
+  "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU8",
+  "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC24HOUPHI-HOU8/candlesticks?start_ts=1798161000&end_ts=1798161299&period_interval=1"
+}

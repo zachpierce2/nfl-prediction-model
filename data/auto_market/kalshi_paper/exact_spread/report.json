@@ -1,21 +1,21 @@
 {
-  "matched_games": 69,
+  "matched_games": 72,
   "games_with_positive_sportsbook_edge": 1,
-  "awaiting_settlement": 1,
+  "awaiting_settlement": 3,
   "paired": {
-    "comparable": 68,
+    "comparable": 69,
     "excluded_settlements": 0,
     "sportsbooks": {
       "trades": 1,
-      "passes": 67,
+      "passes": 68,
       "net_paper_dollars": -0.4774,
-      "brier": 0.2513078620588442
+      "brier": 0.2509806968022998
     },
     "sportsbooks_epa_blend": {
       "trades": 26,
-      "passes": 42,
+      "passes": 43,
       "net_paper_dollars": -2.4347999999999996,
-      "brier": 0.25371060132315754
+      "brier": 0.2532120955170913
     }
   },
   "games": [
@@ -1240,6 +1240,24 @@
           "decision": "yes",
           "net_dollars": -0.5275,
           "brier": 0.3141527260494651
+        }
+      }
+    },
+    {
+      "game": "2026_16_HOU_PHI",
+      "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU8",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.4782608695652174,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2287334593572779
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.46830940702123836,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2193137007045839
         }
       }
     }
