@@ -1,39 +1,39 @@
 {
   "version": "expected_qb_v1",
   "code_sha256": "2dcd4d383ea9a368b9684b333489b4a416b3765b5f60d3f8b2333dc067d3ffb0",
-  "snapshot_sha256": "537d4df48068d282e470a0ec7ea951d5ee767248d9d9d5b3501fa0e92360d232",
-  "observed_at_utc": "2026-12-24T18:45:08.309429+00:00",
-  "upcoming_games": 17,
-  "team_rows": 34,
+  "snapshot_sha256": "20ed25ff558588cabdbd0441704904194f66b5e8fa611373d9f0e75d10b97906",
+  "observed_at_utc": "2026-12-25T01:20:33.743344+00:00",
+  "upcoming_games": 16,
+  "team_rows": 32,
   "status_counts": {
-    "expected": 31,
+    "expected": 29,
     "confirmed": 0,
     "uncertain": 3,
     "unknown": 0
   },
-  "usable_both_sides": 14,
+  "usable_both_sides": 13,
   "sources": {
     "schedule": {
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-      "observed_at_utc": "2026-12-24T18:45:02.846512+00:00",
-      "sha256": "17480cabd400cb1fe872a162157de83619adad82c3c356b19a37accaf3f46fd0",
+      "observed_at_utc": "2026-12-25T01:20:27.459411+00:00",
+      "sha256": "c040224569e30a38a38b509ff708099c73d35409b852e49b641fb55c17bc14f9",
       "last_modified_utc": null
     },
     "depth": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv",
-      "observed_at_utc": "2026-12-24T18:45:03.504346+00:00",
+      "observed_at_utc": "2026-12-25T01:20:28.255996+00:00",
       "sha256": "eca120daef4192ce6bc3bf7e6ea4eea768902d51504dbd58e39ef39f70d93ebd",
       "last_modified_utc": "2026-12-24T17:01:41+00:00"
     },
     "injuries": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv",
-      "observed_at_utc": "2026-12-24T18:45:07.609773+00:00",
+      "observed_at_utc": "2026-12-25T01:20:32.895230+00:00",
       "sha256": "c43663c93bc737a5b5ee20e91fda6b37e2948a34a1cff6e54ec20cd7408f0662",
       "last_modified_utc": "2026-12-24T17:01:18+00:00"
     },
     "players": {
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv",
-      "observed_at_utc": "2026-12-24T18:45:07.839190+00:00",
+      "observed_at_utc": "2026-12-25T01:20:33.215502+00:00",
       "sha256": "740f88067f767541ad5bba5eca5834c38e54d38ca21303cb373eefcccb8a4ece",
       "last_modified_utc": "2026-12-24T08:05:37+00:00"
     }

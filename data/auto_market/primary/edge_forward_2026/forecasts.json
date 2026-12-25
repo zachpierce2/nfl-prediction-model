@@ -1318,5 +1318,27 @@
     "market_home_probability": 0.49891020052310364,
     "challenger_home_probability": 0.4947039729754793,
     "reliability": 0.2191830313916171
+  },
+  {
+    "game_id": "2026_17_BAL_CIN",
+    "quote_id": "ca7abd495c2b694a9392d4e2",
+    "home_team": "CIN",
+    "away_team": "BAL",
+    "sportsbook": "DraftKings",
+    "home_line": "-7.0",
+    "home_price_american": "-104",
+    "away_price_american": "-115",
+    "forecast_created_at_utc": "2026-12-25T01:20:45.127695+00:00",
+    "captured_at_utc": "2026-12-25T01:20:40.023442+00:00",
+    "kickoff_utc": "2027-01-01T01:15:00+00:00",
+    "predicted_home_margin": "6.99885870935312",
+    "locked_utc": "2026-12-25T01:22:59.570313+00:00",
+    "primary": "away",
+    "challenger": "away",
+    "price_rule": "away",
+    "raw_home_probability": 0.46014813140566313,
+    "market_home_probability": 0.48799650807507633,
+    "challenger_home_probability": 0.4818801864158222,
+    "reliability": 0.2191830313916171
   }
 ]
