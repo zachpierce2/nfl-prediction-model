@@ -1,0 +1,180 @@
+{
+  "game": "2026_16_TB_ATL",
+  "ticker": "KXNFLSPREAD-26DEC27TBATL-TB4",
+  "forecast": {
+    "game_id": "2026_16_TB_ATL",
+    "quote_id": "e21ef201a9c17933127cf369",
+    "home_team": "ATL",
+    "away_team": "TB",
+    "sportsbook": "DraftKings",
+    "home_line": "3.0",
+    "home_price_american": "-112",
+    "away_line": "-3.0",
+    "away_price_american": "-107",
+    "adjustment": "0.026794404152313933",
+    "predicted_home_margin": "-2.973205595847686",
+    "home_model_spread": "2.973205595847686",
+    "captured_at_utc": "2026-12-21T05:40:42.521296+00:00",
+    "kickoff_utc": "2026-12-27T18:00:00+00:00",
+    "forecast_created_at_utc": "2026-12-21T05:40:47.150870+00:00",
+    "history_last_scored_date": "2026-12-20",
+    "snapshot_id": "20261221T054042521296Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "50736930791",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "09c95a29989af471ab9d95c45e26b8dda898fe4cd35bd2f6d38a1e7c383a87ae",
+    "epa_inputs_sha256": "c3f58a32b079be30170ba285050dcd603a8cecc6c6042720978fdca8c2f1c788",
+    "adj_off_epa_diff": "-0.040369113788828986",
+    "adj_def_epa_diff": "-0.033763780837091396",
+    "adj_off_success_diff": "-0.02311529638717185",
+    "adj_def_success_diff": "-0.030850484592182568"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-29T18:00:00Z",
+    "created_time": "2026-12-21T02:02:20.774452Z",
+    "custom_strike": {
+      "football_team": "1105fa0d-c798-4020-9e24-f377a334b3d9"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC27TBATL",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-27T21:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 3.5,
+    "last_price_dollars": "0.4700",
+    "latest_expiration_time": "2026-12-29T18:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5400",
+    "no_bid_dollars": "0.5300",
+    "no_sub_title": "Tampa Bay wins by over 3.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-27T21:00:00Z",
+    "open_interest_fp": "15982.60",
+    "open_time": "2026-12-21T02:05:00Z",
+    "previous_price_dollars": "0.4600",
+    "previous_yes_ask_dollars": "0.4600",
+    "previous_yes_bid_dollars": "0.4500",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If Tampa Bay wins by more than 3.5 points in the Tampa Bay vs Atlanta Pro Football game originally scheduled for Dec 27, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC27TBATL-TB4",
+    "title": "Tampa Bay wins by over 3.5 points?",
+    "updated_time": "2026-12-21T02:05:00.808052Z",
+    "volume_24h_fp": "5181.20",
+    "volume_fp": "23016.25",
+    "yes_ask_dollars": "0.4700",
+    "yes_ask_size_fp": "9477.21",
+    "yes_bid_dollars": "0.4600",
+    "yes_bid_size_fp": "218211.09",
+    "yes_sub_title": "Tampa Bay wins by over 3.5 points"
+  },
+  "sign": -1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "bd13d00f06ad222b0a1b6ea4d0add763",
+      "game_id": "2026_16_TB_ATL",
+      "home_team": "ATL",
+      "away_team": "TB",
+      "bookmaker_key": "draftkings",
+      "sportsbook": "DraftKings",
+      "home_line": 3.5,
+      "home_price_american": -118,
+      "away_line": -3.5,
+      "away_price_american": -101,
+      "provider_updated_at_utc": "2026-12-26T21:49:53+00:00",
+      "captured_at_utc": "2026-12-26T21:50:15.856198+00:00",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "snapshot_id": "20261226T215015856198Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "381264a842535bbfda0996d4"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.5300",
+        "9477.21"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.4600",
+        "218211.09"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-12-26T21:52:02.854533+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.47489663319551095,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.4814150778380269,
+      "offers": {
+        "yes": {
+          "ask": "0.4700",
+          "available": "9477.21",
+          "fee": "0.0175",
+          "probability": 0.4814150778380269,
+          "net_expected_dollars": -0.006084922161973094
+        },
+        "no": {
+          "ask": "0.5400",
+          "available": "218211.09",
+          "fee": "0.0174",
+          "probability": 0.5185849221619732,
+          "net_expected_dollars": -0.038815077838026846
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.4781558555167689,
+      "offers": {
+        "yes": {
+          "ask": "0.4700",
+          "available": "9477.21",
+          "fee": "0.0175",
+          "probability": 0.4781558555167689,
+          "net_expected_dollars": -0.009344144483231065
+        },
+        "no": {
+          "ask": "0.5400",
+          "available": "218211.09",
+          "fee": "0.0174",
+          "probability": 0.5218441444832311,
+          "net_expected_dollars": -0.035555855516768875
+        }
+      },
+      "decision": "pass"
+    }
+  },
+  "movement_v1": {
+    "status": "insufficient_books",
+    "direction": null,
+    "common_books": 0,
+    "up": 0,
+    "down": 0,
+    "median_change_pp": null,
+    "previous_quotes": [],
+    "current_quote_ids": [],
+    "previous_snapshot": "20261226T174107777894Z",
+    "current_snapshot": "20261226T215015856198Z",
+    "decision": "pass"
+  }
+}

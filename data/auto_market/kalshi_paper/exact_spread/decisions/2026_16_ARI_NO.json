@@ -1,0 +1,349 @@
+{
+  "game": "2026_16_ARI_NO",
+  "ticker": "KXNFLSPREAD-26DEC27ARINO-NO7",
+  "forecast": {
+    "game_id": "2026_16_ARI_NO",
+    "quote_id": "4ae1451a825e9b3e4531788f",
+    "home_team": "NO",
+    "away_team": "ARI",
+    "sportsbook": "DraftKings",
+    "home_line": "-6.0",
+    "home_price_american": "-108",
+    "away_line": "6.0",
+    "away_price_american": "-111",
+    "adjustment": "-7.860951199657393e-06",
+    "predicted_home_margin": "5.999992139048801",
+    "home_model_spread": "-5.999992139048801",
+    "captured_at_utc": "2026-12-21T05:40:42.521296+00:00",
+    "kickoff_utc": "2026-12-27T18:00:00+00:00",
+    "forecast_created_at_utc": "2026-12-21T05:40:47.150870+00:00",
+    "history_last_scored_date": "2026-12-20",
+    "snapshot_id": "20261221T054042521296Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "50736930791",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "bab1aec6a98741a2b119c5207cbf2a6254122afdd1223bde92e61b6e8be757e6",
+    "epa_inputs_sha256": "c3f58a32b079be30170ba285050dcd603a8cecc6c6042720978fdca8c2f1c788",
+    "adj_off_epa_diff": "0.038111070850612994",
+    "adj_def_epa_diff": "0.06673683623568487",
+    "adj_off_success_diff": "-0.01531151224856024",
+    "adj_def_success_diff": "0.033921137498399916"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-29T18:00:00Z",
+    "created_time": "2026-12-21T02:01:51.449127Z",
+    "custom_strike": {
+      "football_team": "f7c2cd06-61bf-469e-984f-3ef56cb8f3d7"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC27ARINO",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-27T21:00:00Z",
+    "expiration_value": "",
+    "floor_strike": 6.5,
+    "last_price_dollars": "0.5000",
+    "latest_expiration_time": "2026-12-29T18:00:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.5100",
+    "no_bid_dollars": "0.5000",
+    "no_sub_title": "New Orleans wins by over 6.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-27T21:00:00Z",
+    "open_interest_fp": "18818.94",
+    "open_time": "2026-12-21T02:05:00Z",
+    "previous_price_dollars": "0.4900",
+    "previous_yes_ask_dollars": "0.5000",
+    "previous_yes_bid_dollars": "0.4900",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If New Orleans wins by more than 6.5 points in the Arizona vs New Orleans Pro Football game originally scheduled for Dec 27, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC27ARINO-NO7",
+    "title": "New Orleans wins by over 6.5 points?",
+    "updated_time": "2026-12-21T02:05:00.808052Z",
+    "volume_24h_fp": "9171.37",
+    "volume_fp": "20009.43",
+    "yes_ask_dollars": "0.5000",
+    "yes_ask_size_fp": "255131.91",
+    "yes_bid_dollars": "0.4900",
+    "yes_bid_size_fp": "449626.09",
+    "yes_sub_title": "New Orleans wins by over 6.5 points"
+  },
+  "sign": 1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "8fd00347b6d77ce384d83cba814430d7",
+      "game_id": "2026_16_ARI_NO",
+      "home_team": "NO",
+      "away_team": "ARI",
+      "bookmaker_key": "draftkings",
+      "sportsbook": "DraftKings",
+      "home_line": -6.5,
+      "home_price_american": -107,
+      "away_line": 6.5,
+      "away_price_american": -112,
+      "provider_updated_at_utc": "2026-12-26T21:49:53+00:00",
+      "captured_at_utc": "2026-12-26T21:50:15.856198+00:00",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "snapshot_id": "20261226T215015856198Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "ca1f84d317e4e9ee8ada802b"
+    },
+    {
+      "provider_event_id": "8fd00347b6d77ce384d83cba814430d7",
+      "game_id": "2026_16_ARI_NO",
+      "home_team": "NO",
+      "away_team": "ARI",
+      "bookmaker_key": "fanduel",
+      "sportsbook": "FanDuel",
+      "home_line": -6.5,
+      "home_price_american": -110,
+      "away_line": 6.5,
+      "away_price_american": -110,
+      "provider_updated_at_utc": "2026-12-26T21:50:01+00:00",
+      "captured_at_utc": "2026-12-26T21:50:15.856198+00:00",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "snapshot_id": "20261226T215015856198Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "bad8a8d1d8ff1b599aeb693c"
+    },
+    {
+      "provider_event_id": "8fd00347b6d77ce384d83cba814430d7",
+      "game_id": "2026_16_ARI_NO",
+      "home_team": "NO",
+      "away_team": "ARI",
+      "bookmaker_key": "betonlineag",
+      "sportsbook": "BetOnline.ag",
+      "home_line": -6.5,
+      "home_price_american": -110,
+      "away_line": 6.5,
+      "away_price_american": -110,
+      "provider_updated_at_utc": "2026-12-26T21:50:00+00:00",
+      "captured_at_utc": "2026-12-26T21:50:15.856198+00:00",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "snapshot_id": "20261226T215015856198Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "5a1998280f9fa3d113021278"
+    },
+    {
+      "provider_event_id": "8fd00347b6d77ce384d83cba814430d7",
+      "game_id": "2026_16_ARI_NO",
+      "home_team": "NO",
+      "away_team": "ARI",
+      "bookmaker_key": "betmgm",
+      "sportsbook": "BetMGM",
+      "home_line": -6.5,
+      "home_price_american": -108,
+      "away_line": 6.5,
+      "away_price_american": -110,
+      "provider_updated_at_utc": "2026-12-26T21:50:07+00:00",
+      "captured_at_utc": "2026-12-26T21:50:15.856198+00:00",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "snapshot_id": "20261226T215015856198Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "b907da4b3e2363432c36ff3e"
+    },
+    {
+      "provider_event_id": "8fd00347b6d77ce384d83cba814430d7",
+      "game_id": "2026_16_ARI_NO",
+      "home_team": "NO",
+      "away_team": "ARI",
+      "bookmaker_key": "bovada",
+      "sportsbook": "Bovada",
+      "home_line": -6.5,
+      "home_price_american": -108,
+      "away_line": 6.5,
+      "away_price_american": -112,
+      "provider_updated_at_utc": "2026-12-26T21:50:04+00:00",
+      "captured_at_utc": "2026-12-26T21:50:15.856198+00:00",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "snapshot_id": "20261226T215015856198Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "f354001858f35fa9b84ff920"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.5000",
+        "255131.91"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.4900",
+        "449626.09"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-12-26T21:52:00.413592+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.4796219728292971,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.4978050921861282,
+      "offers": {
+        "yes": {
+          "ask": "0.5000",
+          "available": "255131.91",
+          "fee": "0.0175",
+          "probability": 0.4978050921861282,
+          "net_expected_dollars": -0.019694907813871787
+        },
+        "no": {
+          "ask": "0.5100",
+          "available": "449626.09",
+          "fee": "0.0175",
+          "probability": 0.5021949078138719,
+          "net_expected_dollars": -0.025305092186128086
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.48871353250771266,
+      "offers": {
+        "yes": {
+          "ask": "0.5000",
+          "available": "255131.91",
+          "fee": "0.0175",
+          "probability": 0.48871353250771266,
+          "net_expected_dollars": -0.028786467492287304
+        },
+        "no": {
+          "ask": "0.5100",
+          "available": "449626.09",
+          "fee": "0.0175",
+          "probability": 0.5112864674922873,
+          "net_expected_dollars": -0.016213532507712625
+        }
+      },
+      "decision": "pass"
+    }
+  },
+  "movement_v1": {
+    "status": "comparable",
+    "direction": null,
+    "common_books": 5,
+    "up": 0,
+    "down": 0,
+    "median_change_pp": 0.0,
+    "previous_quotes": [
+      {
+        "provider_event_id": "8fd00347b6d77ce384d83cba814430d7",
+        "game_id": "2026_16_ARI_NO",
+        "home_team": "NO",
+        "away_team": "ARI",
+        "bookmaker_key": "draftkings",
+        "sportsbook": "DraftKings",
+        "home_line": -6.5,
+        "home_price_american": -107,
+        "away_line": 6.5,
+        "away_price_american": -112,
+        "provider_updated_at_utc": "2026-12-26T17:40:54+00:00",
+        "captured_at_utc": "2026-12-26T17:41:07.777894+00:00",
+        "kickoff_utc": "2026-12-27T18:00:00+00:00",
+        "snapshot_id": "20261226T174107777894Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "cf69a19ab12aa96e65a9c889"
+      },
+      {
+        "provider_event_id": "8fd00347b6d77ce384d83cba814430d7",
+        "game_id": "2026_16_ARI_NO",
+        "home_team": "NO",
+        "away_team": "ARI",
+        "bookmaker_key": "fanduel",
+        "sportsbook": "FanDuel",
+        "home_line": -6.5,
+        "home_price_american": -110,
+        "away_line": 6.5,
+        "away_price_american": -110,
+        "provider_updated_at_utc": "2026-12-26T17:40:42+00:00",
+        "captured_at_utc": "2026-12-26T17:41:07.777894+00:00",
+        "kickoff_utc": "2026-12-27T18:00:00+00:00",
+        "snapshot_id": "20261226T174107777894Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "1d4d2b40f12789e1c4bed4ad"
+      },
+      {
+        "provider_event_id": "8fd00347b6d77ce384d83cba814430d7",
+        "game_id": "2026_16_ARI_NO",
+        "home_team": "NO",
+        "away_team": "ARI",
+        "bookmaker_key": "betonlineag",
+        "sportsbook": "BetOnline.ag",
+        "home_line": -6.5,
+        "home_price_american": -110,
+        "away_line": 6.5,
+        "away_price_american": -110,
+        "provider_updated_at_utc": "2026-12-26T17:40:47+00:00",
+        "captured_at_utc": "2026-12-26T17:41:07.777894+00:00",
+        "kickoff_utc": "2026-12-27T18:00:00+00:00",
+        "snapshot_id": "20261226T174107777894Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "ff72f0f7b7fc83ae52419379"
+      },
+      {
+        "provider_event_id": "8fd00347b6d77ce384d83cba814430d7",
+        "game_id": "2026_16_ARI_NO",
+        "home_team": "NO",
+        "away_team": "ARI",
+        "bookmaker_key": "betmgm",
+        "sportsbook": "BetMGM",
+        "home_line": -6.5,
+        "home_price_american": -108,
+        "away_line": 6.5,
+        "away_price_american": -110,
+        "provider_updated_at_utc": "2026-12-26T17:41:01+00:00",
+        "captured_at_utc": "2026-12-26T17:41:07.777894+00:00",
+        "kickoff_utc": "2026-12-27T18:00:00+00:00",
+        "snapshot_id": "20261226T174107777894Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "a9a4b209dafaacf9420842db"
+      },
+      {
+        "provider_event_id": "8fd00347b6d77ce384d83cba814430d7",
+        "game_id": "2026_16_ARI_NO",
+        "home_team": "NO",
+        "away_team": "ARI",
+        "bookmaker_key": "bovada",
+        "sportsbook": "Bovada",
+        "home_line": -6.5,
+        "home_price_american": -108,
+        "away_line": 6.5,
+        "away_price_american": -112,
+        "provider_updated_at_utc": "2026-12-26T17:40:58+00:00",
+        "captured_at_utc": "2026-12-26T17:41:07.777894+00:00",
+        "kickoff_utc": "2026-12-27T18:00:00+00:00",
+        "snapshot_id": "20261226T174107777894Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "cce9c48fea271780c9304b8e"
+      }
+    ],
+    "current_quote_ids": [
+      "ca1f84d317e4e9ee8ada802b",
+      "bad8a8d1d8ff1b599aeb693c",
+      "5a1998280f9fa3d113021278",
+      "b907da4b3e2363432c36ff3e",
+      "f354001858f35fa9b84ff920"
+    ],
+    "previous_snapshot": "20261226T174107777894Z",
+    "current_snapshot": "20261226T215015856198Z",
+    "decision": "pass"
+  }
+}

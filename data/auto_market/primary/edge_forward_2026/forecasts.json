@@ -1340,5 +1340,27 @@
     "market_home_probability": 0.48799650807507633,
     "challenger_home_probability": 0.4818801864158222,
     "reliability": 0.2191830313916171
+  },
+  {
+    "game_id": "2026_17_WAS_JAX",
+    "quote_id": "91d86d35f4163621995d712d",
+    "home_team": "JAX",
+    "away_team": "WAS",
+    "sportsbook": "DraftKings",
+    "home_line": "-7.5",
+    "home_price_american": "-114",
+    "away_price_american": "-105",
+    "forecast_created_at_utc": "2026-12-26T21:50:19.175216+00:00",
+    "captured_at_utc": "2026-12-26T21:50:15.856198+00:00",
+    "kickoff_utc": "2027-01-02T21:30:00+00:00",
+    "predicted_home_margin": "7.358527867703471",
+    "locked_utc": "2026-12-26T21:51:58.308020+00:00",
+    "primary": "away",
+    "challenger": "away",
+    "price_rule": "home",
+    "raw_home_probability": 0.4492289293239369,
+    "market_home_probability": 0.5098167539267016,
+    "challenger_home_probability": 0.49649948805711674,
+    "reliability": 0.2191830313916171
   }
 ]

@@ -1,0 +1,349 @@
+{
+  "game": "2026_16_SF_KC",
+  "ticker": "KXNFLSPREAD-26DEC27SFKC-SF3",
+  "forecast": {
+    "game_id": "2026_16_SF_KC",
+    "quote_id": "cc487c7d85ca4985bc7b6d41",
+    "home_team": "KC",
+    "away_team": "SF",
+    "sportsbook": "DraftKings",
+    "home_line": "2.5",
+    "home_price_american": "-102",
+    "away_line": "-2.5",
+    "away_price_american": "-117",
+    "adjustment": "-0.16483176425899537",
+    "predicted_home_margin": "-2.664831764258995",
+    "home_model_spread": "2.664831764258995",
+    "captured_at_utc": "2026-12-21T05:40:42.521296+00:00",
+    "kickoff_utc": "2026-12-27T21:25:00+00:00",
+    "forecast_created_at_utc": "2026-12-21T05:40:47.150870+00:00",
+    "history_last_scored_date": "2026-12-20",
+    "snapshot_id": "20261221T054042521296Z",
+    "model_sha256": "118a883ca84586a162d6b3b71d6688ba30ff72024aac383c46580972096230f8",
+    "pipeline_sha256": "ca271dc0449561a0294bcad3ba6747bbbc6058f2fabfc9982f8952dae271636a",
+    "github_run_id": "50736930791",
+    "status": "RESEARCH_ONLY_UNVALIDATED",
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
+    "core_forecast_sha256": "0f058f0472a43f2fe6ef4f220b22c2e43fce41fe0fd770c5c264ec476fd93f2e",
+    "epa_inputs_sha256": "c3f58a32b079be30170ba285050dcd603a8cecc6c6042720978fdca8c2f1c788",
+    "adj_off_epa_diff": "-0.04919691786877742",
+    "adj_def_epa_diff": "0.03345956428956362",
+    "adj_off_success_diff": "-0.01699975757335622",
+    "adj_def_success_diff": "0.012624879443828133"
+  },
+  "market": {
+    "can_close_early": true,
+    "close_time": "2026-12-29T21:25:00Z",
+    "created_time": "2026-12-21T02:05:15.92517Z",
+    "custom_strike": {
+      "football_team": "bfaa7639-8bdf-47b2-8d28-98d2cdbefbcb"
+    },
+    "early_close_condition": "This market will close and expire after a winner is declared.",
+    "event_ticker": "KXNFLSPREAD-26DEC27SFKC",
+    "exchange_index": 0,
+    "expected_expiration_time": "2026-12-28T00:25:00Z",
+    "expiration_value": "",
+    "floor_strike": 2.5,
+    "last_price_dollars": "0.5300",
+    "latest_expiration_time": "2026-12-29T21:25:00Z",
+    "market_type": "binary",
+    "no_ask_dollars": "0.4800",
+    "no_bid_dollars": "0.4700",
+    "no_sub_title": "San Francisco wins by over 2.5 points",
+    "notional_value_dollars": "1.0000",
+    "occurrence_datetime": "2026-12-28T00:25:00Z",
+    "open_interest_fp": "202495.21",
+    "open_time": "2026-12-21T02:06:00Z",
+    "previous_price_dollars": "0.5600",
+    "previous_yes_ask_dollars": "0.5700",
+    "previous_yes_bid_dollars": "0.5600",
+    "price_level_structure": "linear_cent",
+    "price_ranges": [
+      {
+        "end": "1.0000",
+        "start": "0.0000",
+        "step": "0.0100"
+      }
+    ],
+    "result": "",
+    "rules_primary": "If San Francisco wins by more than 2.5 points in the San Francisco vs Kansas City Pro Football game originally scheduled for Dec 27, 2026, then the market resolves to Yes.",
+    "rules_secondary": "Kalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+    "settlement_bounds_type": "default",
+    "settlement_timer_seconds": 60,
+    "status": "active",
+    "strike_type": "greater",
+    "ticker": "KXNFLSPREAD-26DEC27SFKC-SF3",
+    "title": "San Francisco wins by over 2.5 points?",
+    "updated_time": "2026-12-21T02:06:00.810394Z",
+    "volume_24h_fp": "138890.96",
+    "volume_fp": "223351.23",
+    "yes_ask_dollars": "0.5300",
+    "yes_ask_size_fp": "247773.97",
+    "yes_bid_dollars": "0.5200",
+    "yes_bid_size_fp": "532342.78",
+    "yes_sub_title": "San Francisco wins by over 2.5 points"
+  },
+  "sign": -1,
+  "sportsbooks": [
+    {
+      "provider_event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+      "game_id": "2026_16_SF_KC",
+      "home_team": "KC",
+      "away_team": "SF",
+      "bookmaker_key": "draftkings",
+      "sportsbook": "DraftKings",
+      "home_line": 2.5,
+      "home_price_american": -103,
+      "away_line": -2.5,
+      "away_price_american": -116,
+      "provider_updated_at_utc": "2026-12-26T21:49:53+00:00",
+      "captured_at_utc": "2026-12-26T21:50:15.856198+00:00",
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "snapshot_id": "20261226T215015856198Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "8eb46a4036b211c909873aeb"
+    },
+    {
+      "provider_event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+      "game_id": "2026_16_SF_KC",
+      "home_team": "KC",
+      "away_team": "SF",
+      "bookmaker_key": "fanduel",
+      "sportsbook": "FanDuel",
+      "home_line": 2.5,
+      "home_price_american": 100,
+      "away_line": -2.5,
+      "away_price_american": -120,
+      "provider_updated_at_utc": "2026-12-26T21:50:01+00:00",
+      "captured_at_utc": "2026-12-26T21:50:15.856198+00:00",
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "snapshot_id": "20261226T215015856198Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "63378e17ed6d271d1a5423d3"
+    },
+    {
+      "provider_event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+      "game_id": "2026_16_SF_KC",
+      "home_team": "KC",
+      "away_team": "SF",
+      "bookmaker_key": "betonlineag",
+      "sportsbook": "BetOnline.ag",
+      "home_line": 2.5,
+      "home_price_american": 100,
+      "away_line": -2.5,
+      "away_price_american": -120,
+      "provider_updated_at_utc": "2026-12-26T21:50:00+00:00",
+      "captured_at_utc": "2026-12-26T21:50:15.856198+00:00",
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "snapshot_id": "20261226T215015856198Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "bc1ba8e880872e557c1579fb"
+    },
+    {
+      "provider_event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+      "game_id": "2026_16_SF_KC",
+      "home_team": "KC",
+      "away_team": "SF",
+      "bookmaker_key": "betrivers",
+      "sportsbook": "BetRivers",
+      "home_line": 2.5,
+      "home_price_american": -105,
+      "away_line": -2.5,
+      "away_price_american": -117,
+      "provider_updated_at_utc": "2026-12-26T21:50:14+00:00",
+      "captured_at_utc": "2026-12-26T21:50:15.856198+00:00",
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "snapshot_id": "20261226T215015856198Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "e05b858de5aa6ed84c719ebb"
+    },
+    {
+      "provider_event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+      "game_id": "2026_16_SF_KC",
+      "home_team": "KC",
+      "away_team": "SF",
+      "bookmaker_key": "bovada",
+      "sportsbook": "Bovada",
+      "home_line": 2.5,
+      "home_price_american": 100,
+      "away_line": -2.5,
+      "away_price_american": -120,
+      "provider_updated_at_utc": "2026-12-26T21:50:04+00:00",
+      "captured_at_utc": "2026-12-26T21:50:15.856198+00:00",
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
+      "snapshot_id": "20261226T215015856198Z",
+      "source": "THE_ODDS_API_CURRENT_SPREADS",
+      "quote_id": "744fad62770b4ff0eb0e2474"
+    }
+  ],
+  "kalshi_book": {
+    "no_dollars": [
+      [
+        "0.4700",
+        "247773.97"
+      ]
+    ],
+    "yes_dollars": [
+      [
+        "0.5200",
+        "532342.78"
+      ]
+    ]
+  },
+  "kalshi_observed_at": "2026-12-26T21:52:02.316258+00:00",
+  "fee_type": "quadratic_with_maker_fees",
+  "fee_multiplier": "1",
+  "model_yes_probability": 0.5038393384524513,
+  "arms": {
+    "sportsbooks": {
+      "p_yes": 0.5217391304347826,
+      "offers": {
+        "yes": {
+          "ask": "0.5300",
+          "available": "247773.97",
+          "fee": "0.0175",
+          "probability": 0.5217391304347826,
+          "net_expected_dollars": -0.025760869565217392
+        },
+        "no": {
+          "ask": "0.4800",
+          "available": "532342.78",
+          "fee": "0.0175",
+          "probability": 0.4782608695652174,
+          "net_expected_dollars": -0.019239130434782592
+        }
+      },
+      "decision": "pass"
+    },
+    "sportsbooks_epa_blend": {
+      "p_yes": 0.5127892344436169,
+      "offers": {
+        "yes": {
+          "ask": "0.5300",
+          "available": "247773.97",
+          "fee": "0.0175",
+          "probability": 0.5127892344436169,
+          "net_expected_dollars": -0.03471076555638308
+        },
+        "no": {
+          "ask": "0.4800",
+          "available": "532342.78",
+          "fee": "0.0175",
+          "probability": 0.4872107655563831,
+          "net_expected_dollars": -0.010289234443616901
+        }
+      },
+      "decision": "pass"
+    }
+  },
+  "movement_v1": {
+    "status": "comparable",
+    "direction": null,
+    "common_books": 5,
+    "up": 1,
+    "down": 0,
+    "median_change_pp": 0.655540738589102,
+    "previous_quotes": [
+      {
+        "provider_event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+        "game_id": "2026_16_SF_KC",
+        "home_team": "KC",
+        "away_team": "SF",
+        "bookmaker_key": "draftkings",
+        "sportsbook": "DraftKings",
+        "home_line": 2.5,
+        "home_price_american": -103,
+        "away_line": -2.5,
+        "away_price_american": -116,
+        "provider_updated_at_utc": "2026-12-26T17:40:54+00:00",
+        "captured_at_utc": "2026-12-26T17:41:07.777894+00:00",
+        "kickoff_utc": "2026-12-27T21:25:00+00:00",
+        "snapshot_id": "20261226T174107777894Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "66c41a1033fa6fd3d1baf8c4"
+      },
+      {
+        "provider_event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+        "game_id": "2026_16_SF_KC",
+        "home_team": "KC",
+        "away_team": "SF",
+        "bookmaker_key": "fanduel",
+        "sportsbook": "FanDuel",
+        "home_line": 2.5,
+        "home_price_american": 100,
+        "away_line": -2.5,
+        "away_price_american": -120,
+        "provider_updated_at_utc": "2026-12-26T17:40:42+00:00",
+        "captured_at_utc": "2026-12-26T17:41:07.777894+00:00",
+        "kickoff_utc": "2026-12-27T21:25:00+00:00",
+        "snapshot_id": "20261226T174107777894Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "495bef2780510fde717eb8ac"
+      },
+      {
+        "provider_event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+        "game_id": "2026_16_SF_KC",
+        "home_team": "KC",
+        "away_team": "SF",
+        "bookmaker_key": "betonlineag",
+        "sportsbook": "BetOnline.ag",
+        "home_line": 2.5,
+        "home_price_american": 100,
+        "away_line": -2.5,
+        "away_price_american": -120,
+        "provider_updated_at_utc": "2026-12-26T17:40:47+00:00",
+        "captured_at_utc": "2026-12-26T17:41:07.777894+00:00",
+        "kickoff_utc": "2026-12-27T21:25:00+00:00",
+        "snapshot_id": "20261226T174107777894Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "0e3f4b4092a7f179d9176506"
+      },
+      {
+        "provider_event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+        "game_id": "2026_16_SF_KC",
+        "home_team": "KC",
+        "away_team": "SF",
+        "bookmaker_key": "betrivers",
+        "sportsbook": "BetRivers",
+        "home_line": 2.5,
+        "home_price_american": -105,
+        "away_line": -2.5,
+        "away_price_american": -117,
+        "provider_updated_at_utc": "2026-12-26T17:40:43+00:00",
+        "captured_at_utc": "2026-12-26T17:41:07.777894+00:00",
+        "kickoff_utc": "2026-12-27T21:25:00+00:00",
+        "snapshot_id": "20261226T174107777894Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "da1342564d53388c4986dfbe"
+      },
+      {
+        "provider_event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+        "game_id": "2026_16_SF_KC",
+        "home_team": "KC",
+        "away_team": "SF",
+        "bookmaker_key": "bovada",
+        "sportsbook": "Bovada",
+        "home_line": 2.5,
+        "home_price_american": -103,
+        "away_line": -2.5,
+        "away_price_american": -117,
+        "provider_updated_at_utc": "2026-12-26T17:40:58+00:00",
+        "captured_at_utc": "2026-12-26T17:41:07.777894+00:00",
+        "kickoff_utc": "2026-12-27T21:25:00+00:00",
+        "snapshot_id": "20261226T174107777894Z",
+        "source": "THE_ODDS_API_CURRENT_SPREADS",
+        "quote_id": "ba70ffe1a9dd7dad4e50c7f9"
+      }
+    ],
+    "current_quote_ids": [
+      "8eb46a4036b211c909873aeb",
+      "63378e17ed6d271d1a5423d3",
+      "bc1ba8e880872e557c1579fb",
+      "e05b858de5aa6ed84c719ebb",
+      "744fad62770b4ff0eb0e2474"
+    ],
+    "previous_snapshot": "20261226T174107777894Z",
+    "current_snapshot": "20261226T215015856198Z",
+    "decision": "pass"
+  }
+}
