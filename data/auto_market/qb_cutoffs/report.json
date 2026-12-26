@@ -1,7 +1,7 @@
 {
   "cutoffs": {
     "1440": {
-      "due": 86,
+      "due": 88,
       "captured": 43,
       "quoted": 43,
       "graded_teams": 86,
@@ -17,9 +17,9 @@
       "correct": 48
     },
     "90": {
-      "due": 78,
-      "captured": 29,
-      "quoted": 29,
+      "due": 80,
+      "captured": 30,
+      "quoted": 30,
       "graded_teams": 58,
       "named": 53,
       "correct": 52
@@ -2103,6 +2103,46 @@
         "90": {
           "home": "00-0039910",
           "away": "00-0027973"
+        }
+      }
+    },
+    {
+      "game": "2026_16_CIN_IND",
+      "ticker": "KXNFLSPREAD-26DEC26CININD-CIN10",
+      "side": "yes",
+      "earlier": 360,
+      "later": 90,
+      "earlier_cost": "0.5175",
+      "later_cost": "0.5175",
+      "cost_change": "0.0000",
+      "starters": {
+        "360": {
+          "home": "00-0039164",
+          "away": null
+        },
+        "90": {
+          "home": "00-0039164",
+          "away": null
+        }
+      }
+    },
+    {
+      "game": "2026_16_CIN_IND",
+      "ticker": "KXNFLSPREAD-26DEC26CININD-CIN10",
+      "side": "no",
+      "earlier": 360,
+      "later": 90,
+      "earlier_cost": "0.5275",
+      "later_cost": "0.5275",
+      "cost_change": "0.0000",
+      "starters": {
+        "360": {
+          "home": "00-0039164",
+          "away": null
+        },
+        "90": {
+          "home": "00-0039164",
+          "away": null
         }
       }
     }
