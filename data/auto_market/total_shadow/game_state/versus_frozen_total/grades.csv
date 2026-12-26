@@ -73,3 +73,6 @@ game_id,baseline,game_state_weighted,disagreement
 2026_15_DET_MIN,WIN,WIN,False
 2026_15_NE_KC,LOSS,LOSS,False
 2026_16_HOU_PHI,LOSS,WIN,True
+2026_16_GB_CHI,WIN,WIN,False
+2026_16_BUF_DEN,WIN,WIN,False
+2026_16_LA_SEA,LOSS,LOSS,False

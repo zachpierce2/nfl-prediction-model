@@ -3,24 +3,23 @@
     "EPA adds": {
       "games": 27,
       "closing_coverage": {
-        "usable": 25,
-        "pending": 2
+        "usable": 27
       },
       "sportsbooks": {
         "trades": 0,
         "usable_closes": 0,
         "beat_close": 0,
         "mean_advantage_cents": null,
-        "settled_games": 25,
+        "settled_games": 27,
         "net_paper_dollars": 0.0
       },
       "sportsbooks_epa_blend": {
         "trades": 27,
-        "usable_closes": 25,
+        "usable_closes": 27,
         "beat_close": 4,
-        "mean_advantage_cents": -1.9296,
-        "settled_games": 25,
-        "net_paper_dollars": -1.9573999999999998
+        "mean_advantage_cents": -1.9533333333333334,
+        "settled_games": 27,
+        "net_paper_dollars": -1.9724
       }
     },
     "EPA skips": {
@@ -88,15 +87,14 @@
     "both pass": {
       "games": 44,
       "closing_coverage": {
-        "usable": 43,
-        "pending": 1
+        "usable": 44
       },
       "sportsbooks": {
         "trades": 0,
         "usable_closes": 0,
         "beat_close": 0,
         "mean_advantage_cents": null,
-        "settled_games": 43,
+        "settled_games": 44,
         "net_paper_dollars": 0.0
       },
       "sportsbooks_epa_blend": {
@@ -104,7 +102,7 @@
         "usable_closes": 0,
         "beat_close": 0,
         "mean_advantage_cents": null,
-        "settled_games": 43,
+        "settled_games": 44,
         "net_paper_dollars": 0.0
       }
     }
@@ -1992,16 +1990,23 @@
       "entry_time": "2026-12-25T10:32:20.508896+00:00",
       "group": "both pass",
       "closing_quote": {
-        "status": "pending"
+        "status": "usable",
+        "end_period_ts": 1798234140,
+        "yes_bid": "0.4500",
+        "yes_ask": "0.4600",
+        "yes_midpoint": "0.4550",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF4",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC25BUFDEN-BUF4/candlesticks?start_ts=1798233900&end_ts=1798234199&period_interval=1"
       },
       "arms": {
         "sportsbooks": {
           "side": "pass",
-          "net_paper_dollars": null
+          "net_paper_dollars": 0.0
         },
         "sportsbooks_epa_blend": {
           "side": "pass",
-          "net_paper_dollars": null
+          "net_paper_dollars": 0.0
         }
       }
     },
@@ -2011,19 +2016,27 @@
       "entry_time": "2026-12-24T18:45:20.470992+00:00",
       "group": "EPA adds",
       "closing_quote": {
-        "status": "pending"
+        "status": "usable",
+        "end_period_ts": 1798221540,
+        "yes_bid": "0.4500",
+        "yes_ask": "0.4600",
+        "yes_midpoint": "0.4550",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC25GBCHI-CHI4",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC25GBCHI-CHI4/candlesticks?start_ts=1798221300&end_ts=1798221599&period_interval=1"
       },
       "arms": {
         "sportsbooks": {
           "side": "pass",
-          "net_paper_dollars": null
+          "net_paper_dollars": 0.0
         },
         "sportsbooks_epa_blend": {
           "side": "yes",
-          "net_paper_dollars": null,
+          "net_paper_dollars": -0.4975,
           "entry_cost": 0.4975,
           "available": "821371.17",
-          "p_yes": 0.5134313845404932
+          "p_yes": 0.5134313845404932,
+          "advantage_cents": -4.25
         }
       }
     },
@@ -2059,19 +2072,27 @@
       "entry_time": "2026-12-25T01:23:01.754698+00:00",
       "group": "EPA adds",
       "closing_quote": {
-        "status": "pending"
+        "status": "usable",
+        "end_period_ts": 1798247640,
+        "yes_bid": "0.5100",
+        "yes_ask": "0.5200",
+        "yes_midpoint": "0.5150",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC25LARSEA-SEA4",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC25LARSEA-SEA4/candlesticks?start_ts=1798247400&end_ts=1798247699&period_interval=1"
       },
       "arms": {
         "sportsbooks": {
           "side": "pass",
-          "net_paper_dollars": null
+          "net_paper_dollars": 0.0
         },
         "sportsbooks_epa_blend": {
           "side": "yes",
-          "net_paper_dollars": null,
+          "net_paper_dollars": 0.4825,
           "entry_cost": 0.5175,
           "available": "48021.84",
-          "p_yes": 0.5229368081789332
+          "p_yes": 0.5229368081789332,
+          "advantage_cents": -0.25
         }
       }
     }

@@ -1,56 +1,56 @@
 {
   "agreement_vs_blend": {
-    "comparable": 70,
+    "comparable": 72,
     "excluded_settlements": 0,
     "agreement_v1": {
       "trades": 1,
-      "passes": 69,
+      "passes": 71,
       "net_paper_dollars": -0.4472,
-      "brier": 0.250490551425275
+      "brier": 0.2502480298068186
     },
     "blend": {
       "trades": 1,
-      "passes": 69,
+      "passes": 71,
       "net_paper_dollars": -0.4472,
-      "brier": 0.24992522048605922
+      "brier": 0.24977696495080556
     }
   },
   "three_way": {
-    "comparable": 70,
+    "comparable": 72,
     "excluded_settlements": 0,
     "model": {
       "trades": 7,
-      "passes": 63,
+      "passes": 65,
       "net_paper_dollars": 0.5078999999999999,
-      "brier": 0.25025448142951207
+      "brier": 0.25022297822384293
     },
     "market": {
       "trades": 0,
-      "passes": 70,
+      "passes": 72,
       "net_paper_dollars": 0.0,
-      "brier": 0.24977464285714288
+      "brier": 0.24950590277777776
     },
     "blend": {
       "trades": 1,
-      "passes": 69,
+      "passes": 71,
       "net_paper_dollars": -0.4472,
-      "brier": 0.24992522048605922
+      "brier": 0.24977696495080556
     }
   },
   "probability_benchmark": {
-    "comparable": 70,
+    "comparable": 72,
     "excluded": 0,
-    "model_brier": 0.25025448142951207,
-    "kalshi_midpoint_brier": 0.24977464285714288,
-    "model_advantage": -0.00047983857236919003
+    "model_brier": 0.25022297822384293,
+    "kalshi_midpoint_brier": 0.24950590277777776,
+    "model_advantage": -0.0007170754460651685
   },
   "recorded": 82,
-  "graded": 70,
-  "awaiting_binary_settlement": 12,
+  "graded": 72,
+  "awaiting_binary_settlement": 10,
   "graded_paper_trades": 7,
-  "graded_passes": 63,
+  "graded_passes": 65,
   "net_paper_dollars": 0.5078999999999999,
-  "mean_brier": 0.25025448142951195,
+  "mean_brier": 0.25022297822384276,
   "games": [
     {
       "comparison": {
@@ -2608,6 +2608,43 @@
     {
       "comparison": {
         "model": {
+          "p_yes": 0.496751329001772,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2467618828650267
+        },
+        "market": {
+          "p_yes": 0.49,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24009999999999998
+        },
+        "blend": {
+          "p_yes": 0.493375664500886,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2434195463216908
+        },
+        "agreement_v1": {
+          "p_yes": 0.493375664500886,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2434195463216908
+        }
+      },
+      "model_yes_probability": 0.496751329001772,
+      "kalshi_yes_midpoint": 0.49,
+      "midpoint_brier": 0.24009999999999998,
+      "game": "2026_16_GB_CHI",
+      "ticker": "KXNFLSPREAD-26DEC25GBCHI-CHI5",
+      "decision": "pass",
+      "result": "no",
+      "net_dollars": 0.0,
+      "brier": 0.2467618828650267
+    },
+    {
+      "comparison": {
+        "model": {
           "p_yes": 0.49970466627288834,
           "decision": "pass",
           "net_dollars": 0.0,
@@ -2641,6 +2678,43 @@
       "result": "no",
       "net_dollars": 0.0,
       "brier": 0.2497047534948987
+    },
+    {
+      "comparison": {
+        "model": {
+          "p_yes": 0.4985233313644418,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2514788491858174
+        },
+        "market": {
+          "p_yes": 0.51,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24009999999999998
+        },
+        "blend": {
+          "p_yes": 0.504261665682221,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24575649611216605
+        },
+        "agreement_v1": {
+          "p_yes": 0.51,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24009999999999998
+        }
+      },
+      "model_yes_probability": 0.4985233313644418,
+      "kalshi_yes_midpoint": 0.51,
+      "midpoint_brier": 0.24009999999999998,
+      "game": "2026_16_LA_SEA",
+      "ticker": "KXNFLSPREAD-26DEC25LARSEA-SEA5",
+      "decision": "pass",
+      "result": "yes",
+      "net_dollars": 0.0,
+      "brier": 0.2514788491858174
     }
   ]
 }

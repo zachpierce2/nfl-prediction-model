@@ -1,6 +1,6 @@
 {
   "locked": 61,
-  "graded": 47,
+  "graded": 50,
   "results": [
     {
       "game_id": "2026_12_CAR_TB",
@@ -283,24 +283,42 @@
       "primary": "loss",
       "challenger": "loss",
       "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "primary": "win",
+      "challenger": "win",
+      "price_rule": "win"
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "primary": "win",
+      "challenger": "win",
+      "price_rule": "win"
+    },
+    {
+      "game_id": "2026_16_LA_SEA",
+      "primary": "loss",
+      "challenger": "loss",
+      "price_rule": "loss"
     }
   ],
   "records": {
     "primary": {
-      "win": 19,
-      "loss": 28,
+      "win": 21,
+      "loss": 29,
       "push": 0,
       "no_pick": 0
     },
     "challenger": {
-      "win": 23,
-      "loss": 24,
+      "win": 25,
+      "loss": 25,
       "push": 0,
       "no_pick": 0
     },
     "price_rule": {
-      "win": 21,
-      "loss": 26,
+      "win": 23,
+      "loss": 27,
       "push": 0,
       "no_pick": 0
     }

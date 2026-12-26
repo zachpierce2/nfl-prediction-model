@@ -5,7 +5,7 @@ Paired pregame forecasts: 89. Historical predictions are not backfilled.
 
 | Model | Graded | Wins | Losses | Pushes | ATS win rate | MAE |
 |---|---:|---:|---:|---:|---:|---:|
-| core | 75 | 33 | 39 | 3 | 45.83% | 8.9179 |
-| epa | 75 | 36 | 36 | 3 | 50.00% | 8.9071 |
+| core | 78 | 35 | 40 | 3 | 46.67% | 8.6554 |
+| epa | 78 | 38 | 37 | 3 | 50.67% | 8.6433 |
 
-Matched same-book near-kickoff comparisons: 51. Separate line-value means are in epa_shadow/summary.json. These are point-spread proxies, not certified closing prices or profit.
+Matched same-book near-kickoff comparisons: 52. Separate line-value means are in epa_shadow/summary.json. These are point-spread proxies, not certified closing prices or profit.

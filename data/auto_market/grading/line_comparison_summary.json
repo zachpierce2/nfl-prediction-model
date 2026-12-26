@@ -1,16 +1,16 @@
 {
-  "updated_at_utc": "2026-12-25T16:50:20.951341+00:00",
+  "updated_at_utc": "2026-12-26T15:53:04.561468+00:00",
   "forecasts": 93,
   "status_counts": {
-    "EARLY_LAST_OBSERVATION": 21,
-    "NEAR_KICKOFF_PROXY": 52,
-    "NO_LATER_SAME_BOOK_QUOTE": 4,
-    "PENDING_KICKOFF": 16
+    "EARLY_LAST_OBSERVATION": 22,
+    "NEAR_KICKOFF_PROXY": 53,
+    "NO_LATER_SAME_BOOK_QUOTE": 5,
+    "PENDING_KICKOFF": 13
   },
-  "near_kickoff_games": 52,
-  "early_observations": 21,
-  "mean_near_kickoff_line_value_points": 0.009615384615384616,
-  "positive_near_kickoff_games": 17,
+  "near_kickoff_games": 53,
+  "early_observations": 22,
+  "mean_near_kickoff_line_value_points": 0.02830188679245283,
+  "positive_near_kickoff_games": 18,
   "negative_near_kickoff_games": 14,
   "unchanged_near_kickoff_games": 21,
   "certified_closing_lines": 0,

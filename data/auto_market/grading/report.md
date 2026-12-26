@@ -1,19 +1,19 @@
 # NFL prospective grading
 
-Updated: 2026-12-25T16:50:20.951341+00:00
+Updated: 2026-12-26T15:53:04.561468+00:00
 
 | Metric | Result |
 |---|---:|
 | Forecasts | 93 |
-| Graded games | 77 |
-| Pending | 16 |
-| Hypothetical wins | 33 |
-| Hypothetical losses | 41 |
+| Graded games | 80 |
+| Pending | 13 |
+| Hypothetical wins | 35 |
+| Hypothetical losses | 42 |
 | Pushes | 3 |
 | No lean | 0 |
-| Win rate excluding pushes | 44.59% |
-| Sportsbook MAE | 8.9870 |
-| Model MAE | 8.9986 |
+| Win rate excluding pushes | 45.45% |
+| Sportsbook MAE | 8.7312 |
+| Model MAE | 8.7396 |
 
 Grades use the frozen forecast and recorded spread. Any nonzero adjustment counts as a hypothetical lean, however tiny. This is not an executed betting record. No profit or ROI is claimed.
 
@@ -21,23 +21,23 @@ Only provider-confirmed completed games are graded. Pending games are not losses
 
 ## DraftKings opening-line comparison
 
-Matched finals: 46
+Matched finals: 49
 
 | Forecast | Wins | Losses | Pushes | No lean |
 |---|---:|---:|---:|---:|
-| opening | 22 | 23 | 1 | 0 |
-| regular | 29 | 17 | 0 | 0 |
+| opening | 24 | 24 | 1 | 0 |
+| regular | 32 | 17 | 0 | 0 |
 
 
 ## Line movement against later sportsbook prices
 
-Near-kickoff comparisons (within 60 minutes): 52. Average point advantage: +0.010.
+Near-kickoff comparisons (within 60 minutes): 53. Average point advantage: +0.028.
 
-Earlier last observations: 21 (excluded from that average).
+Earlier last observations: 22 (excluded from that average).
 
 Positive means the saved pick had a better spread than the later same-book quote. Each CSV row shows the quote time and minutes before kickoff. Three-hour polling may miss the closing price. These are proxies, not certified closing lines; odds/juice are shown separately and are not included in point value.
 
-Status counts: {"EARLY_LAST_OBSERVATION": 21, "NEAR_KICKOFF_PROXY": 52, "NO_LATER_SAME_BOOK_QUOTE": 4, "PENDING_KICKOFF": 16}
+Status counts: {"EARLY_LAST_OBSERVATION": 22, "NEAR_KICKOFF_PROXY": 53, "NO_LATER_SAME_BOOK_QUOTE": 5, "PENDING_KICKOFF": 13}
 
 ## Prospective core versus EPA (paired games only)
 
@@ -45,19 +45,19 @@ Paired pregame forecasts: 89. Historical predictions are not backfilled.
 
 | Model | Graded | Wins | Losses | Pushes | ATS win rate | MAE |
 |---|---:|---:|---:|---:|---:|---:|
-| core | 75 | 33 | 39 | 3 | 45.83% | 8.9179 |
-| epa | 75 | 36 | 36 | 3 | 50.00% | 8.9071 |
+| core | 78 | 35 | 40 | 3 | 46.67% | 8.6554 |
+| epa | 78 | 38 | 37 | 3 | 50.67% | 8.6433 |
 
-Matched same-book near-kickoff comparisons: 51. Separate line-value means are in epa_shadow/summary.json. These are point-spread proxies, not certified closing prices or profit.
+Matched same-book near-kickoff comparisons: 52. Separate line-value means are in epa_shadow/summary.json. These are point-spread proxies, not certified closing prices or profit.
 # Starting QB comparison
 
 All three models use the same games and sportsbook quotes.
 
 | Model | Graded | W–L–P | ATS | MAE |
 |---|---:|---|---:|---:|
-| epa | 53 | 27–23–3 | 54.00% | 9.2982 |
-| last_observed | 53 | 26–24–3 | 52.00% | 9.2934 |
-| expected | 53 | 25–25–3 | 50.00% | 9.2962 |
+| epa | 56 | 29–24–3 | 54.72% | 8.9099 |
+| last_observed | 56 | 28–25–3 | 52.83% | 8.9055 |
+| expected | 56 | 27–26–3 | 50.94% | 8.9082 |
 
 Complete forecast triples: 58. Starter identity changes: 8. Expected forecasts missing a control: 0. Controls missing EPA: 0.
 

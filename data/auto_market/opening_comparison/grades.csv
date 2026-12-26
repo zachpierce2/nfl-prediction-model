@@ -45,3 +45,6 @@ game_id,opening_side,regular_side,opening_line,regular_line,opening,regular,cate
 2026_15_DET_MIN,AWAY,AWAY,-2.5,-4.5,WIN,WIN,same_team_same_grade,28.08402218611111,45.5,44.5
 2026_15_NE_KC,AWAY,HOME,-9.5,-10.5,WIN,LOSS,switched_teams,27.64688988777778,42.5,36.5
 2026_16_HOU_PHI,AWAY,HOME,6.5,7.0,LOSS,WIN,switched_teams,23.774557505555556,41.5,35.5
+2026_16_GB_CHI,AWAY,AWAY,-4.5,-3.5,WIN,WIN,same_team_same_grade,23.30257455861111,49.5,48.5
+2026_16_BUF_DEN,AWAY,AWAY,2.5,3.0,WIN,WIN,same_team_same_grade,26.920352336388888,48.5,52.5
+2026_16_LA_SEA,AWAY,HOME,-4.5,-3.5,LOSS,WIN,switched_teams,23.92249348833333,40.5,38.5

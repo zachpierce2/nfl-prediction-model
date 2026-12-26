@@ -1,0 +1,10 @@
+{
+  "status": "usable",
+  "end_period_ts": 1798247640,
+  "yes_bid": "0.5100",
+  "yes_ask": "0.5200",
+  "yes_midpoint": "0.5150",
+  "seconds_before_kickoff": 60.0,
+  "ticker": "KXNFLSPREAD-26DEC25LARSEA-SEA4",
+  "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC25LARSEA-SEA4/candlesticks?start_ts=1798247400&end_ts=1798247699&period_interval=1"
+}

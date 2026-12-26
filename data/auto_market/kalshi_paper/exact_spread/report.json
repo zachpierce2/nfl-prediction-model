@@ -1,21 +1,21 @@
 {
   "matched_games": 72,
   "games_with_positive_sportsbook_edge": 1,
-  "awaiting_settlement": 3,
+  "awaiting_settlement": 0,
   "paired": {
-    "comparable": 69,
+    "comparable": 72,
     "excluded_settlements": 0,
     "sportsbooks": {
       "trades": 1,
-      "passes": 68,
+      "passes": 71,
       "net_paper_dollars": -0.4774,
-      "brier": 0.2509806968022998
+      "brier": 0.2509952515089211
     },
     "sportsbooks_epa_blend": {
-      "trades": 26,
-      "passes": 43,
-      "net_paper_dollars": -2.4347999999999996,
-      "brier": 0.2532120955170913
+      "trades": 28,
+      "passes": 44,
+      "net_paper_dollars": -2.4497999999999998,
+      "brier": 0.2533623129334368
     }
   },
   "games": [
@@ -1244,6 +1244,42 @@
       }
     },
     {
+      "game": "2026_16_BUF_DEN",
+      "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF4",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.4782608695652174,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2722117202268431
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.47155807801946636,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2792508649064804
+        }
+      }
+    },
+    {
+      "game": "2026_16_GB_CHI",
+      "ticker": "KXNFLSPREAD-26DEC25GBCHI-CHI4",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.48699271592091564,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.23716190536002965
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5134313845404932,
+          "decision": "yes",
+          "net_dollars": -0.4975,
+          "brier": 0.2636117866311678
+        }
+      }
+    },
+    {
       "game": "2026_16_HOU_PHI",
       "ticker": "KXNFLSPREAD-26DEC24HOUPHI-HOU8",
       "comparison": {
@@ -1258,6 +1294,24 @@
           "decision": "pass",
           "net_dollars": 0.0,
           "brier": 0.2193137007045839
+        }
+      }
+    },
+    {
+      "game": "2026_16_LA_SEA",
+      "ticker": "KXNFLSPREAD-26DEC25LARSEA-SEA4",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5054128957435722,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2446164036967586
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5229368081789332,
+          "decision": "yes",
+          "net_dollars": 0.4825,
+          "brier": 0.227589288990504
         }
       }
     }
