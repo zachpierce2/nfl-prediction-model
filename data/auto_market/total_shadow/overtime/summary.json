@@ -1,7 +1,7 @@
 {
-  "paired": 88,
+  "paired": 90,
   "graded": 77,
-  "pending": 11,
+  "pending": 13,
   "disagreements": 1,
   "baseline": {
     "WIN": 40,

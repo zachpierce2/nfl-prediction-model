@@ -6,9 +6,9 @@ Includes 30 archived picks from 2026 Weeks 11–12 and Chiefs–Rams on December
 
 ## Other forecast tracking — market + EPA
 
-Forecasts: 89. Graded: 78. Record: 38 wins, 37 losses, 3 pushes.
+Forecasts: 91. Graded: 78. Record: 38 wins, 37 losses, 3 pushes.
 
-Pregame-total comparison: 89 pairs, 78 graded, 13 graded disagreements. Market + EPA won 5 disagreements and the total model won 8.
+Pregame-total comparison: 91 pairs, 78 graded, 13 graded disagreements. Market + EPA won 5 disagreements and the total model won 8.
 
-Same-book spread within 60 minutes of kickoff, at the original price: 0 better, 1 equal, 0 worse. 1 comparable games across 89 primary forecasts. Different price: 51. Unavailable price: 0.
+Same-book spread within 60 minutes of kickoff, at the original price: 0 better, 1 equal, 0 worse. 1 comparable games across 91 primary forecasts. Different price: 51. Unavailable price: 0.
 Mean original spread advantage: +0.00 points.

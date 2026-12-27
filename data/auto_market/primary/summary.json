@@ -6,15 +6,15 @@
     "changed_price": 51,
     "missing_price": 0,
     "comparable": 1,
-    "primary_forecasts": 89,
+    "primary_forecasts": 91,
     "mean_points": 0.0
   },
   "primary_model": "market_plus_epa",
   "primary": {
-    "updated_at_utc": "2026-12-26T15:53:04.561468+00:00",
-    "forecasts": 89,
+    "updated_at_utc": "2026-12-27T16:36:49.590495+00:00",
+    "forecasts": 91,
     "graded_games": 78,
-    "pending_games": 11,
+    "pending_games": 13,
     "hypothetical_wins": 38,
     "hypothetical_losses": 37,
     "pushes": 3,
@@ -27,9 +27,9 @@
     "mean_matched_line_value_points": -0.0673076923076923
   },
   "total_comparison": {
-    "paired": 89,
+    "paired": 91,
     "graded": 78,
-    "pending": 11,
+    "pending": 13,
     "disagreements": 13,
     "baseline": {
       "WIN": 38,
