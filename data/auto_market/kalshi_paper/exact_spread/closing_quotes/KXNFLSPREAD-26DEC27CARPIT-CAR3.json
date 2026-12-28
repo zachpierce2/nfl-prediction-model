@@ -1,0 +1,10 @@
+{
+  "status": "usable",
+  "end_period_ts": 1798394340,
+  "yes_bid": "0.5600",
+  "yes_ask": "0.5700",
+  "yes_midpoint": "0.5650",
+  "seconds_before_kickoff": 60.0,
+  "ticker": "KXNFLSPREAD-26DEC27CARPIT-CAR3",
+  "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC27CARPIT-CAR3/candlesticks?start_ts=1798394100&end_ts=1798394399&period_interval=1"
+}

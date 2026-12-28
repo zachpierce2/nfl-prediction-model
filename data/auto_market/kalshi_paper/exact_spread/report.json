@@ -1,21 +1,21 @@
 {
-  "matched_games": 79,
+  "matched_games": 80,
   "games_with_positive_sportsbook_edge": 2,
-  "awaiting_settlement": 7,
+  "awaiting_settlement": 1,
   "paired": {
-    "comparable": 72,
+    "comparable": 79,
     "excluded_settlements": 0,
     "sportsbooks": {
-      "trades": 1,
-      "passes": 71,
-      "net_paper_dollars": -0.4774,
-      "brier": 0.2509952515089211
+      "trades": 2,
+      "passes": 77,
+      "net_paper_dollars": -0.9548,
+      "brier": 0.251234629208133
     },
     "sportsbooks_epa_blend": {
-      "trades": 28,
-      "passes": 44,
-      "net_paper_dollars": -2.4497999999999998,
-      "brier": 0.2533623129334368
+      "trades": 29,
+      "passes": 50,
+      "net_paper_dollars": -2.9271999999999996,
+      "brier": 0.2532841591735053
     }
   },
   "games": [
@@ -1244,6 +1244,24 @@
       }
     },
     {
+      "game": "2026_16_ARI_NO",
+      "ticker": "KXNFLSPREAD-26DEC27ARINO-NO7",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.4978050921861282,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2521997254341833
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.48871353250771266,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2614138518407418
+        }
+      }
+    },
+    {
       "game": "2026_16_BUF_DEN",
       "ticker": "KXNFLSPREAD-26DEC25BUFDEN-BUF4",
       "comparison": {
@@ -1258,6 +1276,24 @@
           "decision": "pass",
           "net_dollars": 0.0,
           "brier": 0.2792508649064804
+        }
+      }
+    },
+    {
+      "game": "2026_16_CAR_PIT",
+      "ticker": "KXNFLSPREAD-26DEC27CARPIT-CAR3",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5198237885462554,
+          "decision": "no",
+          "net_dollars": -0.4774,
+          "brier": 0.2305691940460712
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5074015575926788,
+          "decision": "no",
+          "net_dollars": -0.4774,
+          "brier": 0.24265322546211895
         }
       }
     },
@@ -1298,6 +1334,42 @@
       }
     },
     {
+      "game": "2026_16_JAX_DAL",
+      "ticker": "KXNFLSPREAD-26DEC27JACDAL-JAC4",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.48481627695110846,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.26541426849451705
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.4857631296155424,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2644395588628014
+        }
+      }
+    },
+    {
+      "game": "2026_16_LAC_MIA",
+      "ticker": "KXNFLSPREAD-26DEC27LACMIA-LAC5",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.49244062201866484,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24249776621412952
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.47510394952085044,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.22572376285031082
+        }
+      }
+    },
+    {
       "game": "2026_16_LA_SEA",
       "ticker": "KXNFLSPREAD-26DEC25LARSEA-SEA4",
       "comparison": {
@@ -1312,6 +1384,60 @@
           "decision": "yes",
           "net_dollars": 0.4825,
           "brier": 0.227589288990504
+        }
+      }
+    },
+    {
+      "game": "2026_16_NE_NYJ",
+      "ticker": "KXNFLSPREAD-26DEC27NENYJ-NYJ3",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5059811715220743,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.24405460289070213
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5122935981650537,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2378575343907901
+        }
+      }
+    },
+    {
+      "game": "2026_16_SF_KC",
+      "ticker": "KXNFLSPREAD-26DEC27SFKC-SF3",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5217391304347826,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2722117202268431
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5127892344436169,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.2629527989612707
+        }
+      }
+    },
+    {
+      "game": "2026_16_TB_ATL",
+      "ticker": "KXNFLSPREAD-26DEC27TBATL-TB4",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.4814150778380269,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.26893032149373974
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.4781558555167689,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.27232131113143543
         }
       }
     }

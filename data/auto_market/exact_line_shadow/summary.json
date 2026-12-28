@@ -1,28 +1,28 @@
 {
   "version": "signed_home_margin_gaussian_3pt_mean_tilt_v1",
-  "paired": 90,
-  "graded": 77,
-  "pending": 13,
+  "paired": 102,
+  "graded": 86,
+  "pending": 16,
   "primary": {
-    "WIN": 40,
-    "LOSS": 34,
+    "WIN": 41,
+    "LOSS": 42,
     "PUSH": 3,
     "NO_LEAN": 0
   },
   "primary_on_changed": {
     "WIN": 17,
-    "LOSS": 16,
+    "LOSS": 20,
     "PUSH": 3,
     "NO_LEAN": 0
   },
   "exact": {
-    "WIN": 39,
-    "LOSS": 35,
+    "WIN": 44,
+    "LOSS": 39,
     "PUSH": 3,
     "NO_LEAN": 0
   },
   "exact_on_changed": {
-    "WIN": 16,
+    "WIN": 20,
     "LOSS": 17,
     "PUSH": 3,
     "NO_LEAN": 0

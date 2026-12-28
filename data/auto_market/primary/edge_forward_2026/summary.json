@@ -1,6 +1,6 @@
 {
   "locked": 75,
-  "graded": 50,
+  "graded": 59,
   "results": [
     {
       "game_id": "2026_12_CAR_TB",
@@ -301,35 +301,89 @@
       "primary": "loss",
       "challenger": "loss",
       "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_16_ARI_NO",
+      "primary": "loss",
+      "challenger": "loss",
+      "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_16_CAR_PIT",
+      "primary": "win",
+      "challenger": "win",
+      "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_16_CLE_BAL",
+      "primary": "win",
+      "challenger": "win",
+      "price_rule": "win"
+    },
+    {
+      "game_id": "2026_16_JAX_DAL",
+      "primary": "loss",
+      "challenger": "loss",
+      "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_16_LAC_MIA",
+      "primary": "loss",
+      "challenger": "loss",
+      "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_16_NE_NYJ",
+      "primary": "loss",
+      "challenger": "win",
+      "price_rule": "win"
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "primary": "loss",
+      "challenger": "loss",
+      "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_16_TB_ATL",
+      "primary": "loss",
+      "challenger": "loss",
+      "price_rule": "loss"
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "primary": "loss",
+      "challenger": "win",
+      "price_rule": "loss"
     }
   ],
   "records": {
     "primary": {
-      "win": 21,
-      "loss": 29,
+      "win": 23,
+      "loss": 36,
       "push": 0,
       "no_pick": 0
     },
     "challenger": {
-      "win": 25,
-      "loss": 25,
+      "win": 29,
+      "loss": 30,
       "push": 0,
       "no_pick": 0
     },
     "price_rule": {
-      "win": 23,
-      "loss": 27,
+      "win": 25,
+      "loss": 34,
       "push": 0,
       "no_pick": 0
     }
   },
   "disagreements": {
     "primary": {
-      "won": 15,
+      "won": 17,
       "lost": 11
     },
     "price_rule": {
-      "won": 8,
+      "won": 10,
       "lost": 6
     }
   }
