@@ -1,0 +1,18 @@
+{
+  "status": "MISSING_CONFIRMED_STARTERS",
+  "new_qb_forecasts": 0,
+  "confirmation_rows": 0,
+  "missing_confirmation_games": [
+    "2026_17_BUF_MIA",
+    "2026_17_DET_CHI",
+    "2026_17_IND_CLE",
+    "2026_17_LA_TB",
+    "2026_17_LV_ARI",
+    "2026_17_MIN_NYJ",
+    "2026_17_NO_ATL",
+    "2026_17_NYG_DAL",
+    "2026_17_PHI_SF",
+    "2026_17_PIT_TEN",
+    "2026_17_SEA_CAR"
+  ]
+}

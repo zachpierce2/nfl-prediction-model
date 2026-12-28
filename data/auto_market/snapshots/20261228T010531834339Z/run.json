@@ -1,0 +1,133 @@
+{
+  "captured_at_utc": "2026-12-28T01:05:31.834339+00:00",
+  "snapshot_id": "20261228T010531834339Z",
+  "provider_events": 18,
+  "exact_line_shadow": {
+    "eligible": 11,
+    "saved": 11
+  },
+  "opening_comparison": {
+    "first_seen": 0,
+    "saved": 0,
+    "later_saved": 16
+  },
+  "consensus_shadow": {
+    "primary_forecasts": 11,
+    "paired": 11
+  },
+  "total_shadow": {
+    "paired": 11,
+    "missing_total": 0,
+    "new_overtime_pairs": 11,
+    "new_game_state_pairs": 11
+  },
+  "eligible_quotes": 16,
+  "new_forecasts": 11,
+  "epa_shadow": {
+    "status": "PAIRED_PREGAME_FORECASTS_SAVED",
+    "new_epa_forecasts": 11,
+    "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1"
+  },
+  "advanced_shadow": {
+    "status": "ADVANCED_SHADOW_RECORDED",
+    "feature_cutoff_utc": "2026-12-28T01:05:37.117213+00:00",
+    "arms": {
+      "epa_baseline": {
+        "new_forecasts": 11,
+        "missing_feature_games": []
+      },
+      "epa_pressure": {
+        "new_forecasts": 11,
+        "missing_feature_games": []
+      },
+      "epa_explosive": {
+        "new_forecasts": 11,
+        "missing_feature_games": []
+      },
+      "epa_special": {
+        "new_forecasts": 11,
+        "missing_feature_games": []
+      },
+      "epa_injury": {
+        "new_forecasts": 0,
+        "missing_feature_games": [
+          "2026_17_BUF_MIA",
+          "2026_17_DET_CHI",
+          "2026_17_IND_CLE",
+          "2026_17_LA_TB",
+          "2026_17_LV_ARI",
+          "2026_17_MIN_NYJ",
+          "2026_17_NO_ATL",
+          "2026_17_NYG_DAL",
+          "2026_17_PHI_SF",
+          "2026_17_PIT_TEN",
+          "2026_17_SEA_CAR"
+        ]
+      },
+      "epa_all": {
+        "new_forecasts": 0,
+        "missing_feature_games": [
+          "2026_17_BUF_MIA",
+          "2026_17_DET_CHI",
+          "2026_17_IND_CLE",
+          "2026_17_LA_TB",
+          "2026_17_LV_ARI",
+          "2026_17_MIN_NYJ",
+          "2026_17_NO_ATL",
+          "2026_17_NYG_DAL",
+          "2026_17_PHI_SF",
+          "2026_17_PIT_TEN",
+          "2026_17_SEA_CAR"
+        ]
+      }
+    }
+  },
+  "qb_shadow": {
+    "status": "MISSING_CONFIRMED_STARTERS",
+    "new_qb_forecasts": 0,
+    "missing_confirmation_games": [
+      "2026_17_BUF_MIA",
+      "2026_17_DET_CHI",
+      "2026_17_IND_CLE",
+      "2026_17_LA_TB",
+      "2026_17_LV_ARI",
+      "2026_17_MIN_NYJ",
+      "2026_17_NO_ATL",
+      "2026_17_NYG_DAL",
+      "2026_17_PHI_SF",
+      "2026_17_PIT_TEN",
+      "2026_17_SEA_CAR"
+    ],
+    "confirmation_rows": 0
+  },
+  "qb_passing_shadow": {
+    "status": "MISSING_CONFIRMED_STARTERS",
+    "new_qb_forecasts": 0,
+    "confirmation_rows": 0,
+    "missing_confirmation_games": [
+      "2026_17_BUF_MIA",
+      "2026_17_DET_CHI",
+      "2026_17_IND_CLE",
+      "2026_17_LA_TB",
+      "2026_17_LV_ARI",
+      "2026_17_MIN_NYJ",
+      "2026_17_NO_ATL",
+      "2026_17_NYG_DAL",
+      "2026_17_PHI_SF",
+      "2026_17_PIT_TEN",
+      "2026_17_SEA_CAR"
+    ]
+  },
+  "expected_qb_shadow": {
+    "status": "EXPECTED_QB_UNAVAILABLE_AT_FORECAST",
+    "new_qb_forecasts": 0,
+    "error_type": "ValueError",
+    "reason": "Expected starter kickoff changed"
+  },
+  "skipped": [],
+  "remaining_credits": "192",
+  "last_request_credits": "2",
+  "schedule_sha256": "5b69d592e1b200af5cf0b595804c1f968c16218ce59a0a767dbf74209794fc06",
+  "odds_sha256": "8fac28447152a783bed68d478b27d1d1c65255e0f65d6aa96d59b01368f699f7",
+  "policy": "First automatic quote within 7 days of kickoff; fixed bookmaker priority; same-day scores excluded"
+}
