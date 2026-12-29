@@ -85,3 +85,4 @@ game_id,primary_side,primary_grade,primary_price,primary_units,consensus_side,co
 2026_16_NE_NYJ,away,LOSS,-108.0,-1.0,away,LOSS,-108.0,-1.0,False
 2026_16_SF_KC,away,LOSS,-117.0,-1.0,away,LOSS,-117.0,-1.0,False
 2026_16_JAX_DAL,home,LOSS,-110.0,-1.0,home,LOSS,-110.0,-1.0,False
+2026_16_NYG_DET,home,WIN,-109.0,0.9174311926605505,home,WIN,-109.0,0.9174311926605505,False

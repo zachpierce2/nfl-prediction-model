@@ -1,21 +1,21 @@
 {
   "matched_games": 80,
   "games_with_positive_sportsbook_edge": 2,
-  "awaiting_settlement": 1,
+  "awaiting_settlement": 0,
   "paired": {
-    "comparable": 79,
+    "comparable": 80,
     "excluded_settlements": 0,
     "sportsbooks": {
       "trades": 2,
-      "passes": 77,
+      "passes": 78,
       "net_paper_dollars": -0.9548,
-      "brier": 0.251234629208133
+      "brier": 0.2510852356491237
     },
     "sportsbooks_epa_blend": {
-      "trades": 29,
+      "trades": 30,
       "passes": 50,
-      "net_paper_dollars": -2.9271999999999996,
-      "brier": 0.2532841591735053
+      "net_paper_dollars": -3.4246999999999996,
+      "brier": 0.2532252563394038
     }
   },
   "games": [
@@ -1402,6 +1402,24 @@
           "decision": "pass",
           "net_dollars": 0.0,
           "brier": 0.2378575343907901
+        }
+      }
+    },
+    {
+      "game": "2026_16_NYG_DET",
+      "ticker": "KXNFLSPREAD-26DEC28NYGDET-DET7",
+      "comparison": {
+        "sportsbooks": {
+          "p_yes": 0.5108342361863488,
+          "decision": "pass",
+          "net_dollars": 0.0,
+          "brier": 0.23928314448739277
+        },
+        "sportsbooks_epa_blend": {
+          "p_yes": 0.5014301127771673,
+          "decision": "no",
+          "net_dollars": -0.4975,
+          "brier": 0.2485719324453881
         }
       }
     },

@@ -3,24 +3,23 @@
     "EPA adds": {
       "games": 28,
       "closing_coverage": {
-        "usable": 27,
-        "pending": 1
+        "usable": 28
       },
       "sportsbooks": {
         "trades": 0,
         "usable_closes": 0,
         "beat_close": 0,
         "mean_advantage_cents": null,
-        "settled_games": 27,
+        "settled_games": 28,
         "net_paper_dollars": 0.0
       },
       "sportsbooks_epa_blend": {
         "trades": 28,
-        "usable_closes": 27,
+        "usable_closes": 28,
         "beat_close": 4,
-        "mean_advantage_cents": -1.9533333333333334,
-        "settled_games": 27,
-        "net_paper_dollars": -1.9724
+        "mean_advantage_cents": -2.035357142857143,
+        "settled_games": 28,
+        "net_paper_dollars": -2.4699
       }
     },
     "EPA skips": {
@@ -2241,19 +2240,27 @@
       "entry_time": "2026-12-28T11:31:44.733601+00:00",
       "group": "EPA adds",
       "closing_quote": {
-        "status": "pending"
+        "status": "usable",
+        "end_period_ts": 1798506840,
+        "yes_bid": "0.5400",
+        "yes_ask": "0.5500",
+        "yes_midpoint": "0.5450",
+        "seconds_before_kickoff": 60.0,
+        "ticker": "KXNFLSPREAD-26DEC28NYGDET-DET7",
+        "source": "series/KXNFLSPREAD/markets/KXNFLSPREAD-26DEC28NYGDET-DET7/candlesticks?start_ts=1798506600&end_ts=1798506899&period_interval=1"
       },
       "arms": {
         "sportsbooks": {
           "side": "pass",
-          "net_paper_dollars": null
+          "net_paper_dollars": 0.0
         },
         "sportsbooks_epa_blend": {
           "side": "no",
-          "net_paper_dollars": null,
+          "net_paper_dollars": -0.4975,
           "entry_cost": 0.4975,
           "available": "732453.79",
-          "p_yes": 0.5014301127771673
+          "p_yes": 0.5014301127771673,
+          "advantage_cents": -4.25
         }
       }
     },

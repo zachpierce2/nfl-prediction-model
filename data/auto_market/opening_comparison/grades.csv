@@ -59,3 +59,4 @@ game_id,opening_side,regular_side,opening_line,regular_line,opening,regular,cate
 2026_16_NE_NYJ,AWAY,HOME,-2.5,-2.5,LOSS,WIN,switched_teams,24.35672836277778,41.5,40.5
 2026_16_SF_KC,AWAY,AWAY,2.5,2.5,LOSS,LOSS,same_team_same_grade,23.586428833888892,48.5,46.5
 2026_16_JAX_DAL,AWAY,HOME,3.5,3.5,WIN,LOSS,switched_teams,27.537262167222224,54.5,55.5
+2026_16_NYG_DET,HOME,HOME,-6.5,-6.0,WIN,WIN,same_team_same_grade,24.173101572500002,49.5,50.5
