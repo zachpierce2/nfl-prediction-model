@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2027-01-01T17:42:36.104959+00:00",
+  "updated_at_utc": "2027-01-02T16:34:05.488512+00:00",
   "model_version": "opponent_epa_alpha1000_shrink025_cap2_v1",
   "paired_forecasts": 104,
   "core": {
-    "updated_at_utc": "2027-01-01T17:42:36.104959+00:00",
+    "updated_at_utc": "2027-01-02T16:34:05.488512+00:00",
     "forecasts": 104,
     "graded_games": 89,
     "pending_games": 15,
@@ -19,7 +19,7 @@
     "mean_matched_line_value_points": 0.03773584905660377
   },
   "epa": {
-    "updated_at_utc": "2027-01-01T17:42:36.104959+00:00",
+    "updated_at_utc": "2027-01-02T16:34:05.488512+00:00",
     "forecasts": 104,
     "graded_games": 89,
     "pending_games": 15,
